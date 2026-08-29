@@ -1,0 +1,22 @@
+{
+  "name": "allison",
+  "type": "astrotypes:font",
+  "title": "Allison",
+  "description": "Preview Allison, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Allison Variable",
+    "provider": "google",
+    "import": "Allison",
+    "variable": "--font-allison",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

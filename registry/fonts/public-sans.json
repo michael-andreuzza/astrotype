@@ -1,0 +1,30 @@
+{
+  "name": "public-sans",
+  "type": "astrotypes:font",
+  "title": "Public Sans",
+  "description": "Public Sans is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Public Sans Variable",
+    "provider": "google",
+    "import": "Public_Sans",
+    "variable": "--font-public-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

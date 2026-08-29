@@ -1,0 +1,24 @@
+{
+  "name": "zen-kurenaido",
+  "type": "astrotypes:font",
+  "title": "Zen Kurenaido",
+  "description": "Preview Zen Kurenaido, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Zen Kurenaido Variable",
+    "provider": "google",
+    "import": "Zen_Kurenaido",
+    "variable": "--font-zen-kurenaido",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

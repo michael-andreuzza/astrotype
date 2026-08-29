@@ -1,0 +1,29 @@
+{
+  "name": "anek-bangla",
+  "type": "astrotypes:font",
+  "title": "Anek Bangla",
+  "description": "Anek Bangla brings 8 weights from Thin to ExtraBold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Bangla Variable",
+    "provider": "google",
+    "import": "Anek_Bangla",
+    "variable": "--font-anek-bangla",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "epilogue-fontshare",
+  "type": "astrotypes:font",
+  "title": "Epilogue",
+  "description": "Epilogue on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Epilogue",
+    "provider": "fontshare",
+    "slug": "epilogue",
+    "variable": "--font-epilogue-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

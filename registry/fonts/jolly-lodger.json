@@ -1,0 +1,21 @@
+{
+  "name": "jolly-lodger",
+  "type": "astrotypes:font",
+  "title": "Jolly Lodger",
+  "description": "A display typeface on Google Fonts, Jolly Lodger ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Jolly Lodger Variable",
+    "provider": "google",
+    "import": "Jolly_Lodger",
+    "variable": "--font-jolly-lodger",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

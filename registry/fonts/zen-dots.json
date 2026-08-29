@@ -1,0 +1,21 @@
+{
+  "name": "zen-dots",
+  "type": "astrotypes:font",
+  "title": "Zen Dots",
+  "description": "Preview Zen Dots, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Zen Dots Variable",
+    "provider": "google",
+    "import": "Zen_Dots",
+    "variable": "--font-zen-dots",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

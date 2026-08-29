@@ -1,0 +1,21 @@
+{
+  "name": "special-gothic-expanded-one",
+  "type": "astrotypes:font",
+  "title": "Special Gothic Expanded One",
+  "description": "Special Gothic Expanded One, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Special Gothic Expanded One Variable",
+    "provider": "google",
+    "import": "Special_Gothic_Expanded_One",
+    "variable": "--font-special-gothic-expanded-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

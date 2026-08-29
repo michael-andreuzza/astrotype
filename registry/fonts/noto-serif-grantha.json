@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-grantha",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Grantha",
+  "description": "Noto Serif Grantha is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Grantha Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Grantha",
+    "variable": "--font-noto-serif-grantha",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "grantha",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

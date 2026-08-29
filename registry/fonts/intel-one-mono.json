@@ -1,0 +1,27 @@
+{
+  "name": "intel-one-mono",
+  "type": "astrotypes:font",
+  "title": "Intel One Mono",
+  "description": "Intel One Mono, a monospace face from Google Fonts, ships 5 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Intel One Mono Variable",
+    "provider": "google",
+    "import": "Intel_One_Mono",
+    "variable": "--font-intel-one-mono",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ]
+  }
+}

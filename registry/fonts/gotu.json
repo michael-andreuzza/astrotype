@@ -1,0 +1,23 @@
+{
+  "name": "gotu",
+  "type": "astrotypes:font",
+  "title": "Gotu",
+  "description": "Gotu brings a single Regular weight of sans-serif character from Google Fonts, plus Devanagari and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gotu Variable",
+    "provider": "google",
+    "import": "Gotu",
+    "variable": "--font-gotu",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

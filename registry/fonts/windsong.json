@@ -1,0 +1,23 @@
+{
+  "name": "windsong",
+  "type": "astrotypes:font",
+  "title": "WindSong",
+  "description": "WindSong is a handwriting font from Google Fonts offering 2 weights from Regular to Medium. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "WindSong Variable",
+    "provider": "google",
+    "import": "WindSong",
+    "variable": "--font-windsong",
+    "weight": [
+      "400",
+      "500"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

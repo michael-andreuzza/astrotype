@@ -1,0 +1,22 @@
+{
+  "name": "ms-madi",
+  "type": "astrotypes:font",
+  "title": "Ms Madi",
+  "description": "Ms Madi is a handwriting typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ms Madi Variable",
+    "provider": "google",
+    "import": "Ms_Madi",
+    "variable": "--font-ms-madi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

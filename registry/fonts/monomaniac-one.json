@@ -1,0 +1,22 @@
+{
+  "name": "monomaniac-one",
+  "type": "astrotypes:font",
+  "title": "Monomaniac One",
+  "description": "Monomaniac One brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Monomaniac One Variable",
+    "provider": "google",
+    "import": "Monomaniac_One",
+    "variable": "--font-monomaniac-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

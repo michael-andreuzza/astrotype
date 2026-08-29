@@ -1,0 +1,22 @@
+{
+  "name": "stalinist-one",
+  "type": "astrotypes:font",
+  "title": "Stalinist One",
+  "description": "A display typeface on Google Fonts, Stalinist One ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Stalinist One Variable",
+    "provider": "google",
+    "import": "Stalinist_One",
+    "variable": "--font-stalinist-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

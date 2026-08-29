@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-kannada",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Kannada",
+  "description": "Noto Serif Kannada brings 9 weights from Thin to Black of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Kannada Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Kannada",
+    "variable": "--font-noto-serif-kannada",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "vt323",
+  "type": "astrotypes:font",
+  "title": "VT323",
+  "description": "Preview VT323, a monospace font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "VT323 Variable",
+    "provider": "google",
+    "import": "VT323",
+    "variable": "--font-vt323",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "belanosima",
+  "type": "astrotypes:font",
+  "title": "Belanosima",
+  "description": "Belanosima, a sans-serif face from Google Fonts, ships 3 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Belanosima Variable",
+    "provider": "google",
+    "import": "Belanosima",
+    "variable": "--font-belanosima",
+    "weight": [
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

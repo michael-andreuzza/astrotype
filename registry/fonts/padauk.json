@@ -1,0 +1,23 @@
+{
+  "name": "padauk",
+  "type": "astrotypes:font",
+  "title": "Padauk",
+  "description": "A sans-serif typeface on Google Fonts, Padauk ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Padauk Variable",
+    "provider": "google",
+    "import": "Padauk",
+    "variable": "--font-padauk",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "myanmar"
+    ]
+  }
+}

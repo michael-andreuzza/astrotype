@@ -1,0 +1,28 @@
+{
+  "name": "ubuntu-sans-mono",
+  "type": "astrotypes:font",
+  "title": "Ubuntu Sans Mono",
+  "description": "Ubuntu Sans Mono, a monospace face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Ubuntu Sans Mono Variable",
+    "provider": "google",
+    "import": "Ubuntu_Sans_Mono",
+    "variable": "--font-ubuntu-sans-mono",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mallanna",
+  "type": "astrotypes:font",
+  "title": "Mallanna",
+  "description": "Mallanna is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mallanna Variable",
+    "provider": "google",
+    "import": "Mallanna",
+    "variable": "--font-mallanna",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

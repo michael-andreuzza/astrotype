@@ -1,0 +1,26 @@
+{
+  "name": "tsukimi-rounded",
+  "type": "astrotypes:font",
+  "title": "Tsukimi Rounded",
+  "description": "Preview Tsukimi Rounded, a sans-serif font on Google Fonts with 5 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tsukimi Rounded Variable",
+    "provider": "google",
+    "import": "Tsukimi_Rounded",
+    "variable": "--font-tsukimi-rounded",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

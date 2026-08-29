@@ -1,0 +1,31 @@
+{
+  "name": "playpen-sans-hebrew",
+  "type": "astrotypes:font",
+  "title": "Playpen Sans Hebrew",
+  "description": "Playpen Sans Hebrew, a handwriting face from Google Fonts, ships 8 weights from Thin to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playpen Sans Hebrew Variable",
+    "provider": "google",
+    "import": "Playpen_Sans_Hebrew",
+    "variable": "--font-playpen-sans-hebrew",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "emoji",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math"
+    ]
+  }
+}

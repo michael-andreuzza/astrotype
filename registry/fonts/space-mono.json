@@ -1,0 +1,23 @@
+{
+  "name": "space-mono",
+  "type": "astrotypes:font",
+  "title": "Space Mono",
+  "description": "Preview Space Mono, a monospace font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Space Mono Variable",
+    "provider": "google",
+    "import": "Space_Mono",
+    "variable": "--font-space-mono",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

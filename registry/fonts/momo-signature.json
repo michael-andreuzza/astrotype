@@ -1,0 +1,22 @@
+{
+  "name": "momo-signature",
+  "type": "astrotypes:font",
+  "title": "Momo Signature",
+  "description": "Momo Signature is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Momo Signature Variable",
+    "provider": "google",
+    "import": "Momo_Signature",
+    "variable": "--font-momo-signature",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

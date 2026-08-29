@@ -1,0 +1,20 @@
+{
+  "name": "frijole",
+  "type": "astrotypes:font",
+  "title": "Frijole",
+  "description": "Frijole, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Frijole Variable",
+    "provider": "google",
+    "import": "Frijole",
+    "variable": "--font-frijole",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

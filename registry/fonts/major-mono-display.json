@@ -1,0 +1,22 @@
+{
+  "name": "major-mono-display",
+  "type": "astrotypes:font",
+  "title": "Major Mono Display",
+  "description": "Major Mono Display is a monospace typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Major Mono Display Variable",
+    "provider": "google",
+    "import": "Major_Mono_Display",
+    "variable": "--font-major-mono-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

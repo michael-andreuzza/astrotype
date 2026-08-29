@@ -1,0 +1,24 @@
+{
+  "name": "synonym",
+  "type": "astrotypes:font",
+  "title": "Synonym",
+  "description": "Synonym on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Synonym",
+    "provider": "fontshare",
+    "slug": "synonym",
+    "variable": "--font-synonym",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

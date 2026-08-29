@@ -1,0 +1,27 @@
+{
+  "name": "baloo-thambi-2",
+  "type": "astrotypes:font",
+  "title": "Baloo Thambi 2",
+  "description": "Baloo Thambi 2 is a display typeface on Google Fonts with 5 weights from Regular to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Baloo Thambi 2 Variable",
+    "provider": "google",
+    "import": "Baloo_Thambi_2",
+    "variable": "--font-baloo-thambi-2",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil",
+      "vietnamese"
+    ]
+  }
+}

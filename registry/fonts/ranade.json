@@ -1,0 +1,23 @@
+{
+  "name": "ranade",
+  "type": "astrotypes:font",
+  "title": "Ranade",
+  "description": "Ranade on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ranade",
+    "provider": "fontshare",
+    "slug": "ranade",
+    "variable": "--font-ranade",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

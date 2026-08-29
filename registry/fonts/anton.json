@@ -1,0 +1,22 @@
+{
+  "name": "anton",
+  "type": "astrotypes:font",
+  "title": "Anton",
+  "description": "A sans-serif typeface on Google Fonts, Anton ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anton Variable",
+    "provider": "google",
+    "import": "Anton",
+    "variable": "--font-anton",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

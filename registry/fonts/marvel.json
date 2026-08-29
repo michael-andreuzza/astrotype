@@ -1,0 +1,21 @@
+{
+  "name": "marvel",
+  "type": "astrotypes:font",
+  "title": "Marvel",
+  "description": "Marvel is a sans-serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Marvel Variable",
+    "provider": "google",
+    "import": "Marvel",
+    "variable": "--font-marvel",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

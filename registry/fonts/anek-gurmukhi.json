@@ -1,0 +1,29 @@
+{
+  "name": "anek-gurmukhi",
+  "type": "astrotypes:font",
+  "title": "Anek Gurmukhi",
+  "description": "Preview Anek Gurmukhi, a sans-serif font on Google Fonts with 8 weights from Thin to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Gurmukhi Variable",
+    "provider": "google",
+    "import": "Anek_Gurmukhi",
+    "variable": "--font-anek-gurmukhi",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

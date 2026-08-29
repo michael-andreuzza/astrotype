@@ -1,0 +1,24 @@
+{
+  "name": "baskervville",
+  "type": "astrotypes:font",
+  "title": "Baskervville",
+  "description": "Preview Baskervville, a serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Baskervville Variable",
+    "provider": "google",
+    "import": "Baskervville",
+    "variable": "--font-baskervville",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

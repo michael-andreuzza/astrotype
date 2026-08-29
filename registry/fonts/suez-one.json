@@ -1,0 +1,22 @@
+{
+  "name": "suez-one",
+  "type": "astrotypes:font",
+  "title": "Suez One",
+  "description": "Suez One is a serif typeface on Google Fonts with a single Regular weight and Hebrew support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Suez One Variable",
+    "provider": "google",
+    "import": "Suez_One",
+    "variable": "--font-suez-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

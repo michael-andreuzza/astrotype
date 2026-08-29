@@ -1,0 +1,21 @@
+{
+  "name": "telex",
+  "type": "astrotypes:font",
+  "title": "Telex",
+  "description": "Telex is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Telex Variable",
+    "provider": "google",
+    "import": "Telex",
+    "variable": "--font-telex",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-malayalam",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Malayalam",
+  "description": "Preview Noto Sans Malayalam, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Malayalam Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Malayalam",
+    "variable": "--font-noto-sans-malayalam",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam"
+    ]
+  }
+}

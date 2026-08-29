@@ -1,0 +1,22 @@
+{
+  "name": "quattrocento",
+  "type": "astrotypes:font",
+  "title": "Quattrocento",
+  "description": "Quattrocento brings 2 weights from Regular to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Quattrocento Variable",
+    "provider": "google",
+    "import": "Quattrocento",
+    "variable": "--font-quattrocento",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

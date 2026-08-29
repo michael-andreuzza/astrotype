@@ -1,0 +1,22 @@
+{
+  "name": "square-peg",
+  "type": "astrotypes:font",
+  "title": "Square Peg",
+  "description": "Preview Square Peg, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Square Peg Variable",
+    "provider": "google",
+    "import": "Square_Peg",
+    "variable": "--font-square-peg",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

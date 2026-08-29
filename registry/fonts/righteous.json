@@ -1,0 +1,21 @@
+{
+  "name": "righteous",
+  "type": "astrotypes:font",
+  "title": "Righteous",
+  "description": "Righteous is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Righteous Variable",
+    "provider": "google",
+    "import": "Righteous",
+    "variable": "--font-righteous",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

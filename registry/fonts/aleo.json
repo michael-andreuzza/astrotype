@@ -1,0 +1,30 @@
+{
+  "name": "aleo",
+  "type": "astrotypes:font",
+  "title": "Aleo",
+  "description": "Aleo brings 9 weights from Thin to Black of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Aleo Variable",
+    "provider": "google",
+    "import": "Aleo",
+    "variable": "--font-aleo",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "plus-jakarta-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Plus Jakarta Sans",
+  "description": "Plus Jakarta Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Plus Jakarta Sans",
+    "provider": "fontshare",
+    "slug": "plus-jakarta-sans",
+    "variable": "--font-plus-jakarta-sans-fontshare",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

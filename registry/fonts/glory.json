@@ -1,0 +1,29 @@
+{
+  "name": "glory",
+  "type": "astrotypes:font",
+  "title": "Glory",
+  "description": "Glory is a sans-serif font from Google Fonts offering 8 weights from Thin to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Glory Variable",
+    "provider": "google",
+    "import": "Glory",
+    "variable": "--font-glory",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

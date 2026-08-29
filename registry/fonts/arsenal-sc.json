@@ -1,0 +1,25 @@
+{
+  "name": "arsenal-sc",
+  "type": "astrotypes:font",
+  "title": "Arsenal SC",
+  "description": "Arsenal SC is a sans-serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Arsenal SC Variable",
+    "provider": "google",
+    "import": "Arsenal_SC",
+    "variable": "--font-arsenal-sc",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

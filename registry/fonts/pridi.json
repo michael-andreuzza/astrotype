@@ -1,0 +1,28 @@
+{
+  "name": "pridi",
+  "type": "astrotypes:font",
+  "title": "Pridi",
+  "description": "Preview Pridi, a serif font on Google Fonts with 6 weights from ExtraLight to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Pridi Variable",
+    "provider": "google",
+    "import": "Pridi",
+    "variable": "--font-pridi",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

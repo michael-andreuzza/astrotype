@@ -1,0 +1,21 @@
+{
+  "name": "sancreek",
+  "type": "astrotypes:font",
+  "title": "Sancreek",
+  "description": "Sancreek is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Sancreek Variable",
+    "provider": "google",
+    "import": "Sancreek",
+    "variable": "--font-sancreek",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

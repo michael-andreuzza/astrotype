@@ -1,0 +1,20 @@
+{
+  "name": "dancing-script-fontshare",
+  "type": "astrotypes:font",
+  "title": "Dancing Script",
+  "description": "Dancing Script on Fontshare.",
+  "category": "Script",
+  "font": {
+    "family": "Dancing Script",
+    "provider": "fontshare",
+    "slug": "dancing-script",
+    "variable": "--font-dancing-script-fontshare",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "bitcount",
+  "type": "astrotypes:font",
+  "title": "Bitcount",
+  "description": "Bitcount is a display typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Variable",
+    "provider": "google",
+    "import": "Bitcount",
+    "variable": "--font-bitcount",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

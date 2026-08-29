@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-saurashtra",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Saurashtra",
+  "description": "Noto Sans Saurashtra brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Saurashtra Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Saurashtra",
+    "variable": "--font-noto-sans-saurashtra",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "saurashtra"
+    ]
+  }
+}

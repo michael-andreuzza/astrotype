@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-au-sa",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU SA",
+  "description": "Playwrite AU SA is a handwriting font from Google Fonts offering 4 weights from Thin to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU SA Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_SA",
+    "variable": "--font-playwrite-au-sa",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

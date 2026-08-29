@@ -1,0 +1,22 @@
+{
+  "name": "ga-maamli",
+  "type": "astrotypes:font",
+  "title": "Ga Maamli",
+  "description": "Preview Ga Maamli, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Ga Maamli Variable",
+    "provider": "google",
+    "import": "Ga_Maamli",
+    "variable": "--font-ga-maamli",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

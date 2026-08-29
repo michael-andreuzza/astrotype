@@ -1,0 +1,29 @@
+{
+  "name": "albert-sans",
+  "type": "astrotypes:font",
+  "title": "Albert Sans",
+  "description": "A sans-serif typeface on Google Fonts, Albert Sans ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Albert Sans Variable",
+    "provider": "google",
+    "import": "Albert_Sans",
+    "variable": "--font-albert-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

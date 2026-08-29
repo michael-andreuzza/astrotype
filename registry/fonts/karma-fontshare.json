@@ -1,0 +1,23 @@
+{
+  "name": "karma-fontshare",
+  "type": "astrotypes:font",
+  "title": "Karma",
+  "description": "Karma on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Karma",
+    "provider": "fontshare",
+    "slug": "karma",
+    "variable": "--font-karma-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

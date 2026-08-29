@@ -1,0 +1,22 @@
+{
+  "name": "bpmf-huninn",
+  "type": "astrotypes:font",
+  "title": "Bpmf Huninn",
+  "description": "Bpmf Huninn is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bpmf Huninn Variable",
+    "provider": "google",
+    "import": "Bpmf_Huninn",
+    "variable": "--font-bpmf-huninn",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

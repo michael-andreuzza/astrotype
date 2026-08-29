@@ -1,0 +1,24 @@
+{
+  "name": "ibarra-real-nova",
+  "type": "astrotypes:font",
+  "title": "Ibarra Real Nova",
+  "description": "Ibarra Real Nova, a serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Ibarra Real Nova Variable",
+    "provider": "google",
+    "import": "Ibarra_Real_Nova",
+    "variable": "--font-ibarra-real-nova",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

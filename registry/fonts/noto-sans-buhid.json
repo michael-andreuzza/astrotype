@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-buhid",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Buhid",
+  "description": "Noto Sans Buhid is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Buhid Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Buhid",
+    "variable": "--font-noto-sans-buhid",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "buhid",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "love-ya-like-a-sister",
+  "type": "astrotypes:font",
+  "title": "Love Ya Like A Sister",
+  "description": "A display typeface on Google Fonts, Love Ya Like A Sister ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Love Ya Like A Sister Variable",
+    "provider": "google",
+    "import": "Love_Ya_Like_A_Sister",
+    "variable": "--font-love-ya-like-a-sister",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-balinese",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Balinese",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Balinese ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Balinese Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Balinese",
+    "variable": "--font-noto-sans-balinese",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "balinese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

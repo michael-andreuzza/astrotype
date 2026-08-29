@@ -1,0 +1,22 @@
+{
+  "name": "are-you-serious",
+  "type": "astrotypes:font",
+  "title": "Are You Serious",
+  "description": "Are You Serious, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Are You Serious Variable",
+    "provider": "google",
+    "import": "Are_You_Serious",
+    "variable": "--font-are-you-serious",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

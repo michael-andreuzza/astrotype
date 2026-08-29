@@ -1,0 +1,22 @@
+{
+  "name": "bevan",
+  "type": "astrotypes:font",
+  "title": "Bevan",
+  "description": "Preview Bevan, a serif font on Google Fonts with a single Regular weight and Vietnamese support. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Bevan Variable",
+    "provider": "google",
+    "import": "Bevan",
+    "variable": "--font-bevan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

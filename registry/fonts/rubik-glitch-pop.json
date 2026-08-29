@@ -1,0 +1,26 @@
+{
+  "name": "rubik-glitch-pop",
+  "type": "astrotypes:font",
+  "title": "Rubik Glitch Pop",
+  "description": "Rubik Glitch Pop is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Glitch Pop Variable",
+    "provider": "google",
+    "import": "Rubik_Glitch_Pop",
+    "variable": "--font-rubik-glitch-pop",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

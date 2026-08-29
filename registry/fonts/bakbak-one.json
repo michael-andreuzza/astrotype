@@ -1,0 +1,22 @@
+{
+  "name": "bakbak-one",
+  "type": "astrotypes:font",
+  "title": "Bakbak One",
+  "description": "Bakbak One brings a single Regular weight of display character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bakbak One Variable",
+    "provider": "google",
+    "import": "Bakbak_One",
+    "variable": "--font-bakbak-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

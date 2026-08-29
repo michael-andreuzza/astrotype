@@ -1,0 +1,21 @@
+{
+  "name": "fenix",
+  "type": "astrotypes:font",
+  "title": "Fenix",
+  "description": "A serif typeface on Google Fonts, Fenix ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Fenix Variable",
+    "provider": "google",
+    "import": "Fenix",
+    "variable": "--font-fenix",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

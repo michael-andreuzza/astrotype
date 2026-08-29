@@ -1,0 +1,21 @@
+{
+  "name": "special-elite",
+  "type": "astrotypes:font",
+  "title": "Special Elite",
+  "description": "Special Elite is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Special Elite Variable",
+    "provider": "google",
+    "import": "Special_Elite",
+    "variable": "--font-special-elite",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "boldonse",
+  "type": "astrotypes:font",
+  "title": "Boldonse",
+  "description": "Preview Boldonse, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Boldonse Variable",
+    "provider": "google",
+    "import": "Boldonse",
+    "variable": "--font-boldonse",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

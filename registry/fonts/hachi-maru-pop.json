@@ -1,0 +1,23 @@
+{
+  "name": "hachi-maru-pop",
+  "type": "astrotypes:font",
+  "title": "Hachi Maru Pop",
+  "description": "Hachi Maru Pop brings a single Regular weight of handwriting character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Hachi Maru Pop Variable",
+    "provider": "google",
+    "import": "Hachi_Maru_Pop",
+    "variable": "--font-hachi-maru-pop",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gulzar",
+  "type": "astrotypes:font",
+  "title": "Gulzar",
+  "description": "Gulzar brings a single Regular weight of serif character from Google Fonts, plus Arabic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Gulzar Variable",
+    "provider": "google",
+    "import": "Gulzar",
+    "variable": "--font-gulzar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

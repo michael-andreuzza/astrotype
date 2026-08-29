@@ -1,0 +1,26 @@
+{
+  "name": "kedebideri",
+  "type": "astrotypes:font",
+  "title": "Kedebideri",
+  "description": "Preview Kedebideri, a sans-serif font on Google Fonts with 6 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kedebideri Variable",
+    "provider": "google",
+    "import": "Kedebideri",
+    "variable": "--font-kedebideri",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "beria-erfe",
+      "latin"
+    ]
+  }
+}

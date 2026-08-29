@@ -1,0 +1,26 @@
+{
+  "name": "rubik-doodle-triangles",
+  "type": "astrotypes:font",
+  "title": "Rubik Doodle Triangles",
+  "description": "Rubik Doodle Triangles is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Doodle Triangles Variable",
+    "provider": "google",
+    "import": "Rubik_Doodle_Triangles",
+    "variable": "--font-rubik-doodle-triangles",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

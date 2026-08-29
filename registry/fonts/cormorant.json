@@ -1,0 +1,28 @@
+{
+  "name": "cormorant",
+  "type": "astrotypes:font",
+  "title": "Cormorant",
+  "description": "Cormorant, a serif face from Google Fonts, ships 5 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Cormorant Variable",
+    "provider": "google",
+    "import": "Cormorant",
+    "variable": "--font-cormorant",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

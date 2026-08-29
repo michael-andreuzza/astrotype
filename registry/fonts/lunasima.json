@@ -1,0 +1,28 @@
+{
+  "name": "lunasima",
+  "type": "astrotypes:font",
+  "title": "Lunasima",
+  "description": "Lunasima is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Lunasima Variable",
+    "provider": "google",
+    "import": "Lunasima",
+    "variable": "--font-lunasima",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

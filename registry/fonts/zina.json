@@ -1,0 +1,19 @@
+{
+  "name": "zina",
+  "type": "astrotypes:font",
+  "title": "Zina",
+  "description": "Zina on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Zina",
+    "provider": "fontshare",
+    "slug": "zina",
+    "variable": "--font-zina",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

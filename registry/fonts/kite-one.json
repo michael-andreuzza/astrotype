@@ -1,0 +1,21 @@
+{
+  "name": "kite-one",
+  "type": "astrotypes:font",
+  "title": "Kite One",
+  "description": "Preview Kite One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kite One Variable",
+    "provider": "google",
+    "import": "Kite_One",
+    "variable": "--font-kite-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

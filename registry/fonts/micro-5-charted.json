@@ -1,0 +1,23 @@
+{
+  "name": "micro-5-charted",
+  "type": "astrotypes:font",
+  "title": "Micro 5 Charted",
+  "description": "A display typeface on Google Fonts, Micro 5 Charted ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Micro 5 Charted Variable",
+    "provider": "google",
+    "import": "Micro_5_Charted",
+    "variable": "--font-micro-5-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

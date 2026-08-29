@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-cz-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite CZ Guides",
+  "description": "Playwrite CZ Guides is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CZ Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_CZ_Guides",
+    "variable": "--font-playwrite-cz-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

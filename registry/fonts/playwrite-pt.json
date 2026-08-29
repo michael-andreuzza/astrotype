@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-pt",
+  "type": "astrotypes:font",
+  "title": "Playwrite PT",
+  "description": "Preview Playwrite PT, a handwriting font on Google Fonts with 4 weights from Thin to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite PT Variable",
+    "provider": "google",
+    "import": "Playwrite_PT",
+    "variable": "--font-playwrite-pt",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

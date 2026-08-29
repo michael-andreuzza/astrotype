@@ -1,0 +1,24 @@
+{
+  "name": "nabla",
+  "type": "astrotypes:font",
+  "title": "Nabla",
+  "description": "Nabla is a display typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Nabla Variable",
+    "provider": "google",
+    "import": "Nabla",
+    "variable": "--font-nabla",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "vietnamese"
+    ]
+  }
+}

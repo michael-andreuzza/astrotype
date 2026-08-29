@@ -1,0 +1,28 @@
+{
+  "name": "golos-text",
+  "type": "astrotypes:font",
+  "title": "Golos Text",
+  "description": "A sans-serif typeface on Google Fonts, Golos Text ships 6 weights from Regular to Black and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Golos Text Variable",
+    "provider": "google",
+    "import": "Golos_Text",
+    "variable": "--font-golos-text",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

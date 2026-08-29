@@ -1,0 +1,31 @@
+{
+  "name": "noto-serif-tc",
+  "type": "astrotypes:font",
+  "title": "Noto Serif TC",
+  "description": "Noto Serif TC is a serif typeface on Google Fonts with 8 weights from ExtraLight to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif TC Variable",
+    "provider": "google",
+    "import": "Noto_Serif_TC",
+    "variable": "--font-noto-serif-tc",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

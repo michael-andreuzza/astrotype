@@ -1,0 +1,20 @@
+{
+  "name": "arapey",
+  "type": "astrotypes:font",
+  "title": "Arapey",
+  "description": "A serif typeface on Google Fonts, Arapey ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Arapey Variable",
+    "provider": "google",
+    "import": "Arapey",
+    "variable": "--font-arapey",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

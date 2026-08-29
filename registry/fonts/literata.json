@@ -1,0 +1,33 @@
+{
+  "name": "literata",
+  "type": "astrotypes:font",
+  "title": "Literata",
+  "description": "Preview Literata, a serif font on Google Fonts with 8 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Literata Variable",
+    "provider": "google",
+    "import": "Literata",
+    "variable": "--font-literata",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

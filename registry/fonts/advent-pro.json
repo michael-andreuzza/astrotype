@@ -1,0 +1,32 @@
+{
+  "name": "advent-pro",
+  "type": "astrotypes:font",
+  "title": "Advent Pro",
+  "description": "Preview Advent Pro, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Advent Pro Variable",
+    "provider": "google",
+    "import": "Advent_Pro",
+    "variable": "--font-advent-pro",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

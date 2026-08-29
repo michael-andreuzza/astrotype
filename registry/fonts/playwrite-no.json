@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-no",
+  "type": "astrotypes:font",
+  "title": "Playwrite NO",
+  "description": "Playwrite NO, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NO Variable",
+    "provider": "google",
+    "import": "Playwrite_NO",
+    "variable": "--font-playwrite-no",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

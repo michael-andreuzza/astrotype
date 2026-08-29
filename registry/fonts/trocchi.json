@@ -1,0 +1,21 @@
+{
+  "name": "trocchi",
+  "type": "astrotypes:font",
+  "title": "Trocchi",
+  "description": "Trocchi is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Trocchi Variable",
+    "provider": "google",
+    "import": "Trocchi",
+    "variable": "--font-trocchi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

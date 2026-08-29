@@ -1,0 +1,20 @@
+{
+  "name": "goudy-bookletter-1911",
+  "type": "astrotypes:font",
+  "title": "Goudy Bookletter 1911",
+  "description": "Goudy Bookletter 1911 is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Goudy Bookletter 1911 Variable",
+    "provider": "google",
+    "import": "Goudy_Bookletter_1911",
+    "variable": "--font-goudy-bookletter-1911",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

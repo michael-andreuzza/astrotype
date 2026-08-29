@@ -1,0 +1,25 @@
+{
+  "name": "vesper-libre",
+  "type": "astrotypes:font",
+  "title": "Vesper Libre",
+  "description": "Preview Vesper Libre, a serif font on Google Fonts with 4 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Vesper Libre Variable",
+    "provider": "google",
+    "import": "Vesper_Libre",
+    "variable": "--font-vesper-libre",
+    "weight": [
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

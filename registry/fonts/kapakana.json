@@ -1,0 +1,23 @@
+{
+  "name": "kapakana",
+  "type": "astrotypes:font",
+  "title": "Kapakana",
+  "description": "A handwriting typeface on Google Fonts, Kapakana ships 2 weights from Light to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Kapakana Variable",
+    "provider": "google",
+    "import": "Kapakana",
+    "variable": "--font-kapakana",
+    "weight": [
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

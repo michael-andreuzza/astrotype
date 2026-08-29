@@ -1,0 +1,28 @@
+{
+  "name": "bodoni-moda-sc",
+  "type": "astrotypes:font",
+  "title": "Bodoni Moda SC",
+  "description": "Bodoni Moda SC is a serif typeface on Google Fonts with 6 weights from Regular to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Bodoni Moda SC Variable",
+    "provider": "google",
+    "import": "Bodoni_Moda_SC",
+    "variable": "--font-bodoni-moda-sc",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "libre-barcode-128",
+  "type": "astrotypes:font",
+  "title": "Libre Barcode 128",
+  "description": "Libre Barcode 128 is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Libre Barcode 128 Variable",
+    "provider": "google",
+    "import": "Libre_Barcode_128",
+    "variable": "--font-libre-barcode-128",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

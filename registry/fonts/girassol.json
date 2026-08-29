@@ -1,0 +1,21 @@
+{
+  "name": "girassol",
+  "type": "astrotypes:font",
+  "title": "Girassol",
+  "description": "Girassol is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Girassol Variable",
+    "provider": "google",
+    "import": "Girassol",
+    "variable": "--font-girassol",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

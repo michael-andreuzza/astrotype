@@ -1,0 +1,23 @@
+{
+  "name": "gwendolyn",
+  "type": "astrotypes:font",
+  "title": "Gwendolyn",
+  "description": "Gwendolyn is a handwriting font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gwendolyn Variable",
+    "provider": "google",
+    "import": "Gwendolyn",
+    "variable": "--font-gwendolyn",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

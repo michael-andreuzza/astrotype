@@ -1,0 +1,26 @@
+{
+  "name": "funnel-display",
+  "type": "astrotypes:font",
+  "title": "Funnel Display",
+  "description": "Funnel Display brings 6 weights from Light to ExtraBold of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Funnel Display Variable",
+    "provider": "google",
+    "import": "Funnel_Display",
+    "variable": "--font-funnel-display",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

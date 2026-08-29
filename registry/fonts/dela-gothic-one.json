@@ -1,0 +1,25 @@
+{
+  "name": "dela-gothic-one",
+  "type": "astrotypes:font",
+  "title": "Dela Gothic One",
+  "description": "Preview Dela Gothic One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Dela Gothic One Variable",
+    "provider": "google",
+    "import": "Dela_Gothic_One",
+    "variable": "--font-dela-gothic-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

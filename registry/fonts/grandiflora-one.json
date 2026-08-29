@@ -1,0 +1,22 @@
+{
+  "name": "grandiflora-one",
+  "type": "astrotypes:font",
+  "title": "Grandiflora One",
+  "description": "Preview Grandiflora One, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Grandiflora One Variable",
+    "provider": "google",
+    "import": "Grandiflora_One",
+    "variable": "--font-grandiflora-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

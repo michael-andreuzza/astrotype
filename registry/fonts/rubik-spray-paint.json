@@ -1,0 +1,24 @@
+{
+  "name": "rubik-spray-paint",
+  "type": "astrotypes:font",
+  "title": "Rubik Spray Paint",
+  "description": "A display typeface on Google Fonts, Rubik Spray Paint ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Spray Paint Variable",
+    "provider": "google",
+    "import": "Rubik_Spray_Paint",
+    "variable": "--font-rubik-spray-paint",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

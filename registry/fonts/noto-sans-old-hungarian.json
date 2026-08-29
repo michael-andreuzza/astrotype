@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-old-hungarian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old Hungarian",
+  "description": "Noto Sans Old Hungarian is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old Hungarian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_Hungarian",
+    "variable": "--font-noto-sans-old-hungarian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-hungarian"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "rubik-broken-fax",
+  "type": "astrotypes:font",
+  "title": "Rubik Broken Fax",
+  "description": "Rubik Broken Fax, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Broken Fax Variable",
+    "provider": "google",
+    "import": "Rubik_Broken_Fax",
+    "variable": "--font-rubik-broken-fax",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

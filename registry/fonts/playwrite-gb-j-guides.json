@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-gb-j-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite GB J Guides",
+  "description": "Preview Playwrite GB J Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite GB J Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_GB_J_Guides",
+    "variable": "--font-playwrite-gb-j-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

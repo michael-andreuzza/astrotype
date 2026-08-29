@@ -1,0 +1,27 @@
+{
+  "name": "bona-nova-sc",
+  "type": "astrotypes:font",
+  "title": "Bona Nova SC",
+  "description": "A serif typeface on Google Fonts, Bona Nova SC ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Bona Nova SC Variable",
+    "provider": "google",
+    "import": "Bona_Nova_SC",
+    "variable": "--font-bona-nova-sc",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

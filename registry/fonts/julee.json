@@ -1,0 +1,21 @@
+{
+  "name": "julee",
+  "type": "astrotypes:font",
+  "title": "Julee",
+  "description": "Julee is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Julee Variable",
+    "provider": "google",
+    "import": "Julee",
+    "variable": "--font-julee",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

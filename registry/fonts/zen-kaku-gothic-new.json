@@ -1,0 +1,27 @@
+{
+  "name": "zen-kaku-gothic-new",
+  "type": "astrotypes:font",
+  "title": "Zen Kaku Gothic New",
+  "description": "Zen Kaku Gothic New is a sans-serif typeface on Google Fonts with 5 weights from Light to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Zen Kaku Gothic New Variable",
+    "provider": "google",
+    "import": "Zen_Kaku_Gothic_New",
+    "variable": "--font-zen-kaku-gothic-new",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

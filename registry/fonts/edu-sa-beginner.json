@@ -1,0 +1,23 @@
+{
+  "name": "edu-sa-beginner",
+  "type": "astrotypes:font",
+  "title": "Edu SA Beginner",
+  "description": "Edu SA Beginner is a handwriting typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu SA Beginner Variable",
+    "provider": "google",
+    "import": "Edu_SA_Beginner",
+    "variable": "--font-edu-sa-beginner",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

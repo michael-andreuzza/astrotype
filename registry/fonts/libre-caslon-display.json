@@ -1,0 +1,21 @@
+{
+  "name": "libre-caslon-display",
+  "type": "astrotypes:font",
+  "title": "Libre Caslon Display",
+  "description": "Libre Caslon Display is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Libre Caslon Display Variable",
+    "provider": "google",
+    "import": "Libre_Caslon_Display",
+    "variable": "--font-libre-caslon-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

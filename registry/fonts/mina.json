@@ -1,0 +1,23 @@
+{
+  "name": "mina",
+  "type": "astrotypes:font",
+  "title": "Mina",
+  "description": "Mina, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mina Variable",
+    "provider": "google",
+    "import": "Mina",
+    "variable": "--font-mina",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

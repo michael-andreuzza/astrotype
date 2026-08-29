@@ -1,0 +1,20 @@
+{
+  "name": "bigshot-one",
+  "type": "astrotypes:font",
+  "title": "Bigshot One",
+  "description": "Bigshot One brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bigshot One Variable",
+    "provider": "google",
+    "import": "Bigshot_One",
+    "variable": "--font-bigshot-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

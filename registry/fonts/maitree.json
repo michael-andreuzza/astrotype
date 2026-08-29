@@ -1,0 +1,28 @@
+{
+  "name": "maitree",
+  "type": "astrotypes:font",
+  "title": "Maitree",
+  "description": "Maitree brings 6 weights from ExtraLight to Bold of serif character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Maitree Variable",
+    "provider": "google",
+    "import": "Maitree",
+    "variable": "--font-maitree",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

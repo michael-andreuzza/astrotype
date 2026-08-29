@@ -1,0 +1,22 @@
+{
+  "name": "elsie",
+  "type": "astrotypes:font",
+  "title": "Elsie",
+  "description": "Preview Elsie, a display font on Google Fonts with 2 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Elsie Variable",
+    "provider": "google",
+    "import": "Elsie",
+    "variable": "--font-elsie",
+    "weight": [
+      "400",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

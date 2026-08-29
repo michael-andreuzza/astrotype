@@ -1,0 +1,22 @@
+{
+  "name": "babylonica",
+  "type": "astrotypes:font",
+  "title": "Babylonica",
+  "description": "Babylonica is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Babylonica Variable",
+    "provider": "google",
+    "import": "Babylonica",
+    "variable": "--font-babylonica",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

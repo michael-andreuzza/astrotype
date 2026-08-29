@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-egyptian-hieroglyphs",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Egyptian Hieroglyphs",
+  "description": "Noto Sans Egyptian Hieroglyphs is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Egyptian Hieroglyphs Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Egyptian_Hieroglyphs",
+    "variable": "--font-noto-sans-egyptian-hieroglyphs",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "egyptian-hieroglyphs",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

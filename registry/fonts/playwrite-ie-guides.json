@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-ie-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite IE Guides",
+  "description": "A handwriting typeface on Google Fonts, Playwrite IE Guides ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IE Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_IE_Guides",
+    "variable": "--font-playwrite-ie-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

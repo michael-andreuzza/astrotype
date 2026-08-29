@@ -1,0 +1,22 @@
+{
+  "name": "ephesis",
+  "type": "astrotypes:font",
+  "title": "Ephesis",
+  "description": "Ephesis, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ephesis Variable",
+    "provider": "google",
+    "import": "Ephesis",
+    "variable": "--font-ephesis",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

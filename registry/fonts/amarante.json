@@ -1,0 +1,21 @@
+{
+  "name": "amarante",
+  "type": "astrotypes:font",
+  "title": "Amarante",
+  "description": "Amarante is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Amarante Variable",
+    "provider": "google",
+    "import": "Amarante",
+    "variable": "--font-amarante",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

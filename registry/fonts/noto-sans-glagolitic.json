@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-glagolitic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Glagolitic",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Glagolitic ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Glagolitic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Glagolitic",
+    "variable": "--font-noto-sans-glagolitic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "glagolitic",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

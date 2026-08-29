@@ -1,0 +1,28 @@
+{
+  "name": "kodchasan",
+  "type": "astrotypes:font",
+  "title": "Kodchasan",
+  "description": "Preview Kodchasan, a sans-serif font on Google Fonts with 6 weights from ExtraLight to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kodchasan Variable",
+    "provider": "google",
+    "import": "Kodchasan",
+    "variable": "--font-kodchasan",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

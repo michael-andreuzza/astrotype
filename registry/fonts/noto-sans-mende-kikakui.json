@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-mende-kikakui",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Mende Kikakui",
+  "description": "Preview Noto Sans Mende Kikakui, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Mende Kikakui Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Mende_Kikakui",
+    "variable": "--font-noto-sans-mende-kikakui",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "mende-kikakui"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "eb-garamond",
+  "type": "astrotypes:font",
+  "title": "EB Garamond",
+  "description": "EB Garamond is a serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "EB Garamond Variable",
+    "provider": "google",
+    "import": "EB_Garamond",
+    "variable": "--font-eb-garamond",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

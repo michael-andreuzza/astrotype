@@ -1,0 +1,28 @@
+{
+  "name": "national-park",
+  "type": "astrotypes:font",
+  "title": "National Park",
+  "description": "National Park brings 7 weights from ExtraLight to ExtraBold of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "National Park Variable",
+    "provider": "google",
+    "import": "National_Park",
+    "variable": "--font-national-park",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

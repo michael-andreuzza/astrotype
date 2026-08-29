@@ -1,0 +1,30 @@
+{
+  "name": "encode-sans-semi-expanded",
+  "type": "astrotypes:font",
+  "title": "Encode Sans Semi Expanded",
+  "description": "Encode Sans Semi Expanded is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Encode Sans Semi Expanded Variable",
+    "provider": "google",
+    "import": "Encode_Sans_Semi_Expanded",
+    "variable": "--font-encode-sans-semi-expanded",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

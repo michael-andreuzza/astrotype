@@ -1,0 +1,21 @@
+{
+  "name": "crete-round",
+  "type": "astrotypes:font",
+  "title": "Crete Round",
+  "description": "A serif typeface on Google Fonts, Crete Round ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Crete Round Variable",
+    "provider": "google",
+    "import": "Crete_Round",
+    "variable": "--font-crete-round",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

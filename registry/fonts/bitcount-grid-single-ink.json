@@ -1,0 +1,29 @@
+{
+  "name": "bitcount-grid-single-ink",
+  "type": "astrotypes:font",
+  "title": "Bitcount Grid Single Ink",
+  "description": "Bitcount Grid Single Ink brings 9 weights from Thin to Black of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Grid Single Ink Variable",
+    "provider": "google",
+    "import": "Bitcount_Grid_Single_Ink",
+    "variable": "--font-bitcount-grid-single-ink",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

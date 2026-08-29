@@ -1,0 +1,29 @@
+{
+  "name": "anek-latin",
+  "type": "astrotypes:font",
+  "title": "Anek Latin",
+  "description": "Anek Latin is a sans-serif typeface on Google Fonts with 8 weights from Thin to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Latin Variable",
+    "provider": "google",
+    "import": "Anek_Latin",
+    "variable": "--font-anek-latin",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

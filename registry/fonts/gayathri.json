@@ -1,0 +1,23 @@
+{
+  "name": "gayathri",
+  "type": "astrotypes:font",
+  "title": "Gayathri",
+  "description": "Gayathri, a sans-serif face from Google Fonts, ships 3 weights from Thin to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gayathri Variable",
+    "provider": "google",
+    "import": "Gayathri",
+    "variable": "--font-gayathri",
+    "weight": [
+      "100",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "malayalam"
+    ]
+  }
+}

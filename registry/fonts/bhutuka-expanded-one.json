@@ -1,0 +1,22 @@
+{
+  "name": "bhutuka-expanded-one",
+  "type": "astrotypes:font",
+  "title": "BhuTuka Expanded One",
+  "description": "BhuTuka Expanded One brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "BhuTuka Expanded One Variable",
+    "provider": "google",
+    "import": "BhuTuka_Expanded_One",
+    "variable": "--font-bhutuka-expanded-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "grape-nuts",
+  "type": "astrotypes:font",
+  "title": "Grape Nuts",
+  "description": "A handwriting typeface on Google Fonts, Grape Nuts ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Grape Nuts Variable",
+    "provider": "google",
+    "import": "Grape_Nuts",
+    "variable": "--font-grape-nuts",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

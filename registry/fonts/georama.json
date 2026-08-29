@@ -1,0 +1,30 @@
+{
+  "name": "georama",
+  "type": "astrotypes:font",
+  "title": "Georama",
+  "description": "A sans-serif typeface on Google Fonts, Georama ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Georama Variable",
+    "provider": "google",
+    "import": "Georama",
+    "variable": "--font-georama",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

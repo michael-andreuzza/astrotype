@@ -1,0 +1,21 @@
+{
+  "name": "monofett",
+  "type": "astrotypes:font",
+  "title": "Monofett",
+  "description": "Preview Monofett, a monospace font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Monofett Variable",
+    "provider": "google",
+    "import": "Monofett",
+    "variable": "--font-monofett",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

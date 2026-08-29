@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-tangsa",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tangsa",
+  "description": "Noto Sans Tangsa, a sans-serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tangsa Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tangsa",
+    "variable": "--font-noto-sans-tangsa",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tangsa"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "dr-sugiyama",
+  "type": "astrotypes:font",
+  "title": "Dr Sugiyama",
+  "description": "Dr Sugiyama, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Dr Sugiyama Variable",
+    "provider": "google",
+    "import": "Dr_Sugiyama",
+    "variable": "--font-dr-sugiyama",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

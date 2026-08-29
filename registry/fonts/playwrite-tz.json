@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-tz",
+  "type": "astrotypes:font",
+  "title": "Playwrite TZ",
+  "description": "Playwrite TZ is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite TZ Variable",
+    "provider": "google",
+    "import": "Playwrite_TZ",
+    "variable": "--font-playwrite-tz",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

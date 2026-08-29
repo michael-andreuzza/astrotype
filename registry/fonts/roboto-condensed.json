@@ -1,0 +1,34 @@
+{
+  "name": "roboto-condensed",
+  "type": "astrotypes:font",
+  "title": "Roboto Condensed",
+  "description": "Roboto Condensed, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Roboto Condensed Variable",
+    "provider": "google",
+    "import": "Roboto_Condensed",
+    "variable": "--font-roboto-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

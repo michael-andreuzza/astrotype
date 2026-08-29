@@ -1,0 +1,19 @@
+{
+  "name": "segment",
+  "type": "astrotypes:font",
+  "title": "Segment",
+  "description": "Segment on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Segment",
+    "provider": "fontshare",
+    "slug": "segment",
+    "variable": "--font-segment",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

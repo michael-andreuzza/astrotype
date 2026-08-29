@@ -1,0 +1,22 @@
+{
+  "name": "tilt-prism",
+  "type": "astrotypes:font",
+  "title": "Tilt Prism",
+  "description": "Tilt Prism brings a single Regular weight of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Tilt Prism Variable",
+    "provider": "google",
+    "import": "Tilt_Prism",
+    "variable": "--font-tilt-prism",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

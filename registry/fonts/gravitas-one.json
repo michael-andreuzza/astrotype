@@ -1,0 +1,20 @@
+{
+  "name": "gravitas-one",
+  "type": "astrotypes:font",
+  "title": "Gravitas One",
+  "description": "Preview Gravitas One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Gravitas One Variable",
+    "provider": "google",
+    "import": "Gravitas_One",
+    "variable": "--font-gravitas-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

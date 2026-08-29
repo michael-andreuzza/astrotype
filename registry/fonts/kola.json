@@ -1,0 +1,19 @@
+{
+  "name": "kola",
+  "type": "astrotypes:font",
+  "title": "Kola",
+  "description": "Kola on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Kola",
+    "provider": "fontshare",
+    "slug": "kola",
+    "variable": "--font-kola",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

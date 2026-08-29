@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-mx-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite MX Guides",
+  "description": "Playwrite MX Guides is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite MX Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_MX_Guides",
+    "variable": "--font-playwrite-mx-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

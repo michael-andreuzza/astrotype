@@ -1,0 +1,22 @@
+{
+  "name": "akaya-kanadaka",
+  "type": "astrotypes:font",
+  "title": "Akaya Kanadaka",
+  "description": "Akaya Kanadaka is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Akaya Kanadaka Variable",
+    "provider": "google",
+    "import": "Akaya_Kanadaka",
+    "variable": "--font-akaya-kanadaka",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

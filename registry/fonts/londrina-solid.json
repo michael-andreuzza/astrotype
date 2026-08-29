@@ -1,0 +1,23 @@
+{
+  "name": "londrina-solid",
+  "type": "astrotypes:font",
+  "title": "Londrina Solid",
+  "description": "Londrina Solid, a display face from Google Fonts, ships 4 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Londrina Solid Variable",
+    "provider": "google",
+    "import": "Londrina_Solid",
+    "variable": "--font-londrina-solid",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

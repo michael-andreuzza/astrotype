@@ -1,0 +1,23 @@
+{
+  "name": "sawarabi-mincho",
+  "type": "astrotypes:font",
+  "title": "Sawarabi Mincho",
+  "description": "Sawarabi Mincho brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Sawarabi Mincho Variable",
+    "provider": "google",
+    "import": "Sawarabi_Mincho",
+    "variable": "--font-sawarabi-mincho",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "braille",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

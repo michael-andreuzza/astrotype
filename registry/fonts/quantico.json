@@ -1,0 +1,21 @@
+{
+  "name": "quantico",
+  "type": "astrotypes:font",
+  "title": "Quantico",
+  "description": "A sans-serif typeface on Google Fonts, Quantico ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Quantico Variable",
+    "provider": "google",
+    "import": "Quantico",
+    "variable": "--font-quantico",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

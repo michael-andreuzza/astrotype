@@ -1,0 +1,25 @@
+{
+  "name": "sansation",
+  "type": "astrotypes:font",
+  "title": "Sansation",
+  "description": "A sans-serif typeface on Google Fonts, Sansation ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sansation Variable",
+    "provider": "google",
+    "import": "Sansation",
+    "variable": "--font-sansation",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

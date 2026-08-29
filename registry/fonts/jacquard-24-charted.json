@@ -1,0 +1,21 @@
+{
+  "name": "jacquard-24-charted",
+  "type": "astrotypes:font",
+  "title": "Jacquard 24 Charted",
+  "description": "Preview Jacquard 24 Charted, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Jacquard 24 Charted Variable",
+    "provider": "google",
+    "import": "Jacquard_24_Charted",
+    "variable": "--font-jacquard-24-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "press-start-2p",
+  "type": "astrotypes:font",
+  "title": "Press Start 2P",
+  "description": "Press Start 2P is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Press Start 2P Variable",
+    "provider": "google",
+    "import": "Press_Start_2P",
+    "variable": "--font-press-start-2p",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "amarna",
+  "type": "astrotypes:font",
+  "title": "Amarna",
+  "description": "A sans-serif typeface on Google Fonts, Amarna ships 7 weights from Thin to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Amarna Variable",
+    "provider": "google",
+    "import": "Amarna",
+    "variable": "--font-amarna",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

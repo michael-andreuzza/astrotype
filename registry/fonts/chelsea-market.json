@@ -1,0 +1,21 @@
+{
+  "name": "chelsea-market",
+  "type": "astrotypes:font",
+  "title": "Chelsea Market",
+  "description": "Preview Chelsea Market, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Chelsea Market Variable",
+    "provider": "google",
+    "import": "Chelsea_Market",
+    "variable": "--font-chelsea-market",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

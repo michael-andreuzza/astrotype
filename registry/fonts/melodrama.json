@@ -1,0 +1,23 @@
+{
+  "name": "melodrama",
+  "type": "astrotypes:font",
+  "title": "Melodrama",
+  "description": "Melodrama on Fontshare (Indian Type Foundry).",
+  "category": "Sans, Display",
+  "font": {
+    "family": "Melodrama",
+    "provider": "fontshare",
+    "slug": "melodrama",
+    "variable": "--font-melodrama",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

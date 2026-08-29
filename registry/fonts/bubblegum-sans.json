@@ -1,0 +1,21 @@
+{
+  "name": "bubblegum-sans",
+  "type": "astrotypes:font",
+  "title": "Bubblegum Sans",
+  "description": "Bubblegum Sans brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bubblegum Sans Variable",
+    "provider": "google",
+    "import": "Bubblegum_Sans",
+    "variable": "--font-bubblegum-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "tajawal",
+  "type": "astrotypes:font",
+  "title": "Tajawal",
+  "description": "Preview Tajawal, a sans-serif font on Google Fonts with 7 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tajawal Variable",
+    "provider": "google",
+    "import": "Tajawal",
+    "variable": "--font-tajawal",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

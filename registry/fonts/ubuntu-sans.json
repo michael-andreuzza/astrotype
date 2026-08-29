@@ -1,0 +1,32 @@
+{
+  "name": "ubuntu-sans",
+  "type": "astrotypes:font",
+  "title": "Ubuntu Sans",
+  "description": "Ubuntu Sans, a sans-serif face from Google Fonts, ships 8 weights from Thin to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ubuntu Sans Variable",
+    "provider": "google",
+    "import": "Ubuntu_Sans",
+    "variable": "--font-ubuntu-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

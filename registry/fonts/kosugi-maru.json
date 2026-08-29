@@ -1,0 +1,23 @@
+{
+  "name": "kosugi-maru",
+  "type": "astrotypes:font",
+  "title": "Kosugi Maru",
+  "description": "Kosugi Maru is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kosugi Maru Variable",
+    "provider": "google",
+    "import": "Kosugi_Maru",
+    "variable": "--font-kosugi-maru",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

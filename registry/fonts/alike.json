@@ -1,0 +1,23 @@
+{
+  "name": "alike",
+  "type": "astrotypes:font",
+  "title": "Alike",
+  "description": "Preview Alike, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Alike Variable",
+    "provider": "google",
+    "import": "Alike",
+    "variable": "--font-alike",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "ranchers",
+  "type": "astrotypes:font",
+  "title": "Ranchers",
+  "description": "A display typeface on Google Fonts, Ranchers ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Ranchers Variable",
+    "provider": "google",
+    "import": "Ranchers",
+    "variable": "--font-ranchers",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

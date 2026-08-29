@@ -1,0 +1,23 @@
+{
+  "name": "gaegu",
+  "type": "astrotypes:font",
+  "title": "Gaegu",
+  "description": "Gaegu is a handwriting font from Google Fonts offering 3 weights from Light to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gaegu Variable",
+    "provider": "google",
+    "import": "Gaegu",
+    "variable": "--font-gaegu",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

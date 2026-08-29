@@ -1,0 +1,23 @@
+{
+  "name": "edu-tas-beginner",
+  "type": "astrotypes:font",
+  "title": "Edu TAS Beginner",
+  "description": "A handwriting typeface on Google Fonts, Edu TAS Beginner ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu TAS Beginner Variable",
+    "provider": "google",
+    "import": "Edu_TAS_Beginner",
+    "variable": "--font-edu-tas-beginner",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

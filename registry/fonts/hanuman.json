@@ -1,0 +1,29 @@
+{
+  "name": "hanuman",
+  "type": "astrotypes:font",
+  "title": "Hanuman",
+  "description": "Preview Hanuman, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Hanuman Variable",
+    "provider": "google",
+    "import": "Hanuman",
+    "variable": "--font-hanuman",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

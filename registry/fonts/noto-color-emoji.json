@@ -1,0 +1,20 @@
+{
+  "name": "noto-color-emoji",
+  "type": "astrotypes:font",
+  "title": "Noto Color Emoji",
+  "description": "Noto Color Emoji, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Color Emoji Variable",
+    "provider": "google",
+    "import": "Noto_Color_Emoji",
+    "variable": "--font-noto-color-emoji",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "emoji"
+    ]
+  }
+}

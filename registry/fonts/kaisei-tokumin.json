@@ -1,0 +1,26 @@
+{
+  "name": "kaisei-tokumin",
+  "type": "astrotypes:font",
+  "title": "Kaisei Tokumin",
+  "description": "A serif typeface on Google Fonts, Kaisei Tokumin ships 4 weights from Regular to ExtraBold and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Kaisei Tokumin Variable",
+    "provider": "google",
+    "import": "Kaisei_Tokumin",
+    "variable": "--font-kaisei-tokumin",
+    "weight": [
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

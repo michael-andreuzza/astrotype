@@ -1,0 +1,22 @@
+{
+  "name": "kumar-one-outline",
+  "type": "astrotypes:font",
+  "title": "Kumar One Outline",
+  "description": "A display typeface on Google Fonts, Kumar One Outline ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Kumar One Outline Variable",
+    "provider": "google",
+    "import": "Kumar_One_Outline",
+    "variable": "--font-kumar-one-outline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gujarati",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

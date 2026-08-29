@@ -1,0 +1,21 @@
+{
+  "name": "princess-sofia",
+  "type": "astrotypes:font",
+  "title": "Princess Sofia",
+  "description": "Preview Princess Sofia, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Princess Sofia Variable",
+    "provider": "google",
+    "import": "Princess_Sofia",
+    "variable": "--font-princess-sofia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

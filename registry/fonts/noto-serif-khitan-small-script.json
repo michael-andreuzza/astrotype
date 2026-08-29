@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-khitan-small-script",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Khitan Small Script",
+  "description": "A serif typeface on Google Fonts, Noto Serif Khitan Small Script ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Khitan Small Script Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Khitan_Small_Script",
+    "variable": "--font-noto-serif-khitan-small-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khitan-small-script",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

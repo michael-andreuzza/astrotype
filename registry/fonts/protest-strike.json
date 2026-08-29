@@ -1,0 +1,24 @@
+{
+  "name": "protest-strike",
+  "type": "astrotypes:font",
+  "title": "Protest Strike",
+  "description": "Protest Strike is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Protest Strike Variable",
+    "provider": "google",
+    "import": "Protest_Strike",
+    "variable": "--font-protest-strike",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

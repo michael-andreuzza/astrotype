@@ -1,0 +1,24 @@
+{
+  "name": "flow-circular",
+  "type": "astrotypes:font",
+  "title": "Flow Circular",
+  "description": "Flow Circular is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Flow Circular Variable",
+    "provider": "google",
+    "import": "Flow_Circular",
+    "variable": "--font-flow-circular",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

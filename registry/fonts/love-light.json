@@ -1,0 +1,22 @@
+{
+  "name": "love-light",
+  "type": "astrotypes:font",
+  "title": "Love Light",
+  "description": "Love Light brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Love Light Variable",
+    "provider": "google",
+    "import": "Love_Light",
+    "variable": "--font-love-light",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

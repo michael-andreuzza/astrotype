@@ -1,0 +1,23 @@
+{
+  "name": "aref-ruqaa-ink",
+  "type": "astrotypes:font",
+  "title": "Aref Ruqaa Ink",
+  "description": "Preview Aref Ruqaa Ink, a serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Aref Ruqaa Ink Variable",
+    "provider": "google",
+    "import": "Aref_Ruqaa_Ink",
+    "variable": "--font-aref-ruqaa-ink",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

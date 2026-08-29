@@ -1,0 +1,20 @@
+{
+  "name": "kranky",
+  "type": "astrotypes:font",
+  "title": "Kranky",
+  "description": "Preview Kranky, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Kranky Variable",
+    "provider": "google",
+    "import": "Kranky",
+    "variable": "--font-kranky",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

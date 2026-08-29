@@ -1,0 +1,22 @@
+{
+  "name": "tiro-tamil",
+  "type": "astrotypes:font",
+  "title": "Tiro Tamil",
+  "description": "A serif typeface on Google Fonts, Tiro Tamil ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Tamil Variable",
+    "provider": "google",
+    "import": "Tiro_Tamil",
+    "variable": "--font-tiro-tamil",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "atkinson-hyperlegible-next",
+  "type": "astrotypes:font",
+  "title": "Atkinson Hyperlegible Next",
+  "description": "Atkinson Hyperlegible Next is a sans-serif typeface on Google Fonts with 7 weights from ExtraLight to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Atkinson Hyperlegible Next Variable",
+    "provider": "google",
+    "import": "Atkinson_Hyperlegible_Next",
+    "variable": "--font-atkinson-hyperlegible-next",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

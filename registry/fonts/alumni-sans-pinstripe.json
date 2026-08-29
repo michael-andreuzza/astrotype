@@ -1,0 +1,24 @@
+{
+  "name": "alumni-sans-pinstripe",
+  "type": "astrotypes:font",
+  "title": "Alumni Sans Pinstripe",
+  "description": "Alumni Sans Pinstripe is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alumni Sans Pinstripe Variable",
+    "provider": "google",
+    "import": "Alumni_Sans_Pinstripe",
+    "variable": "--font-alumni-sans-pinstripe",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

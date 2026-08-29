@@ -1,0 +1,27 @@
+{
+  "name": "winky-sans",
+  "type": "astrotypes:font",
+  "title": "Winky Sans",
+  "description": "Winky Sans is a sans-serif typeface on Google Fonts with 7 weights from Light to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Winky Sans Variable",
+    "provider": "google",
+    "import": "Winky_Sans",
+    "variable": "--font-winky-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

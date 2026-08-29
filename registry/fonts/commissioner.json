@@ -1,0 +1,33 @@
+{
+  "name": "commissioner",
+  "type": "astrotypes:font",
+  "title": "Commissioner",
+  "description": "Preview Commissioner, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Commissioner Variable",
+    "provider": "google",
+    "import": "Commissioner",
+    "variable": "--font-commissioner",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

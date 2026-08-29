@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-rejang",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Rejang",
+  "description": "Preview Noto Sans Rejang, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Rejang Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Rejang",
+    "variable": "--font-noto-sans-rejang",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "rejang"
+    ]
+  }
+}

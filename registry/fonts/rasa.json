@@ -1,0 +1,27 @@
+{
+  "name": "rasa",
+  "type": "astrotypes:font",
+  "title": "Rasa",
+  "description": "Rasa brings 5 weights from Light to Bold of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Rasa Variable",
+    "provider": "google",
+    "import": "Rasa",
+    "variable": "--font-rasa",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "gujarati",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

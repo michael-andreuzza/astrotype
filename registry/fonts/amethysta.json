@@ -1,0 +1,20 @@
+{
+  "name": "amethysta",
+  "type": "astrotypes:font",
+  "title": "Amethysta",
+  "description": "Preview Amethysta, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Amethysta Variable",
+    "provider": "google",
+    "import": "Amethysta",
+    "variable": "--font-amethysta",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

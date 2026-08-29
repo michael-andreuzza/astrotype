@@ -1,0 +1,19 @@
+{
+  "name": "pencerio",
+  "type": "astrotypes:font",
+  "title": "Pencerio",
+  "description": "Pencerio on Fontshare (Indian Type Foundry).",
+  "category": "Script",
+  "font": {
+    "family": "Pencerio",
+    "provider": "fontshare",
+    "slug": "pencerio",
+    "variable": "--font-pencerio",
+    "weight": [
+      "50"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

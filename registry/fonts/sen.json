@@ -1,0 +1,25 @@
+{
+  "name": "sen",
+  "type": "astrotypes:font",
+  "title": "Sen",
+  "description": "Preview Sen, a sans-serif font on Google Fonts with 5 weights from Regular to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sen Variable",
+    "provider": "google",
+    "import": "Sen",
+    "variable": "--font-sen",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "cambay",
+  "type": "astrotypes:font",
+  "title": "Cambay",
+  "description": "Cambay, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cambay Variable",
+    "provider": "google",
+    "import": "Cambay",
+    "variable": "--font-cambay",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

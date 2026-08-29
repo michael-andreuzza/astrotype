@@ -1,0 +1,28 @@
+{
+  "name": "stick-no-bills",
+  "type": "astrotypes:font",
+  "title": "Stick No Bills",
+  "description": "Stick No Bills, a sans-serif face from Google Fonts, ships 7 weights from ExtraLight to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Stick No Bills Variable",
+    "provider": "google",
+    "import": "Stick_No_Bills",
+    "variable": "--font-stick-no-bills",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sinhala"
+    ]
+  }
+}

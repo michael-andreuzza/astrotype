@@ -1,0 +1,26 @@
+{
+  "name": "cormorant-upright",
+  "type": "astrotypes:font",
+  "title": "Cormorant Upright",
+  "description": "Cormorant Upright brings 5 weights from Light to Bold of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Cormorant Upright Variable",
+    "provider": "google",
+    "import": "Cormorant_Upright",
+    "variable": "--font-cormorant-upright",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

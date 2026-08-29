@@ -1,0 +1,23 @@
+{
+  "name": "telma",
+  "type": "astrotypes:font",
+  "title": "Telma",
+  "description": "Telma on Fontshare (Indian Type Foundry).",
+  "category": "Script",
+  "font": {
+    "family": "Telma",
+    "provider": "fontshare",
+    "slug": "telma",
+    "variable": "--font-telma",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

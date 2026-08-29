@@ -1,0 +1,21 @@
+{
+  "name": "peddana",
+  "type": "astrotypes:font",
+  "title": "Peddana",
+  "description": "Peddana brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Peddana Variable",
+    "provider": "google",
+    "import": "Peddana",
+    "variable": "--font-peddana",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

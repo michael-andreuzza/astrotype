@@ -1,0 +1,30 @@
+{
+  "name": "fira-code",
+  "type": "astrotypes:font",
+  "title": "Fira Code",
+  "description": "Preview Fira Code, a monospace font on Google Fonts with 5 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Fira Code Variable",
+    "provider": "google",
+    "import": "Fira_Code",
+    "variable": "--font-fira-code",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "symbols2"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "anek-malayalam",
+  "type": "astrotypes:font",
+  "title": "Anek Malayalam",
+  "description": "Anek Malayalam is a sans-serif font from Google Fonts offering 8 weights from Thin to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Malayalam Variable",
+    "provider": "google",
+    "import": "Anek_Malayalam",
+    "variable": "--font-anek-malayalam",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam"
+    ]
+  }
+}

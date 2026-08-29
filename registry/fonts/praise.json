@@ -1,0 +1,22 @@
+{
+  "name": "praise",
+  "type": "astrotypes:font",
+  "title": "Praise",
+  "description": "Preview Praise, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Praise Variable",
+    "provider": "google",
+    "import": "Praise",
+    "variable": "--font-praise",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

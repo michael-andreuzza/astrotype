@@ -1,0 +1,21 @@
+{
+  "name": "jacquard-24",
+  "type": "astrotypes:font",
+  "title": "Jacquard 24",
+  "description": "Jacquard 24 is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Jacquard 24 Variable",
+    "provider": "google",
+    "import": "Jacquard_24",
+    "variable": "--font-jacquard-24",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

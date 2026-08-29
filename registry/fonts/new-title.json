@@ -1,0 +1,23 @@
+{
+  "name": "new-title",
+  "type": "astrotypes:font",
+  "title": "New Title",
+  "description": "New Title on Fontshare (Indian Type Foundry).",
+  "category": "Sans, Display",
+  "font": {
+    "family": "New Title",
+    "provider": "fontshare",
+    "slug": "new-title",
+    "variable": "--font-new-title",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

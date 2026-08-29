@@ -1,0 +1,29 @@
+{
+  "name": "m-plus-1-code",
+  "type": "astrotypes:font",
+  "title": "M PLUS 1 Code",
+  "description": "M PLUS 1 Code is a monospace typeface on Google Fonts with 7 weights from Thin to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "M PLUS 1 Code Variable",
+    "provider": "google",
+    "import": "M_PLUS_1_Code",
+    "variable": "--font-m-plus-1-code",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

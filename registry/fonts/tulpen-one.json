@@ -1,0 +1,20 @@
+{
+  "name": "tulpen-one",
+  "type": "astrotypes:font",
+  "title": "Tulpen One",
+  "description": "Tulpen One, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Tulpen One Variable",
+    "provider": "google",
+    "import": "Tulpen_One",
+    "variable": "--font-tulpen-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

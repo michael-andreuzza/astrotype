@@ -1,0 +1,23 @@
+{
+  "name": "forum",
+  "type": "astrotypes:font",
+  "title": "Forum",
+  "description": "Forum, a display face from Google Fonts, ships a single Regular weight and Cyrillic support. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Forum Variable",
+    "provider": "google",
+    "import": "Forum",
+    "variable": "--font-forum",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

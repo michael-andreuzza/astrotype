@@ -1,0 +1,21 @@
+{
+  "name": "content",
+  "type": "astrotypes:font",
+  "title": "Content",
+  "description": "Content, a display face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Content Variable",
+    "provider": "google",
+    "import": "Content",
+    "variable": "--font-content",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "khmer"
+    ]
+  }
+}

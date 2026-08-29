@@ -1,0 +1,30 @@
+{
+  "name": "rokkitt",
+  "type": "astrotypes:font",
+  "title": "Rokkitt",
+  "description": "Preview Rokkitt, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Rokkitt Variable",
+    "provider": "google",
+    "import": "Rokkitt",
+    "variable": "--font-rokkitt",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

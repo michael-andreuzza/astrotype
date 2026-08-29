@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-wancho",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Wancho",
+  "description": "Noto Sans Wancho is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Wancho Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Wancho",
+    "variable": "--font-noto-sans-wancho",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "wancho"
+    ]
+  }
+}

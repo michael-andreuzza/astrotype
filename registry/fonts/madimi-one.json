@@ -1,0 +1,23 @@
+{
+  "name": "madimi-one",
+  "type": "astrotypes:font",
+  "title": "Madimi One",
+  "description": "Preview Madimi One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Madimi One Variable",
+    "provider": "google",
+    "import": "Madimi_One",
+    "variable": "--font-madimi-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

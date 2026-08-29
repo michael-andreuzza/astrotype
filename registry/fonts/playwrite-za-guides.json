@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-za-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite ZA Guides",
+  "description": "Playwrite ZA Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ZA Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_ZA_Guides",
+    "variable": "--font-playwrite-za-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "moderustic",
+  "type": "astrotypes:font",
+  "title": "Moderustic",
+  "description": "Moderustic, a sans-serif face from Google Fonts, ships 6 weights from Light to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Moderustic Variable",
+    "provider": "google",
+    "import": "Moderustic",
+    "variable": "--font-moderustic",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

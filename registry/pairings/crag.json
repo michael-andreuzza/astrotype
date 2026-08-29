@@ -1,0 +1,66 @@
+{
+  "id": "fba969b2-daa8-4637-81d1-39df7c908e14",
+  "name": "crag",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Crag - bitter + lora",
+  "description": "Warm long-form serif pairing for story-heavy content.",
+  "category": "serif",
+  "fonts": {
+    "heading": "bitter",
+    "body": "lora"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-bitter)",
+    "--font-body": "var(--font-lora)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-bitter)",
+      "--font-body": "var(--font-lora)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "warm",
+      "narrative"
+    ],
+    "useCase": [
+      "blog",
+      "memoir",
+      "longform"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

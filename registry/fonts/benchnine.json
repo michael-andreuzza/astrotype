@@ -1,0 +1,23 @@
+{
+  "name": "benchnine",
+  "type": "astrotypes:font",
+  "title": "BenchNine",
+  "description": "A sans-serif typeface on Google Fonts, BenchNine ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "BenchNine Variable",
+    "provider": "google",
+    "import": "BenchNine",
+    "variable": "--font-benchnine",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

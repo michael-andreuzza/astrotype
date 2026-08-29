@@ -1,0 +1,24 @@
+{
+  "name": "protest-riot",
+  "type": "astrotypes:font",
+  "title": "Protest Riot",
+  "description": "A display typeface on Google Fonts, Protest Riot ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Protest Riot Variable",
+    "provider": "google",
+    "import": "Protest_Riot",
+    "variable": "--font-protest-riot",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

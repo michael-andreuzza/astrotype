@@ -1,0 +1,21 @@
+{
+  "name": "pally",
+  "type": "astrotypes:font",
+  "title": "Pally",
+  "description": "Pally on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pally",
+    "provider": "fontshare",
+    "slug": "pally",
+    "variable": "--font-pally",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

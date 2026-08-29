@@ -1,0 +1,20 @@
+{
+  "name": "adamina",
+  "type": "astrotypes:font",
+  "title": "Adamina",
+  "description": "Adamina is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Adamina Variable",
+    "provider": "google",
+    "import": "Adamina",
+    "variable": "--font-adamina",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

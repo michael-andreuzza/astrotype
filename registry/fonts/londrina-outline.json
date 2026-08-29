@@ -1,0 +1,20 @@
+{
+  "name": "londrina-outline",
+  "type": "astrotypes:font",
+  "title": "Londrina Outline",
+  "description": "A display typeface on Google Fonts, Londrina Outline ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Londrina Outline Variable",
+    "provider": "google",
+    "import": "Londrina_Outline",
+    "variable": "--font-londrina-outline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

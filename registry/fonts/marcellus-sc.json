@@ -1,0 +1,21 @@
+{
+  "name": "marcellus-sc",
+  "type": "astrotypes:font",
+  "title": "Marcellus SC",
+  "description": "Marcellus SC, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Marcellus SC Variable",
+    "provider": "google",
+    "import": "Marcellus_SC",
+    "variable": "--font-marcellus-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

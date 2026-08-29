@@ -1,0 +1,22 @@
+{
+  "name": "tilt-warp",
+  "type": "astrotypes:font",
+  "title": "Tilt Warp",
+  "description": "Preview Tilt Warp, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Tilt Warp Variable",
+    "provider": "google",
+    "import": "Tilt_Warp",
+    "variable": "--font-tilt-warp",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

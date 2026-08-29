@@ -1,0 +1,21 @@
+{
+  "name": "maiden-orange",
+  "type": "astrotypes:font",
+  "title": "Maiden Orange",
+  "description": "Maiden Orange, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Maiden Orange Variable",
+    "provider": "google",
+    "import": "Maiden_Orange",
+    "variable": "--font-maiden-orange",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

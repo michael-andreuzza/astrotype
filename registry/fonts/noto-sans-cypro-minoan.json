@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-cypro-minoan",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Cypro Minoan",
+  "description": "Noto Sans Cypro Minoan, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Cypro Minoan Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Cypro_Minoan",
+    "variable": "--font-noto-sans-cypro-minoan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cypro-minoan",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

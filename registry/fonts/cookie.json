@@ -1,0 +1,20 @@
+{
+  "name": "cookie",
+  "type": "astrotypes:font",
+  "title": "Cookie",
+  "description": "Cookie is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Cookie Variable",
+    "provider": "google",
+    "import": "Cookie",
+    "variable": "--font-cookie",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

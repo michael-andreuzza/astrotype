@@ -1,0 +1,20 @@
+{
+  "name": "miltonian",
+  "type": "astrotypes:font",
+  "title": "Miltonian",
+  "description": "Miltonian, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Miltonian Variable",
+    "provider": "google",
+    "import": "Miltonian",
+    "variable": "--font-miltonian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

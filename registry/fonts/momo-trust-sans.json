@@ -1,0 +1,28 @@
+{
+  "name": "momo-trust-sans",
+  "type": "astrotypes:font",
+  "title": "Momo Trust Sans",
+  "description": "Momo Trust Sans, a sans-serif face from Google Fonts, ships 7 weights from ExtraLight to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Momo Trust Sans Variable",
+    "provider": "google",
+    "import": "Momo_Trust_Sans",
+    "variable": "--font-momo-trust-sans",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

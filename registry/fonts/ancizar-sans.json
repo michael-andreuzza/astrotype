@@ -1,0 +1,31 @@
+{
+  "name": "ancizar-sans",
+  "type": "astrotypes:font",
+  "title": "Ancizar Sans",
+  "description": "A sans-serif typeface on Google Fonts, Ancizar Sans ships 10 weights from Thin to 1000 and Greek support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ancizar Sans Variable",
+    "provider": "google",
+    "import": "Ancizar_Sans",
+    "variable": "--font-ancizar-sans",
+    "weight": [
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

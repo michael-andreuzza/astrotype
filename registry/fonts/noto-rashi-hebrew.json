@@ -1,0 +1,31 @@
+{
+  "name": "noto-rashi-hebrew",
+  "type": "astrotypes:font",
+  "title": "Noto Rashi Hebrew",
+  "description": "A serif typeface on Google Fonts, Noto Rashi Hebrew ships 9 weights from Thin to Black and Hebrew support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Rashi Hebrew Variable",
+    "provider": "google",
+    "import": "Noto_Rashi_Hebrew",
+    "variable": "--font-noto-rashi-hebrew",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "yarndings-20",
+  "type": "astrotypes:font",
+  "title": "Yarndings 20",
+  "description": "Preview Yarndings 20, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Yarndings 20 Variable",
+    "provider": "google",
+    "import": "Yarndings_20",
+    "variable": "--font-yarndings-20",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "math",
+      "symbols"
+    ]
+  }
+}

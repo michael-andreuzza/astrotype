@@ -1,0 +1,21 @@
+{
+  "name": "vibes",
+  "type": "astrotypes:font",
+  "title": "Vibes",
+  "description": "Vibes brings a single Regular weight of display character from Google Fonts, plus Arabic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Vibes Variable",
+    "provider": "google",
+    "import": "Vibes",
+    "variable": "--font-vibes",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "protest-guerrilla",
+  "type": "astrotypes:font",
+  "title": "Protest Guerrilla",
+  "description": "Protest Guerrilla is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Protest Guerrilla Variable",
+    "provider": "google",
+    "import": "Protest_Guerrilla",
+    "variable": "--font-protest-guerrilla",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

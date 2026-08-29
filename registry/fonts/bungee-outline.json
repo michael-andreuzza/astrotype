@@ -1,0 +1,22 @@
+{
+  "name": "bungee-outline",
+  "type": "astrotypes:font",
+  "title": "Bungee Outline",
+  "description": "Bungee Outline is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Bungee Outline Variable",
+    "provider": "google",
+    "import": "Bungee_Outline",
+    "variable": "--font-bungee-outline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "bitcount-single-ink",
+  "type": "astrotypes:font",
+  "title": "Bitcount Single Ink",
+  "description": "A display typeface on Google Fonts, Bitcount Single Ink ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Single Ink Variable",
+    "provider": "google",
+    "import": "Bitcount_Single_Ink",
+    "variable": "--font-bitcount-single-ink",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

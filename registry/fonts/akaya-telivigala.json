@@ -1,0 +1,22 @@
+{
+  "name": "akaya-telivigala",
+  "type": "astrotypes:font",
+  "title": "Akaya Telivigala",
+  "description": "Preview Akaya Telivigala, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Akaya Telivigala Variable",
+    "provider": "google",
+    "import": "Akaya_Telivigala",
+    "variable": "--font-akaya-telivigala",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

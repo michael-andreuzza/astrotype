@@ -1,0 +1,22 @@
+{
+  "name": "festive",
+  "type": "astrotypes:font",
+  "title": "Festive",
+  "description": "Preview Festive, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Festive Variable",
+    "provider": "google",
+    "import": "Festive",
+    "variable": "--font-festive",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

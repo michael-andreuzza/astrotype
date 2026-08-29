@@ -1,0 +1,24 @@
+{
+  "name": "chocolate-classical-sans",
+  "type": "astrotypes:font",
+  "title": "Chocolate Classical Sans",
+  "description": "Preview Chocolate Classical Sans, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Chocolate Classical Sans Variable",
+    "provider": "google",
+    "import": "Chocolate_Classical_Sans",
+    "variable": "--font-chocolate-classical-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

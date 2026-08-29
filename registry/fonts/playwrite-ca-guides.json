@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-ca-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite CA Guides",
+  "description": "Preview Playwrite CA Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CA Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_CA_Guides",
+    "variable": "--font-playwrite-ca-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "quando",
+  "type": "astrotypes:font",
+  "title": "Quando",
+  "description": "A serif typeface on Google Fonts, Quando ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Quando Variable",
+    "provider": "google",
+    "import": "Quando",
+    "variable": "--font-quando",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

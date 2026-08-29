@@ -1,0 +1,22 @@
+{
+  "name": "arizonia",
+  "type": "astrotypes:font",
+  "title": "Arizonia",
+  "description": "Arizonia, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Arizonia Variable",
+    "provider": "google",
+    "import": "Arizonia",
+    "variable": "--font-arizonia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

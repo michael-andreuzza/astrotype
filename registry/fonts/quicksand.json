@@ -1,0 +1,26 @@
+{
+  "name": "quicksand",
+  "type": "astrotypes:font",
+  "title": "Quicksand",
+  "description": "Quicksand brings 5 weights from Light to Bold of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Quicksand Variable",
+    "provider": "google",
+    "import": "Quicksand",
+    "variable": "--font-quicksand",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

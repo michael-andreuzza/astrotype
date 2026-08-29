@@ -1,0 +1,22 @@
+{
+  "name": "new-tegomin",
+  "type": "astrotypes:font",
+  "title": "New Tegomin",
+  "description": "New Tegomin is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "New Tegomin Variable",
+    "provider": "google",
+    "import": "New_Tegomin",
+    "variable": "--font-new-tegomin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

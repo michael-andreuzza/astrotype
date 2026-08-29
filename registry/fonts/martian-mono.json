@@ -1,0 +1,30 @@
+{
+  "name": "martian-mono",
+  "type": "astrotypes:font",
+  "title": "Martian Mono",
+  "description": "Martian Mono is a monospace typeface on Google Fonts with 8 weights from Thin to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Martian Mono Variable",
+    "provider": "google",
+    "import": "Martian_Mono",
+    "variable": "--font-martian-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

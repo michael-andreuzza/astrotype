@@ -1,0 +1,21 @@
+{
+  "name": "supermercado-one",
+  "type": "astrotypes:font",
+  "title": "Supermercado One",
+  "description": "Supermercado One brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Supermercado One Variable",
+    "provider": "google",
+    "import": "Supermercado_One",
+    "variable": "--font-supermercado-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

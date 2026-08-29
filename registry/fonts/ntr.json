@@ -1,0 +1,21 @@
+{
+  "name": "ntr",
+  "type": "astrotypes:font",
+  "title": "NTR",
+  "description": "A sans-serif typeface on Google Fonts, NTR ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "NTR Variable",
+    "provider": "google",
+    "import": "NTR",
+    "variable": "--font-ntr",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

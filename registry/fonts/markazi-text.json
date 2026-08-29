@@ -1,0 +1,26 @@
+{
+  "name": "markazi-text",
+  "type": "astrotypes:font",
+  "title": "Markazi Text",
+  "description": "Markazi Text brings 4 weights from Regular to Bold of serif character from Google Fonts, plus Arabic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Markazi Text Variable",
+    "provider": "google",
+    "import": "Markazi_Text",
+    "variable": "--font-markazi-text",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

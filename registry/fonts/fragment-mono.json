@@ -1,0 +1,22 @@
+{
+  "name": "fragment-mono",
+  "type": "astrotypes:font",
+  "title": "Fragment Mono",
+  "description": "Fragment Mono is a monospace typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Fragment Mono Variable",
+    "provider": "google",
+    "import": "Fragment_Mono",
+    "variable": "--font-fragment-mono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

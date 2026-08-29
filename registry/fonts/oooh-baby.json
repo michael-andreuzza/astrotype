@@ -1,0 +1,22 @@
+{
+  "name": "oooh-baby",
+  "type": "astrotypes:font",
+  "title": "Oooh Baby",
+  "description": "Preview Oooh Baby, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Oooh Baby Variable",
+    "provider": "google",
+    "import": "Oooh_Baby",
+    "variable": "--font-oooh-baby",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

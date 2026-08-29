@@ -1,0 +1,21 @@
+{
+  "name": "architects-daughter",
+  "type": "astrotypes:font",
+  "title": "Architects Daughter",
+  "description": "Architects Daughter, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Architects Daughter Variable",
+    "provider": "google",
+    "import": "Architects_Daughter",
+    "variable": "--font-architects-daughter",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

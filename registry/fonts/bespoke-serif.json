@@ -1,0 +1,23 @@
+{
+  "name": "bespoke-serif",
+  "type": "astrotypes:font",
+  "title": "Bespoke Serif",
+  "description": "Bespoke Serif on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Bespoke Serif",
+    "provider": "fontshare",
+    "slug": "bespoke-serif",
+    "variable": "--font-bespoke-serif",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

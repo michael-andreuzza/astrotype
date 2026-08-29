@@ -1,0 +1,26 @@
+{
+  "name": "stack-sans-text",
+  "type": "astrotypes:font",
+  "title": "Stack Sans Text",
+  "description": "A sans-serif typeface on Google Fonts, Stack Sans Text ships 6 weights from ExtraLight to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Stack Sans Text Variable",
+    "provider": "google",
+    "import": "Stack_Sans_Text",
+    "variable": "--font-stack-sans-text",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

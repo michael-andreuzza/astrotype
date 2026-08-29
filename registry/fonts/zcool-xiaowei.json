@@ -1,0 +1,21 @@
+{
+  "name": "zcool-xiaowei",
+  "type": "astrotypes:font",
+  "title": "ZCOOL XiaoWei",
+  "description": "Preview ZCOOL XiaoWei, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "ZCOOL XiaoWei Variable",
+    "provider": "google",
+    "import": "ZCOOL_XiaoWei",
+    "variable": "--font-zcool-xiaowei",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

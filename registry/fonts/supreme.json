@@ -1,0 +1,25 @@
+{
+  "name": "supreme",
+  "type": "astrotypes:font",
+  "title": "Supreme",
+  "description": "Supreme on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Supreme",
+    "provider": "fontshare",
+    "slug": "supreme",
+    "variable": "--font-supreme",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

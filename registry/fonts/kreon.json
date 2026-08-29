@@ -1,0 +1,25 @@
+{
+  "name": "kreon",
+  "type": "astrotypes:font",
+  "title": "Kreon",
+  "description": "Kreon brings 5 weights from Light to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Kreon Variable",
+    "provider": "google",
+    "import": "Kreon",
+    "variable": "--font-kreon",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "space-grotesk",
+  "type": "astrotypes:font",
+  "title": "Space Grotesk",
+  "description": "A sans-serif typeface on Google Fonts, Space Grotesk ships 5 weights from Light to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Space Grotesk Variable",
+    "provider": "google",
+    "import": "Space_Grotesk",
+    "variable": "--font-space-grotesk",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

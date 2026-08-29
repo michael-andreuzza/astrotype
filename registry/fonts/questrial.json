@@ -1,0 +1,22 @@
+{
+  "name": "questrial",
+  "type": "astrotypes:font",
+  "title": "Questrial",
+  "description": "A sans-serif typeface on Google Fonts, Questrial ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Questrial Variable",
+    "provider": "google",
+    "import": "Questrial",
+    "variable": "--font-questrial",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

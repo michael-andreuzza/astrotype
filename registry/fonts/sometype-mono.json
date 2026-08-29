@@ -1,0 +1,24 @@
+{
+  "name": "sometype-mono",
+  "type": "astrotypes:font",
+  "title": "Sometype Mono",
+  "description": "Preview Sometype Mono, a monospace font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Sometype Mono Variable",
+    "provider": "google",
+    "import": "Sometype_Mono",
+    "variable": "--font-sometype-mono",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

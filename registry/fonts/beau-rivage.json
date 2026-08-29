@@ -1,0 +1,22 @@
+{
+  "name": "beau-rivage",
+  "type": "astrotypes:font",
+  "title": "Beau Rivage",
+  "description": "A handwriting typeface on Google Fonts, Beau Rivage ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Beau Rivage Variable",
+    "provider": "google",
+    "import": "Beau_Rivage",
+    "variable": "--font-beau-rivage",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

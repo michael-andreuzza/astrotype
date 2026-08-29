@@ -1,0 +1,21 @@
+{
+  "name": "cambo",
+  "type": "astrotypes:font",
+  "title": "Cambo",
+  "description": "A serif typeface on Google Fonts, Cambo ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Cambo Variable",
+    "provider": "google",
+    "import": "Cambo",
+    "variable": "--font-cambo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

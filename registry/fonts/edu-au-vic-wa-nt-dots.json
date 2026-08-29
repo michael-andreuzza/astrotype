@@ -1,0 +1,24 @@
+{
+  "name": "edu-au-vic-wa-nt-dots",
+  "type": "astrotypes:font",
+  "title": "Edu AU VIC WA NT Dots",
+  "description": "Edu AU VIC WA NT Dots is a handwriting font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu AU VIC WA NT Dots Variable",
+    "provider": "google",
+    "import": "Edu_AU_VIC_WA_NT_Dots",
+    "variable": "--font-edu-au-vic-wa-nt-dots",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "gveret-levin",
+  "type": "astrotypes:font",
+  "title": "Gveret Levin",
+  "description": "Preview Gveret Levin, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gveret Levin Variable",
+    "provider": "google",
+    "import": "Gveret_Levin",
+    "variable": "--font-gveret-levin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin"
+    ]
+  }
+}

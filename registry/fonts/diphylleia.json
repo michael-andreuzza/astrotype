@@ -1,0 +1,22 @@
+{
+  "name": "diphylleia",
+  "type": "astrotypes:font",
+  "title": "Diphylleia",
+  "description": "Diphylleia, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Diphylleia Variable",
+    "provider": "google",
+    "import": "Diphylleia",
+    "variable": "--font-diphylleia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

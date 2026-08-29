@@ -1,0 +1,21 @@
+{
+  "name": "bacasime-antique",
+  "type": "astrotypes:font",
+  "title": "Bacasime Antique",
+  "description": "Bacasime Antique is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Bacasime Antique Variable",
+    "provider": "google",
+    "import": "Bacasime_Antique",
+    "variable": "--font-bacasime-antique",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

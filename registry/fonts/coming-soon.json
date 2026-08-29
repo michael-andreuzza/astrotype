@@ -1,0 +1,20 @@
+{
+  "name": "coming-soon",
+  "type": "astrotypes:font",
+  "title": "Coming Soon",
+  "description": "Coming Soon, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Coming Soon Variable",
+    "provider": "google",
+    "import": "Coming_Soon",
+    "variable": "--font-coming-soon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

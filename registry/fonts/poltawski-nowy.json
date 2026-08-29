@@ -1,0 +1,25 @@
+{
+  "name": "poltawski-nowy",
+  "type": "astrotypes:font",
+  "title": "Poltawski Nowy",
+  "description": "A serif typeface on Google Fonts, Poltawski Nowy ships 4 weights from Regular to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Poltawski Nowy Variable",
+    "provider": "google",
+    "import": "Poltawski_Nowy",
+    "variable": "--font-poltawski-nowy",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "labrada",
+  "type": "astrotypes:font",
+  "title": "Labrada",
+  "description": "Labrada is a serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Labrada Variable",
+    "provider": "google",
+    "import": "Labrada",
+    "variable": "--font-labrada",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

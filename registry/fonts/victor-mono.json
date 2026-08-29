@@ -1,0 +1,31 @@
+{
+  "name": "victor-mono",
+  "type": "astrotypes:font",
+  "title": "Victor Mono",
+  "description": "Victor Mono, a monospace face from Google Fonts, ships 7 weights from Thin to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Victor Mono Variable",
+    "provider": "google",
+    "import": "Victor_Mono",
+    "variable": "--font-victor-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

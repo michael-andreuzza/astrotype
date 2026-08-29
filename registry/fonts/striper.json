@@ -1,0 +1,19 @@
+{
+  "name": "striper",
+  "type": "astrotypes:font",
+  "title": "Striper",
+  "description": "Striper on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Striper",
+    "provider": "fontshare",
+    "slug": "striper",
+    "variable": "--font-striper",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

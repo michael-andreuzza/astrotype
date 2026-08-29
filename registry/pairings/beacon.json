@@ -1,0 +1,66 @@
+{
+  "id": "82e72ce6-6670-47a5-913f-3fc3886ba58d",
+  "name": "beacon",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Beacon - nunito + nunito-sans",
+  "description": "Friendly startup-friendly typography stack.",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "nunito",
+    "body": "nunito-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-nunito)",
+    "--font-body": "var(--font-nunito-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-nunito)",
+      "--font-body": "var(--font-nunito-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "friendly",
+      "approachable"
+    ],
+    "useCase": [
+      "startup",
+      "consumer app",
+      "landing page"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "kalam-fontshare",
+  "type": "astrotypes:font",
+  "title": "Kalam",
+  "description": "Kalam on Fontshare (Indian Type Foundry).",
+  "category": "Handwritten",
+  "font": {
+    "family": "Kalam",
+    "provider": "fontshare",
+    "slug": "kalam",
+    "variable": "--font-kalam-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

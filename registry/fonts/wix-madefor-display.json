@@ -1,0 +1,28 @@
+{
+  "name": "wix-madefor-display",
+  "type": "astrotypes:font",
+  "title": "Wix Madefor Display",
+  "description": "Wix Madefor Display is a sans-serif typeface on Google Fonts with 5 weights from Regular to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Wix Madefor Display Variable",
+    "provider": "google",
+    "import": "Wix_Madefor_Display",
+    "variable": "--font-wix-madefor-display",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

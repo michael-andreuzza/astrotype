@@ -1,0 +1,27 @@
+{
+  "name": "fira-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Fira Sans",
+  "description": "Fira Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Fira Sans",
+    "provider": "fontshare",
+    "slug": "fira-sans",
+    "variable": "--font-fira-sans-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "noto-sans-brahmi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Brahmi",
+  "description": "Noto Sans Brahmi is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Brahmi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Brahmi",
+    "variable": "--font-noto-sans-brahmi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "brahmi",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

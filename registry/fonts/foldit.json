@@ -1,0 +1,30 @@
+{
+  "name": "foldit",
+  "type": "astrotypes:font",
+  "title": "Foldit",
+  "description": "A display typeface on Google Fonts, Foldit ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Foldit Variable",
+    "provider": "google",
+    "import": "Foldit",
+    "variable": "--font-foldit",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "anton-sc",
+  "type": "astrotypes:font",
+  "title": "Anton SC",
+  "description": "Anton SC, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anton SC Variable",
+    "provider": "google",
+    "import": "Anton_SC",
+    "variable": "--font-anton-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "mukta-mahee",
+  "type": "astrotypes:font",
+  "title": "Mukta Mahee",
+  "description": "Mukta Mahee brings 7 weights from ExtraLight to ExtraBold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mukta Mahee Variable",
+    "provider": "google",
+    "import": "Mukta_Mahee",
+    "variable": "--font-mukta-mahee",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

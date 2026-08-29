@@ -1,0 +1,33 @@
+{
+  "name": "murecho",
+  "type": "astrotypes:font",
+  "title": "Murecho",
+  "description": "Murecho brings 9 weights from Thin to Black of sans-serif character from Google Fonts, plus Cyrillic and Greek support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Murecho Variable",
+    "provider": "google",
+    "import": "Murecho",
+    "variable": "--font-murecho",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

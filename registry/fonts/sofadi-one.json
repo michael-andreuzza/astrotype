@@ -1,0 +1,20 @@
+{
+  "name": "sofadi-one",
+  "type": "astrotypes:font",
+  "title": "Sofadi One",
+  "description": "Sofadi One brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Sofadi One Variable",
+    "provider": "google",
+    "import": "Sofadi_One",
+    "variable": "--font-sofadi-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

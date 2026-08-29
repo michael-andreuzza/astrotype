@@ -1,0 +1,27 @@
+{
+  "name": "yantramanav",
+  "type": "astrotypes:font",
+  "title": "Yantramanav",
+  "description": "Yantramanav is a sans-serif typeface on Google Fonts with 6 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Yantramanav Variable",
+    "provider": "google",
+    "import": "Yantramanav",
+    "variable": "--font-yantramanav",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

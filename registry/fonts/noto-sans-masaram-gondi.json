@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-masaram-gondi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Masaram Gondi",
+  "description": "Noto Sans Masaram Gondi, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Masaram Gondi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Masaram_Gondi",
+    "variable": "--font-noto-sans-masaram-gondi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "masaram-gondi"
+    ]
+  }
+}

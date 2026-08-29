@@ -1,0 +1,21 @@
+{
+  "name": "castoro",
+  "type": "astrotypes:font",
+  "title": "Castoro",
+  "description": "Castoro, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Castoro Variable",
+    "provider": "google",
+    "import": "Castoro",
+    "variable": "--font-castoro",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

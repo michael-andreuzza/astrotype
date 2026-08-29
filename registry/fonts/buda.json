@@ -1,0 +1,20 @@
+{
+  "name": "buda",
+  "type": "astrotypes:font",
+  "title": "Buda",
+  "description": "A display typeface on Google Fonts, Buda ships a single Light weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Buda Variable",
+    "provider": "google",
+    "import": "Buda",
+    "variable": "--font-buda",
+    "weight": [
+      "300"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

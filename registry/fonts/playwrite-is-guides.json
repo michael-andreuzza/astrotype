@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-is-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite IS Guides",
+  "description": "Playwrite IS Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IS Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_IS_Guides",
+    "variable": "--font-playwrite-is-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

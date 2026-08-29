@@ -1,0 +1,24 @@
+{
+  "name": "rubik-puddles",
+  "type": "astrotypes:font",
+  "title": "Rubik Puddles",
+  "description": "Rubik Puddles brings a single Regular weight of display character from Google Fonts, plus Cyrillic and Hebrew support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Puddles Variable",
+    "provider": "google",
+    "import": "Rubik_Puddles",
+    "variable": "--font-rubik-puddles",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

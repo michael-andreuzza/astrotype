@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-cu-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite CU Guides",
+  "description": "Preview Playwrite CU Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CU Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_CU_Guides",
+    "variable": "--font-playwrite-cu-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

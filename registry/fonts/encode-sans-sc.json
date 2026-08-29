@@ -1,0 +1,30 @@
+{
+  "name": "encode-sans-sc",
+  "type": "astrotypes:font",
+  "title": "Encode Sans SC",
+  "description": "Encode Sans SC, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Encode Sans SC Variable",
+    "provider": "google",
+    "import": "Encode_Sans_SC",
+    "variable": "--font-encode-sans-sc",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

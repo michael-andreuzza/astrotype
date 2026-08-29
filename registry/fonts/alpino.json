@@ -1,0 +1,24 @@
+{
+  "name": "alpino",
+  "type": "astrotypes:font",
+  "title": "Alpino",
+  "description": "Alpino on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alpino",
+    "provider": "fontshare",
+    "slug": "alpino",
+    "variable": "--font-alpino",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

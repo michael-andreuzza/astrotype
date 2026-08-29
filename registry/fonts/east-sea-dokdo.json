@@ -1,0 +1,21 @@
+{
+  "name": "east-sea-dokdo",
+  "type": "astrotypes:font",
+  "title": "East Sea Dokdo",
+  "description": "East Sea Dokdo is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "East Sea Dokdo Variable",
+    "provider": "google",
+    "import": "East_Sea_Dokdo",
+    "variable": "--font-east-sea-dokdo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

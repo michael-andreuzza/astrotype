@@ -1,0 +1,21 @@
+{
+  "name": "hammersmith-one",
+  "type": "astrotypes:font",
+  "title": "Hammersmith One",
+  "description": "Preview Hammersmith One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hammersmith One Variable",
+    "provider": "google",
+    "import": "Hammersmith_One",
+    "variable": "--font-hammersmith-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

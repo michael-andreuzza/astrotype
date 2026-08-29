@@ -1,0 +1,25 @@
+{
+  "name": "noto-serif-yezidi",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Yezidi",
+  "description": "Noto Serif Yezidi, a serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Yezidi Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Yezidi",
+    "variable": "--font-noto-serif-yezidi",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "yezidi"
+    ]
+  }
+}

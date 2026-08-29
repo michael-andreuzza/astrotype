@@ -1,0 +1,22 @@
+{
+  "name": "rakkas",
+  "type": "astrotypes:font",
+  "title": "Rakkas",
+  "description": "Rakkas brings a single Regular weight of display character from Google Fonts, plus Arabic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rakkas Variable",
+    "provider": "google",
+    "import": "Rakkas",
+    "variable": "--font-rakkas",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

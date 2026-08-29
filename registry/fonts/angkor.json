@@ -1,0 +1,21 @@
+{
+  "name": "angkor",
+  "type": "astrotypes:font",
+  "title": "Angkor",
+  "description": "A display typeface on Google Fonts, Angkor ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Angkor Variable",
+    "provider": "google",
+    "import": "Angkor",
+    "variable": "--font-angkor",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

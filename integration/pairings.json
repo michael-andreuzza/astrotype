@@ -1,0 +1,2073 @@
+[
+  {
+    "label": "Abalone",
+    "slug": "plus-jakarta-sans+inter",
+    "headingFamily": "Plus Jakarta Sans",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Acacia",
+    "slug": "playfair-display+dm-sans",
+    "headingFamily": "Playfair Display",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Playfair+Display:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Agate",
+    "slug": "ibm-plex-sans+inter",
+    "headingFamily": "IBM Plex Sans",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Alpine",
+    "slug": "eb-garamond+inter",
+    "headingFamily": "EB Garamond",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=EB+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Amber",
+    "slug": "lora+nunito-sans",
+    "headingFamily": "Lora",
+    "bodyFamily": "Nunito Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Amulya + Synonym",
+    "slug": "amulya+synonym",
+    "headingFamily": "Amulya",
+    "bodyFamily": "Synonym",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=amulya%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=synonym%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Anchor",
+    "slug": "merriweather+mulish",
+    "headingFamily": "Merriweather",
+    "bodyFamily": "Mulish",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Mulish:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Anvil",
+    "slug": "cormorant-garamond+raleway",
+    "headingFamily": "Cormorant Garamond",
+    "bodyFamily": "Raleway",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Raleway:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Apex",
+    "slug": "noto-serif+noto-sans",
+    "headingFamily": "Noto Serif",
+    "bodyFamily": "Noto Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Noto+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Noto+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Archivo + Ranade",
+    "slug": "archivo-fontshare+ranade",
+    "headingFamily": "Archivo",
+    "bodyFamily": "Ranade",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=archivo%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=ranade%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Aria",
+    "slug": "outfit+libre-baskerville",
+    "headingFamily": "Outfit",
+    "bodyFamily": "Libre Baskerville",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Outfit:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Libre+Baskerville:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Array + Khand",
+    "slug": "array+khand-fontshare",
+    "headingFamily": "Array",
+    "bodyFamily": "Khand",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=array%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=khand%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Atlas",
+    "slug": "plus-jakarta-sans+pt-serif",
+    "headingFamily": "Plus Jakarta Sans",
+    "bodyFamily": "PT Serif",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=PT+Serif:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Aurora",
+    "slug": "manrope+dm-sans",
+    "headingFamily": "Manrope",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Manrope:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Azimuth",
+    "slug": "outfit+ibm-plex-sans",
+    "headingFamily": "Outfit",
+    "bodyFamily": "IBM Plex Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Outfit:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Badger",
+    "slug": "bricolage-grotesque+figtree",
+    "headingFamily": "Bricolage Grotesque",
+    "bodyFamily": "Figtree",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Figtree:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ballad",
+    "slug": "allura+work-sans",
+    "headingFamily": "Allura",
+    "bodyFamily": "Work Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Allura:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Barley",
+    "slug": "roboto",
+    "headingFamily": "Roboto",
+    "bodyFamily": "Roboto",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Basil",
+    "slug": "source-sans-3",
+    "headingFamily": "Source Sans 3",
+    "bodyFamily": "Source Sans 3",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Beacon",
+    "slug": "nunito+nunito-sans",
+    "headingFamily": "Nunito",
+    "bodyFamily": "Nunito Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Nunito:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Bebas Neue + Nunito",
+    "slug": "bebas-neue-fontshare+nunito-fontshare",
+    "headingFamily": "Bebas Neue",
+    "bodyFamily": "Nunito",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=bebas-neue%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=nunito%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Bebas Neue + Zodiak",
+    "slug": "bebas-neue-fontshare+zodiak",
+    "headingFamily": "Bebas Neue",
+    "bodyFamily": "Zodiak",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=bebas-neue%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=zodiak%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Bespoke Stencil + Supreme",
+    "slug": "bespoke-stencil+supreme",
+    "headingFamily": "Bespoke Stencil",
+    "bodyFamily": "Supreme",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=bespoke-stencil%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=supreme%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Bevellier + Satoshi",
+    "slug": "bevellier+satoshi",
+    "headingFamily": "Bevellier",
+    "bodyFamily": "Satoshi",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=bevellier%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=satoshi%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Birch",
+    "slug": "anton+work-sans",
+    "headingFamily": "Anton",
+    "bodyFamily": "Work Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Anton:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Bison",
+    "slug": "oswald+barlow",
+    "headingFamily": "Oswald",
+    "bodyFamily": "Barlow",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Oswald:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Barlow:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Blackboard",
+    "slug": "archivo-black+archivo",
+    "headingFamily": "Archivo Black",
+    "bodyFamily": "Archivo",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Archivo+Black:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Archivo:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Blizzard",
+    "slug": "lexend",
+    "headingFamily": "Lexend",
+    "bodyFamily": "Lexend",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lexend:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Bluebird",
+    "slug": "schibsted-grotesk+karla",
+    "headingFamily": "Schibsted Grotesk",
+    "bodyFamily": "Karla",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Karla:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Boska + General Sans",
+    "slug": "boska+general-sans",
+    "headingFamily": "Boska",
+    "bodyFamily": "General Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=boska%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=general-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Boska + Switzer",
+    "slug": "boska+switzer",
+    "headingFamily": "Boska",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=boska%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Briar",
+    "slug": "eb-garamond+crimson-text",
+    "headingFamily": "EB Garamond",
+    "bodyFamily": "Crimson Text",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=EB+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Crimson+Text:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Britney + Quicksand",
+    "slug": "britney+quicksand-fontshare",
+    "headingFamily": "Britney",
+    "bodyFamily": "Quicksand",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=britney%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=quicksand%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Bronze",
+    "slug": "cormorant-garamond+lora",
+    "headingFamily": "Cormorant Garamond",
+    "bodyFamily": "Lora",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Brook",
+    "slug": "sora+public-sans",
+    "headingFamily": "Sora",
+    "bodyFamily": "Public Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Sora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Brushwood",
+    "slug": "urbanist+libre-franklin",
+    "headingFamily": "Urbanist",
+    "bodyFamily": "Libre Franklin",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Urbanist:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Butte",
+    "slug": "quicksand+cabin",
+    "headingFamily": "Quicksand",
+    "bodyFamily": "Cabin",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Quicksand:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Cabin:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Byte",
+    "slug": "bungee+public-sans",
+    "headingFamily": "Bungee",
+    "bodyFamily": "Public Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bungee:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cabinet Grotesk + Satoshi",
+    "slug": "cabinet-grotesk+satoshi",
+    "headingFamily": "Cabinet Grotesk",
+    "bodyFamily": "Satoshi",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=satoshi%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Caldera",
+    "slug": "jost+rubik",
+    "headingFamily": "Jost",
+    "bodyFamily": "Rubik",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Jost:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Rubik:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Canvas",
+    "slug": "public-sans+lato",
+    "headingFamily": "Public Sans",
+    "bodyFamily": "Lato",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Lato:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cardinal",
+    "slug": "red-hat-display",
+    "headingFamily": "Red Hat Display",
+    "bodyFamily": "Red Hat Display",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cedar",
+    "slug": "poppins+hind",
+    "headingFamily": "Poppins",
+    "bodyFamily": "Hind",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Hind:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Chalk",
+    "slug": "inter-tight+open-sans",
+    "headingFamily": "Inter Tight",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inter+Tight:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Chapbook",
+    "slug": "satisfy+raleway",
+    "headingFamily": "Satisfy",
+    "bodyFamily": "Raleway",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Satisfy:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Raleway:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Chillax + Synonym",
+    "slug": "chillax+synonym",
+    "headingFamily": "Chillax",
+    "bodyFamily": "Synonym",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=chillax%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=synonym%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Chisel",
+    "slug": "figtree+overpass",
+    "headingFamily": "Figtree",
+    "bodyFamily": "Overpass",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Figtree:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Overpass:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Chubbo + Supreme",
+    "slug": "chubbo+supreme",
+    "headingFamily": "Chubbo",
+    "bodyFamily": "Supreme",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=chubbo%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=supreme%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Cipher",
+    "slug": "pacifico+lato",
+    "headingFamily": "Pacifico",
+    "bodyFamily": "Lato",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Pacifico:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Lato:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Circuit",
+    "slug": "ibm-plex-mono+open-sans",
+    "headingFamily": "IBM Plex Mono",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Citadel",
+    "slug": "bitter+open-sans",
+    "headingFamily": "Bitter",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bitter:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Clash Display + Archivo",
+    "slug": "clash-display+archivo-fontshare",
+    "headingFamily": "Clash Display",
+    "bodyFamily": "Archivo",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=clash-display%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=archivo%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Classic Code",
+    "slug": "merriweather+source-sans-3",
+    "headingFamily": "Merriweather",
+    "bodyFamily": "Source Sans 3",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Clean Friendly",
+    "slug": "poppins+open-sans",
+    "headingFamily": "Poppins",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cobalt",
+    "slug": "roboto-slab+roboto",
+    "headingFamily": "Roboto Slab",
+    "bodyFamily": "Roboto",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto+Slab:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Roboto:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Codec",
+    "slug": "righteous+lato",
+    "headingFamily": "Righteous",
+    "bodyFamily": "Lato",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Righteous:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Lato:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Comet",
+    "slug": "pt-serif+pt-sans",
+    "headingFamily": "PT Serif",
+    "bodyFamily": "PT Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=PT+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=PT+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Comico + Zodiak",
+    "slug": "comico+zodiak",
+    "headingFamily": "Comico",
+    "bodyFamily": "Zodiak",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=comico%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=zodiak%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Compass",
+    "slug": "fjalla-one+josefin-sans",
+    "headingFamily": "Fjalla One",
+    "bodyFamily": "Josefin Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Fjalla+One:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Coral",
+    "slug": "montserrat+karla",
+    "headingFamily": "Montserrat",
+    "bodyFamily": "Karla",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Montserrat:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Karla:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Corbel",
+    "slug": "exo-2+titillium-web",
+    "headingFamily": "Exo 2",
+    "bodyFamily": "Titillium Web",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Exo+2:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Titillium+Web:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cormorant",
+    "slug": "barlow-condensed+barlow",
+    "headingFamily": "Barlow Condensed",
+    "bodyFamily": "Barlow",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Barlow:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Crag",
+    "slug": "bitter+lora",
+    "headingFamily": "Bitter",
+    "bodyFamily": "Lora",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bitter:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Crescent",
+    "slug": "josefin-sans+raleway",
+    "headingFamily": "Josefin Sans",
+    "bodyFamily": "Raleway",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Raleway:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Crowbar",
+    "slug": "cabin+mukta",
+    "headingFamily": "Cabin",
+    "bodyFamily": "Mukta",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cabin:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Mukta:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Crystal",
+    "slug": "saira+ubuntu",
+    "headingFamily": "Saira",
+    "bodyFamily": "Ubuntu",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Saira:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Ubuntu:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Cypress",
+    "slug": "heebo+assistant",
+    "headingFamily": "Heebo",
+    "bodyFamily": "Assistant",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Heebo:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Assistant:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Delta",
+    "slug": "space-grotesk+manrope",
+    "headingFamily": "Space Grotesk",
+    "bodyFamily": "Manrope",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Manrope:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Denim",
+    "slug": "merriweather-sans+inter",
+    "headingFamily": "Merriweather Sans",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Desert",
+    "slug": "barlow+noto-sans",
+    "headingFamily": "Barlow",
+    "bodyFamily": "Noto Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Noto+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Distinct Balanced",
+    "slug": "dm-sans",
+    "headingFamily": "DM Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Dune",
+    "slug": "lora+figtree",
+    "headingFamily": "Lora",
+    "bodyFamily": "Figtree",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Figtree:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Eagle",
+    "slug": "inter-tight+public-sans",
+    "headingFamily": "Inter Tight",
+    "bodyFamily": "Public Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inter+Tight:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Eddy",
+    "slug": "sora+mulish",
+    "headingFamily": "Sora",
+    "bodyFamily": "Mulish",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Sora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Mulish:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Editorial Modern Hybrid",
+    "slug": "lora+inter",
+    "headingFamily": "Lora",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Elegant Editorial",
+    "slug": "playfair-display+source-sans-3",
+    "headingFamily": "Playfair Display",
+    "bodyFamily": "Source Sans 3",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Playfair+Display:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ember",
+    "slug": "plus-jakarta-sans+dm-sans",
+    "headingFamily": "Plus Jakarta Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Equinox",
+    "slug": "playfair-display+inter",
+    "headingFamily": "Playfair Display",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Playfair+Display:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Erode + Recia",
+    "slug": "erode+recia",
+    "headingFamily": "Erode",
+    "bodyFamily": "Recia",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=erode%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=recia%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Excon + Ranade",
+    "slug": "excon+ranade",
+    "headingFamily": "Excon",
+    "bodyFamily": "Ranade",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=excon%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=ranade%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Expose + Bespoke Sans",
+    "slug": "expose+bespoke-sans",
+    "headingFamily": "Expose",
+    "bodyFamily": "Bespoke Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=expose%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=bespoke-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Fjord",
+    "slug": "merriweather+inter",
+    "headingFamily": "Merriweather",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Flint",
+    "slug": "cormorant-garamond+inter",
+    "headingFamily": "Cormorant Garamond",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Fogbank",
+    "slug": "noto-serif+inter",
+    "headingFamily": "Noto Serif",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Noto+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Forge",
+    "slug": "outfit+inter",
+    "headingFamily": "Outfit",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Outfit:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Fossil",
+    "slug": "manrope+inter",
+    "headingFamily": "Manrope",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Manrope:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Frame",
+    "slug": "archivo-black+source-sans-3",
+    "headingFamily": "Archivo Black",
+    "bodyFamily": "Source Sans 3",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Archivo+Black:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Frost",
+    "slug": "bricolage-grotesque+inter",
+    "headingFamily": "Bricolage Grotesque",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Galaxy",
+    "slug": "roboto+inter",
+    "headingFamily": "Roboto",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Gambarino + Switzer",
+    "slug": "gambarino+switzer",
+    "headingFamily": "Gambarino",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=gambarino%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Garnet",
+    "slug": "source-sans-3+inter",
+    "headingFamily": "Source Sans 3",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Gecko",
+    "slug": "nunito+inter",
+    "headingFamily": "Nunito",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Nunito:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "General Sans + Gambetta",
+    "slug": "general-sans+gambetta",
+    "headingFamily": "General Sans",
+    "bodyFamily": "Gambetta",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=general-sans%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=gambetta%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "General Sans + General Sans",
+    "slug": "general-sans",
+    "headingFamily": "General Sans",
+    "bodyFamily": "General Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=general-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Glacier",
+    "slug": "anton+inter",
+    "headingFamily": "Anton",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Anton:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Glen",
+    "slug": "oswald+inter",
+    "headingFamily": "Oswald",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Oswald:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Glyph",
+    "slug": "archivo-black+inter",
+    "headingFamily": "Archivo Black",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Archivo+Black:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Granite",
+    "slug": "lexend+inter",
+    "headingFamily": "Lexend",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lexend:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Graphite",
+    "slug": "schibsted-grotesk+inter",
+    "headingFamily": "Schibsted Grotesk",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Grebe",
+    "slug": "sora+inter",
+    "headingFamily": "Sora",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Sora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Grove",
+    "slug": "urbanist+inter",
+    "headingFamily": "Urbanist",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Urbanist:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Gull",
+    "slug": "quicksand+inter",
+    "headingFamily": "Quicksand",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Quicksand:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Harbor",
+    "slug": "jost+inter",
+    "headingFamily": "Jost",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Jost:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Harvest",
+    "slug": "public-sans+inter",
+    "headingFamily": "Public Sans",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Haven",
+    "slug": "red-hat-display+inter",
+    "headingFamily": "Red Hat Display",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Hawthorn",
+    "slug": "poppins+inter",
+    "headingFamily": "Poppins",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Hazel",
+    "slug": "inter-tight+inter",
+    "headingFamily": "Inter Tight",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inter+Tight:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Heath",
+    "slug": "figtree+inter",
+    "headingFamily": "Figtree",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Figtree:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Heron",
+    "slug": "bitter+inter",
+    "headingFamily": "Bitter",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bitter:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Hoarfrost",
+    "slug": "roboto-slab+inter",
+    "headingFamily": "Roboto Slab",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto+Slab:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Horizon",
+    "slug": "pt-serif+inter",
+    "headingFamily": "PT Serif",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=PT+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ibis",
+    "slug": "fjalla-one+inter",
+    "headingFamily": "Fjalla One",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Fjalla+One:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Inkwell",
+    "slug": "montserrat+inter",
+    "headingFamily": "Montserrat",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Montserrat:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Interlude",
+    "slug": "instrument-sans+instrument-serif",
+    "headingFamily": "Instrument Sans",
+    "bodyFamily": "Instrument Serif",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Instrument+Serif:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Iris",
+    "slug": "exo-2+inter",
+    "headingFamily": "Exo 2",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Exo+2:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Islet",
+    "slug": "barlow-condensed+inter",
+    "headingFamily": "Barlow Condensed",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ivory",
+    "slug": "josefin-sans+inter",
+    "headingFamily": "Josefin Sans",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Jade",
+    "slug": "cabin+inter",
+    "headingFamily": "Cabin",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cabin:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Jasper",
+    "slug": "saira+inter",
+    "headingFamily": "Saira",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Saira:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Jetty",
+    "slug": "heebo+inter",
+    "headingFamily": "Heebo",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Heebo:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Kestrel",
+    "slug": "space-grotesk+inter",
+    "headingFamily": "Space Grotesk",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Khand + Hind",
+    "slug": "khand-fontshare+hind-fontshare",
+    "headingFamily": "Khand",
+    "bodyFamily": "Hind",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=khand%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=hind%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Khand + Switzer",
+    "slug": "khand-fontshare+switzer",
+    "headingFamily": "Khand",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=khand%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Lagoon",
+    "slug": "barlow+inter",
+    "headingFamily": "Barlow",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Latitude",
+    "slug": "ibm-plex-sans+dm-sans",
+    "headingFamily": "IBM Plex Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lattice",
+    "slug": "aboreto+merriweather",
+    "headingFamily": "Aboreto",
+    "bodyFamily": "Merriweather",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Aboreto:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ledger",
+    "slug": "eb-garamond+dm-sans",
+    "headingFamily": "EB Garamond",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=EB+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lichen",
+    "slug": "lora+dm-sans",
+    "headingFamily": "Lora",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lighthouse",
+    "slug": "merriweather+dm-sans",
+    "headingFamily": "Merriweather",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Limestone",
+    "slug": "cormorant-garamond+dm-sans",
+    "headingFamily": "Cormorant Garamond",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lotus",
+    "slug": "noto-serif+dm-sans",
+    "headingFamily": "Noto Serif",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Noto+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lumen",
+    "slug": "outfit+dm-sans",
+    "headingFamily": "Outfit",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Outfit:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lynx",
+    "slug": "bricolage-grotesque+dm-sans",
+    "headingFamily": "Bricolage Grotesque",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Lyric",
+    "slug": "shadows-into-light+inter",
+    "headingFamily": "Shadows Into Light",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Shadows+Into+Light:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Magnet",
+    "slug": "roboto+dm-sans",
+    "headingFamily": "Roboto",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Malachite",
+    "slug": "source-sans-3+dm-sans",
+    "headingFamily": "Source Sans 3",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Maple",
+    "slug": "nunito+dm-sans",
+    "headingFamily": "Nunito",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Nunito:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Marble",
+    "slug": "anton+dm-sans",
+    "headingFamily": "Anton",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Anton:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Marlin",
+    "slug": "oswald+dm-sans",
+    "headingFamily": "Oswald",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Oswald:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Matrix",
+    "slug": "alfa-slab-one+libre-baskerville",
+    "headingFamily": "Alfa Slab One",
+    "bodyFamily": "Libre Baskerville",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Alfa+Slab+One:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Libre+Baskerville:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Meridian",
+    "slug": "archivo-black+dm-sans",
+    "headingFamily": "Archivo Black",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Archivo+Black:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Meteor",
+    "slug": "lexend+dm-sans",
+    "headingFamily": "Lexend",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Lexend:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Mica",
+    "slug": "schibsted-grotesk+dm-sans",
+    "headingFamily": "Schibsted Grotesk",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Midnight",
+    "slug": "sora+dm-sans",
+    "headingFamily": "Sora",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Sora:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Millet",
+    "slug": "urbanist+dm-sans",
+    "headingFamily": "Urbanist",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Urbanist:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Minimalist UI",
+    "slug": "manrope",
+    "headingFamily": "Manrope",
+    "bodyFamily": "Manrope",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Manrope:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Mist",
+    "slug": "quicksand+dm-sans",
+    "headingFamily": "Quicksand",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Quicksand:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Modern Neutral",
+    "slug": "inter",
+    "headingFamily": "Inter",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Mongoose",
+    "slug": "jost+dm-sans",
+    "headingFamily": "Jost",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Jost:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Monsoon",
+    "slug": "public-sans+dm-sans",
+    "headingFamily": "Public Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Public+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Moor",
+    "slug": "red-hat-display+dm-sans",
+    "headingFamily": "Red Hat Display",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Mosaic",
+    "slug": "poppins+dm-sans",
+    "headingFamily": "Poppins",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Poppins:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Moss",
+    "slug": "inter-tight+dm-sans",
+    "headingFamily": "Inter Tight",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inter+Tight:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Narwhal",
+    "slug": "figtree+dm-sans",
+    "headingFamily": "Figtree",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Figtree:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Nebula",
+    "slug": "bitter+dm-sans",
+    "headingFamily": "Bitter",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bitter:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Nettle",
+    "slug": "roboto-slab+dm-sans",
+    "headingFamily": "Roboto Slab",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto+Slab:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "New Title + Amulya",
+    "slug": "new-title+amulya",
+    "headingFamily": "New Title",
+    "bodyFamily": "Amulya",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=new-title%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=amulya%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Nexus",
+    "slug": "pt-serif+dm-sans",
+    "headingFamily": "PT Serif",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=PT+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Nickel",
+    "slug": "fjalla-one+dm-sans",
+    "headingFamily": "Fjalla One",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Fjalla+One:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Nightshade",
+    "slug": "montserrat+dm-sans",
+    "headingFamily": "Montserrat",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Montserrat:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Nutmeg",
+    "slug": "exo-2+dm-sans",
+    "headingFamily": "Exo 2",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Exo+2:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Oak",
+    "slug": "barlow-condensed+dm-sans",
+    "headingFamily": "Barlow Condensed",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Obsidian",
+    "slug": "josefin-sans+dm-sans",
+    "headingFamily": "Josefin Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Ocelot",
+    "slug": "cabin+dm-sans",
+    "headingFamily": "Cabin",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Cabin:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Octagon",
+    "slug": "saira+dm-sans",
+    "headingFamily": "Saira",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Saira:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Onyx",
+    "slug": "heebo+dm-sans",
+    "headingFamily": "Heebo",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Heebo:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Opal",
+    "slug": "space-grotesk+dm-sans",
+    "headingFamily": "Space Grotesk",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Orbit",
+    "slug": "merriweather-sans+dm-sans",
+    "headingFamily": "Merriweather Sans",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Merriweather+Sans:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Osprey",
+    "slug": "barlow+dm-sans",
+    "headingFamily": "Barlow",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Barlow:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Oswald + Sentient",
+    "slug": "oswald-fontshare+sentient",
+    "headingFamily": "Oswald",
+    "bodyFamily": "Sentient",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=oswald%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=sentient%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Outfit + Switzer",
+    "slug": "outfit-fontshare+switzer",
+    "headingFamily": "Outfit",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=outfit%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Overture",
+    "slug": "instrument-serif+instrument-sans",
+    "headingFamily": "Instrument Serif",
+    "bodyFamily": "Instrument Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Instrument+Serif:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Pally + Neco",
+    "slug": "pally+neco",
+    "headingFamily": "Pally",
+    "bodyFamily": "Neco",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=pally%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=neco%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Pilcrow Rounded + Hind",
+    "slug": "pilcrow-rounded+hind-fontshare",
+    "headingFamily": "Pilcrow Rounded",
+    "bodyFamily": "Hind",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=hind%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Pilcrow Rounded + Sentient",
+    "slug": "pilcrow-rounded+sentient",
+    "headingFamily": "Pilcrow Rounded",
+    "bodyFamily": "Sentient",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=sentient%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Pixel",
+    "slug": "jet-brains-mono+dm-sans",
+    "headingFamily": "JetBrains Mono",
+    "bodyFamily": "DM Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Plein + Switzer",
+    "slug": "plein+switzer",
+    "headingFamily": "Plein",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=plein%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Poppins + Bespoke Slab",
+    "slug": "poppins-fontshare+bespoke-slab",
+    "headingFamily": "Poppins",
+    "bodyFamily": "Bespoke Slab",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=poppins%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=bespoke-slab%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Poppins + Hind",
+    "slug": "poppins-fontshare+hind-fontshare",
+    "headingFamily": "Poppins",
+    "bodyFamily": "Hind",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=poppins%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=hind%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Pramukh Rounded + Poppins",
+    "slug": "pramukh-rounded+poppins-fontshare",
+    "headingFamily": "Pramukh Rounded",
+    "bodyFamily": "Poppins",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=pramukh-rounded%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=poppins%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Quicksand + Spline Sans",
+    "slug": "quicksand-fontshare+spline-sans-fontshare",
+    "headingFamily": "Quicksand",
+    "bodyFamily": "Spline Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=quicksand%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=spline-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Quilon + Rowan",
+    "slug": "quilon+rowan",
+    "headingFamily": "Quilon",
+    "bodyFamily": "Rowan",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=quilon%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=rowan%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Rajdhani + Sentient",
+    "slug": "rajdhani-fontshare+sentient",
+    "headingFamily": "Rajdhani",
+    "bodyFamily": "Sentient",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=rajdhani%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=sentient%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Recia + Supreme",
+    "slug": "recia+supreme",
+    "headingFamily": "Recia",
+    "bodyFamily": "Supreme",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=recia%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=supreme%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Rivet",
+    "slug": "fira-mono+source-sans-3",
+    "headingFamily": "Fira Mono",
+    "bodyFamily": "Source Sans 3",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Fira+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Rosaline + Satoshi",
+    "slug": "rosaline+satoshi",
+    "headingFamily": "Rosaline",
+    "bodyFamily": "Satoshi",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=rosaline%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=satoshi%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Roundo + Pilcrow Rounded",
+    "slug": "roundo+pilcrow-rounded",
+    "headingFamily": "Roundo",
+    "bodyFamily": "Pilcrow Rounded",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=roundo%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Satoshi + Erode",
+    "slug": "satoshi+erode",
+    "headingFamily": "Satoshi",
+    "bodyFamily": "Erode",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=satoshi%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=erode%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Scribble",
+    "slug": "caveat+merriweather",
+    "headingFamily": "Caveat",
+    "bodyFamily": "Merriweather",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Caveat:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Merriweather:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Sharpie + Ranade",
+    "slug": "sharpie+ranade",
+    "headingFamily": "Sharpie",
+    "bodyFamily": "Ranade",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=sharpie%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=ranade%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Socket",
+    "slug": "inconsolata+nunito-sans",
+    "headingFamily": "Inconsolata",
+    "bodyFamily": "Nunito Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Inconsolata:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Sonnet",
+    "slug": "dancing-script+open-sans",
+    "headingFamily": "Dancing Script",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Dancing+Script:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Stanza",
+    "slug": "alex-brush+josefin-sans",
+    "headingFamily": "Alex Brush",
+    "bodyFamily": "Josefin Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Alex+Brush:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Stencil",
+    "slug": "roboto-mono+inter",
+    "headingFamily": "Roboto Mono",
+    "bodyFamily": "Inter",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Strong Personality",
+    "slug": "space-mono+work-sans",
+    "headingFamily": "Space Mono",
+    "bodyFamily": "Work Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Space+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Switzer + Switzer",
+    "slug": "switzer",
+    "headingFamily": "Switzer",
+    "bodyFamily": "Switzer",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=switzer%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Tanker + Bespoke Serif",
+    "slug": "tanker+bespoke-serif",
+    "headingFamily": "Tanker",
+    "bodyFamily": "Bespoke Serif",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=tanker%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=bespoke-serif%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Tanker + Erode",
+    "slug": "tanker+erode",
+    "headingFamily": "Tanker",
+    "bodyFamily": "Erode",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=tanker%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=erode%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Technor + Supreme",
+    "slug": "technor+supreme",
+    "headingFamily": "Technor",
+    "bodyFamily": "Supreme",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=technor%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=supreme%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Teko + Hind",
+    "slug": "teko-fontshare+hind-fontshare",
+    "headingFamily": "Teko",
+    "bodyFamily": "Hind",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=teko%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=hind%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Terminal",
+    "slug": "bebas-neue+open-sans",
+    "headingFamily": "Bebas Neue",
+    "bodyFamily": "Open Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Bebas+Neue:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Trench Slab + General Sans",
+    "slug": "trench-slab+general-sans",
+    "headingFamily": "Trench Slab",
+    "bodyFamily": "General Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=trench-slab%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=general-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Vault",
+    "slug": "martian-mono+work-sans",
+    "headingFamily": "Martian Mono",
+    "bodyFamily": "Work Sans",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Martian+Mono:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Vector",
+    "slug": "abril-fatface+crimson-text",
+    "headingFamily": "Abril Fatface",
+    "bodyFamily": "Crimson Text",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Abril+Fatface:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Crimson+Text:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Verse",
+    "slug": "great-vibes+libre-baskerville",
+    "headingFamily": "Great Vibes",
+    "bodyFamily": "Libre Baskerville",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Great+Vibes:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Libre+Baskerville:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Waveform",
+    "slug": "audiowide+exo-2",
+    "headingFamily": "Audiowide",
+    "bodyFamily": "Exo 2",
+    "stylesheets": [
+      "https://fonts.bunny.net/css2?family=Audiowide:wght@400;500;600;700&display=swap",
+      "https://fonts.bunny.net/css2?family=Exo+2:wght@400;500;600;700&display=swap"
+    ]
+  },
+  {
+    "label": "Zina + Recia",
+    "slug": "zina+recia",
+    "headingFamily": "Zina",
+    "bodyFamily": "Recia",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=zina%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=recia%40400%2C500%2C600%2C700&display=swap"
+    ]
+  },
+  {
+    "label": "Zodiak + Plus Jakarta Sans",
+    "slug": "zodiak+plus-jakarta-sans-fontshare",
+    "headingFamily": "Zodiak",
+    "bodyFamily": "Plus Jakarta Sans",
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=zodiak%40400%2C500%2C600%2C700&display=swap",
+      "https://api.fontshare.com/v2/css?f[]=plus-jakarta-sans%40400%2C500%2C600%2C700&display=swap"
+    ]
+  }
+]

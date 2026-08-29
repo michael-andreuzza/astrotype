@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-osage",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Osage",
+  "description": "Preview Noto Sans Osage, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Osage Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Osage",
+    "variable": "--font-noto-sans-osage",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "osage"
+    ]
+  }
+}

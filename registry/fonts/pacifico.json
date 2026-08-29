@@ -1,0 +1,24 @@
+{
+  "name": "pacifico",
+  "type": "astrotypes:font",
+  "title": "Pacifico",
+  "description": "Preview Pacifico, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Pacifico Variable",
+    "provider": "google",
+    "import": "Pacifico",
+    "variable": "--font-pacifico",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

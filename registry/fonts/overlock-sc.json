@@ -1,0 +1,21 @@
+{
+  "name": "overlock-sc",
+  "type": "astrotypes:font",
+  "title": "Overlock SC",
+  "description": "A display typeface on Google Fonts, Overlock SC ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Overlock SC Variable",
+    "provider": "google",
+    "import": "Overlock_SC",
+    "variable": "--font-overlock-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

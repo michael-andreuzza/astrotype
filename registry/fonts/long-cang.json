@@ -1,0 +1,21 @@
+{
+  "name": "long-cang",
+  "type": "astrotypes:font",
+  "title": "Long Cang",
+  "description": "Preview Long Cang, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Long Cang Variable",
+    "provider": "google",
+    "import": "Long_Cang",
+    "variable": "--font-long-cang",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

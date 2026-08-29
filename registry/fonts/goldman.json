@@ -1,0 +1,23 @@
+{
+  "name": "goldman",
+  "type": "astrotypes:font",
+  "title": "Goldman",
+  "description": "Preview Goldman, a display font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Goldman Variable",
+    "provider": "google",
+    "import": "Goldman",
+    "variable": "--font-goldman",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

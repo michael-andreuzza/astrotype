@@ -1,0 +1,24 @@
+{
+  "name": "asset",
+  "type": "astrotypes:font",
+  "title": "Asset",
+  "description": "A display typeface on Google Fonts, Asset ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Asset Variable",
+    "provider": "google",
+    "import": "Asset",
+    "variable": "--font-asset",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

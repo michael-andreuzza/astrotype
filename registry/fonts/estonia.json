@@ -1,0 +1,22 @@
+{
+  "name": "estonia",
+  "type": "astrotypes:font",
+  "title": "Estonia",
+  "description": "Estonia is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Estonia Variable",
+    "provider": "google",
+    "import": "Estonia",
+    "variable": "--font-estonia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "volkhov",
+  "type": "astrotypes:font",
+  "title": "Volkhov",
+  "description": "Volkhov is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Volkhov Variable",
+    "provider": "google",
+    "import": "Volkhov",
+    "variable": "--font-volkhov",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

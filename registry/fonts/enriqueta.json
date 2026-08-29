@@ -1,0 +1,24 @@
+{
+  "name": "enriqueta",
+  "type": "astrotypes:font",
+  "title": "Enriqueta",
+  "description": "A serif typeface on Google Fonts, Enriqueta ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Enriqueta Variable",
+    "provider": "google",
+    "import": "Enriqueta",
+    "variable": "--font-enriqueta",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "reddit-mono",
+  "type": "astrotypes:font",
+  "title": "Reddit Mono",
+  "description": "Reddit Mono is a monospace typeface on Google Fonts with 8 weights from ExtraLight to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Reddit Mono Variable",
+    "provider": "google",
+    "import": "Reddit_Mono",
+    "variable": "--font-reddit-mono",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

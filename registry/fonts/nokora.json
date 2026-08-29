@@ -1,0 +1,29 @@
+{
+  "name": "nokora",
+  "type": "astrotypes:font",
+  "title": "Nokora",
+  "description": "Preview Nokora, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Nokora Variable",
+    "provider": "google",
+    "import": "Nokora",
+    "variable": "--font-nokora",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

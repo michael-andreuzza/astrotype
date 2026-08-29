@@ -1,0 +1,21 @@
+{
+  "name": "gorditas",
+  "type": "astrotypes:font",
+  "title": "Gorditas",
+  "description": "Gorditas brings 2 weights from Regular to Bold of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Gorditas Variable",
+    "provider": "google",
+    "import": "Gorditas",
+    "variable": "--font-gorditas",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

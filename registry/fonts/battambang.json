@@ -1,0 +1,25 @@
+{
+  "name": "battambang",
+  "type": "astrotypes:font",
+  "title": "Battambang",
+  "description": "Battambang brings 5 weights from Thin to Black of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Battambang Variable",
+    "provider": "google",
+    "import": "Battambang",
+    "variable": "--font-battambang",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

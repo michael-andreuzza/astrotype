@@ -1,0 +1,28 @@
+{
+  "name": "podkova",
+  "type": "astrotypes:font",
+  "title": "Podkova",
+  "description": "Podkova is a serif typeface on Google Fonts with 5 weights from Regular to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Podkova Variable",
+    "provider": "google",
+    "import": "Podkova",
+    "variable": "--font-podkova",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

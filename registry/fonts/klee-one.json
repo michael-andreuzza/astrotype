@@ -1,0 +1,25 @@
+{
+  "name": "klee-one",
+  "type": "astrotypes:font",
+  "title": "Klee One",
+  "description": "A handwriting typeface on Google Fonts, Klee One ships 2 weights from Regular to SemiBold and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Klee One Variable",
+    "provider": "google",
+    "import": "Klee_One",
+    "variable": "--font-klee-one",
+    "weight": [
+      "400",
+      "600"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek-ext",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

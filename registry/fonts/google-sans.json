@@ -1,0 +1,47 @@
+{
+  "name": "google-sans",
+  "type": "astrotypes:font",
+  "title": "Google Sans",
+  "description": "Google Sans is a sans-serif font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Google Sans Variable",
+    "provider": "google",
+    "import": "Google_Sans",
+    "variable": "--font-google-sans",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "armenian",
+      "bengali",
+      "canadian-aboriginal",
+      "cyrillic",
+      "cyrillic-ext",
+      "devanagari",
+      "ethiopic",
+      "georgian",
+      "greek",
+      "greek-ext",
+      "gujarati",
+      "gurmukhi",
+      "hebrew",
+      "khmer",
+      "lao",
+      "latin",
+      "latin-ext",
+      "malayalam",
+      "oriya",
+      "sinhala",
+      "symbols",
+      "tamil",
+      "telugu",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "rubik-burned",
+  "type": "astrotypes:font",
+  "title": "Rubik Burned",
+  "description": "A display typeface on Google Fonts, Rubik Burned ships a single Regular weight and Cyrillic and Hebrew support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Burned Variable",
+    "provider": "google",
+    "import": "Rubik_Burned",
+    "variable": "--font-rubik-burned",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

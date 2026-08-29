@@ -1,0 +1,21 @@
+{
+  "name": "cute-font",
+  "type": "astrotypes:font",
+  "title": "Cute Font",
+  "description": "Cute Font is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Cute Font Variable",
+    "provider": "google",
+    "import": "Cute_Font",
+    "variable": "--font-cute-font",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

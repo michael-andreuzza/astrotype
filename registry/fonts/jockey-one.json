@@ -1,0 +1,21 @@
+{
+  "name": "jockey-one",
+  "type": "astrotypes:font",
+  "title": "Jockey One",
+  "description": "Preview Jockey One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Jockey One Variable",
+    "provider": "google",
+    "import": "Jockey_One",
+    "variable": "--font-jockey-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

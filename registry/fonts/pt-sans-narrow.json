@@ -1,0 +1,24 @@
+{
+  "name": "pt-sans-narrow",
+  "type": "astrotypes:font",
+  "title": "PT Sans Narrow",
+  "description": "A sans-serif typeface on Google Fonts, PT Sans Narrow ships 2 weights from Regular to Bold and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "PT Sans Narrow Variable",
+    "provider": "google",
+    "import": "PT_Sans_Narrow",
+    "variable": "--font-pt-sans-narrow",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

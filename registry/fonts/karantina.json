@@ -1,0 +1,24 @@
+{
+  "name": "karantina",
+  "type": "astrotypes:font",
+  "title": "Karantina",
+  "description": "Karantina, a display face from Google Fonts, ships 3 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Karantina Variable",
+    "provider": "google",
+    "import": "Karantina",
+    "variable": "--font-karantina",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

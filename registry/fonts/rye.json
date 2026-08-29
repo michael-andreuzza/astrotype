@@ -1,0 +1,21 @@
+{
+  "name": "rye",
+  "type": "astrotypes:font",
+  "title": "Rye",
+  "description": "Rye is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Rye Variable",
+    "provider": "google",
+    "import": "Rye",
+    "variable": "--font-rye",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

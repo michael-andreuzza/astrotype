@@ -1,0 +1,30 @@
+{
+  "name": "arimo",
+  "type": "astrotypes:font",
+  "title": "Arimo",
+  "description": "Preview Arimo, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Arimo Variable",
+    "provider": "google",
+    "import": "Arimo",
+    "variable": "--font-arimo",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

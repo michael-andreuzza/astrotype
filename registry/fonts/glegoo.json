@@ -1,0 +1,23 @@
+{
+  "name": "glegoo",
+  "type": "astrotypes:font",
+  "title": "Glegoo",
+  "description": "Glegoo brings 2 weights from Regular to Bold of serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Glegoo Variable",
+    "provider": "google",
+    "import": "Glegoo",
+    "variable": "--font-glegoo",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

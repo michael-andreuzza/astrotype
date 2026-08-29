@@ -1,0 +1,24 @@
+{
+  "name": "kode-mono",
+  "type": "astrotypes:font",
+  "title": "Kode Mono",
+  "description": "Kode Mono brings 4 weights from Regular to Bold of monospace character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Monospace",
+  "font": {
+    "family": "Kode Mono Variable",
+    "provider": "google",
+    "import": "Kode_Mono",
+    "variable": "--font-kode-mono",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

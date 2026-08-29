@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-hr",
+  "type": "astrotypes:font",
+  "title": "Playwrite HR",
+  "description": "A handwriting typeface on Google Fonts, Playwrite HR ships 4 weights from Thin to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite HR Variable",
+    "provider": "google",
+    "import": "Playwrite_HR",
+    "variable": "--font-playwrite-hr",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-nko",
+  "type": "astrotypes:font",
+  "title": "Noto Sans NKo",
+  "description": "Noto Sans NKo, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans NKo Variable",
+    "provider": "google",
+    "import": "Noto_Sans_NKo",
+    "variable": "--font-noto-sans-nko",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nko"
+    ]
+  }
+}

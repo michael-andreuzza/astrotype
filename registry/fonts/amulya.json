@@ -1,0 +1,22 @@
+{
+  "name": "amulya",
+  "type": "astrotypes:font",
+  "title": "Amulya",
+  "description": "Amulya on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Amulya",
+    "provider": "fontshare",
+    "slug": "amulya",
+    "variable": "--font-amulya",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

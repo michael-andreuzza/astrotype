@@ -1,0 +1,25 @@
+{
+  "name": "libre-bodoni",
+  "type": "astrotypes:font",
+  "title": "Libre Bodoni",
+  "description": "Libre Bodoni is a serif typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Libre Bodoni Variable",
+    "provider": "google",
+    "import": "Libre_Bodoni",
+    "variable": "--font-libre-bodoni",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

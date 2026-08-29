@@ -1,0 +1,22 @@
+{
+  "name": "cossette-titre",
+  "type": "astrotypes:font",
+  "title": "Cossette Titre",
+  "description": "Cossette Titre brings 2 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cossette Titre Variable",
+    "provider": "google",
+    "import": "Cossette_Titre",
+    "variable": "--font-cossette-titre",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

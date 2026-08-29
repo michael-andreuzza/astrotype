@@ -1,0 +1,24 @@
+{
+  "name": "yeseva-one",
+  "type": "astrotypes:font",
+  "title": "Yeseva One",
+  "description": "Preview Yeseva One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Yeseva One Variable",
+    "provider": "google",
+    "import": "Yeseva_One",
+    "variable": "--font-yeseva-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

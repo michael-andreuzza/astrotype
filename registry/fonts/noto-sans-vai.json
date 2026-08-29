@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-vai",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Vai",
+  "description": "Noto Sans Vai brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Vai Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Vai",
+    "variable": "--font-noto-sans-vai",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vai"
+    ]
+  }
+}

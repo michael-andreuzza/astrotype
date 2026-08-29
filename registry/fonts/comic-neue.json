@@ -1,0 +1,22 @@
+{
+  "name": "comic-neue",
+  "type": "astrotypes:font",
+  "title": "Comic Neue",
+  "description": "Comic Neue, a handwriting face from Google Fonts, ships 3 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Comic Neue Variable",
+    "provider": "google",
+    "import": "Comic_Neue",
+    "variable": "--font-comic-neue",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

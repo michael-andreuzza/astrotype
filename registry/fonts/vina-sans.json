@@ -1,0 +1,22 @@
+{
+  "name": "vina-sans",
+  "type": "astrotypes:font",
+  "title": "Vina Sans",
+  "description": "A display typeface on Google Fonts, Vina Sans ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Vina Sans Variable",
+    "provider": "google",
+    "import": "Vina_Sans",
+    "variable": "--font-vina-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

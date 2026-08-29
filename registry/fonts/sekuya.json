@@ -1,0 +1,21 @@
+{
+  "name": "sekuya",
+  "type": "astrotypes:font",
+  "title": "Sekuya",
+  "description": "Sekuya is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Sekuya Variable",
+    "provider": "google",
+    "import": "Sekuya",
+    "variable": "--font-sekuya",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

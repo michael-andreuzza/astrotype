@@ -1,0 +1,27 @@
+{
+  "name": "vollkorn-sc",
+  "type": "astrotypes:font",
+  "title": "Vollkorn SC",
+  "description": "Preview Vollkorn SC, a serif font on Google Fonts with 4 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Vollkorn SC Variable",
+    "provider": "google",
+    "import": "Vollkorn_SC",
+    "variable": "--font-vollkorn-sc",
+    "weight": [
+      "400",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "proza-libre",
+  "type": "astrotypes:font",
+  "title": "Proza Libre",
+  "description": "Proza Libre is a sans-serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Proza Libre Variable",
+    "provider": "google",
+    "import": "Proza_Libre",
+    "variable": "--font-proza-libre",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "nosifer",
+  "type": "astrotypes:font",
+  "title": "Nosifer",
+  "description": "Nosifer is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Nosifer Variable",
+    "provider": "google",
+    "import": "Nosifer",
+    "variable": "--font-nosifer",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

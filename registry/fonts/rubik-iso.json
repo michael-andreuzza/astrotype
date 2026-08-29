@@ -1,0 +1,24 @@
+{
+  "name": "rubik-iso",
+  "type": "astrotypes:font",
+  "title": "Rubik Iso",
+  "description": "Rubik Iso brings a single Regular weight of display character from Google Fonts, plus Cyrillic and Hebrew support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Iso Variable",
+    "provider": "google",
+    "import": "Rubik_Iso",
+    "variable": "--font-rubik-iso",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "annie-use-your-telescope",
+  "type": "astrotypes:font",
+  "title": "Annie Use Your Telescope",
+  "description": "Preview Annie Use Your Telescope, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Annie Use Your Telescope Variable",
+    "provider": "google",
+    "import": "Annie_Use_Your_Telescope",
+    "variable": "--font-annie-use-your-telescope",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

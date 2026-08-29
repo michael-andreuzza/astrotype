@@ -1,0 +1,23 @@
+{
+  "name": "sharpie",
+  "type": "astrotypes:font",
+  "title": "Sharpie",
+  "description": "Sharpie on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Sharpie",
+    "provider": "fontshare",
+    "slug": "sharpie",
+    "variable": "--font-sharpie",
+    "weight": [
+      "300",
+      "400",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

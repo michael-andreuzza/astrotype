@@ -1,0 +1,20 @@
+{
+  "name": "song-myung",
+  "type": "astrotypes:font",
+  "title": "Song Myung",
+  "description": "A serif typeface on Google Fonts, Song Myung ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Song Myung Variable",
+    "provider": "google",
+    "import": "Song_Myung",
+    "variable": "--font-song-myung",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean"
+    ]
+  }
+}

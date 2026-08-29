@@ -1,0 +1,21 @@
+{
+  "name": "yellowtail",
+  "type": "astrotypes:font",
+  "title": "Yellowtail",
+  "description": "A handwriting typeface on Google Fonts, Yellowtail ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Yellowtail Variable",
+    "provider": "google",
+    "import": "Yellowtail",
+    "variable": "--font-yellowtail",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

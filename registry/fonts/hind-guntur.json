@@ -1,0 +1,26 @@
+{
+  "name": "hind-guntur",
+  "type": "astrotypes:font",
+  "title": "Hind Guntur",
+  "description": "Hind Guntur brings 5 weights from Light to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hind Guntur Variable",
+    "provider": "google",
+    "import": "Hind_Guntur",
+    "variable": "--font-hind-guntur",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

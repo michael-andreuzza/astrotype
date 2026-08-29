@@ -1,0 +1,21 @@
+{
+  "name": "diplomata-sc",
+  "type": "astrotypes:font",
+  "title": "Diplomata SC",
+  "description": "Diplomata SC is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Diplomata SC Variable",
+    "provider": "google",
+    "import": "Diplomata_SC",
+    "variable": "--font-diplomata-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

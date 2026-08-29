@@ -1,0 +1,22 @@
+{
+  "name": "gasoek-one",
+  "type": "astrotypes:font",
+  "title": "Gasoek One",
+  "description": "Gasoek One brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gasoek One Variable",
+    "provider": "google",
+    "import": "Gasoek_One",
+    "variable": "--font-gasoek-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

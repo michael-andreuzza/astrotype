@@ -1,0 +1,23 @@
+{
+  "name": "redacted-script",
+  "type": "astrotypes:font",
+  "title": "Redacted Script",
+  "description": "Preview Redacted Script, a display font on Google Fonts with 3 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Redacted Script Variable",
+    "provider": "google",
+    "import": "Redacted_Script",
+    "variable": "--font-redacted-script",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

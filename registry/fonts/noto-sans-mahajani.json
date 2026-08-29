@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-mahajani",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Mahajani",
+  "description": "Noto Sans Mahajani is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Mahajani Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Mahajani",
+    "variable": "--font-noto-sans-mahajani",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "mahajani"
+    ]
+  }
+}

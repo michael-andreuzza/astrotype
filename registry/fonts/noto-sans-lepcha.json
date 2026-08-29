@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-lepcha",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Lepcha",
+  "description": "Noto Sans Lepcha is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Lepcha Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Lepcha",
+    "variable": "--font-noto-sans-lepcha",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "lepcha"
+    ]
+  }
+}

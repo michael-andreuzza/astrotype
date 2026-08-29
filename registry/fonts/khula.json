@@ -1,0 +1,26 @@
+{
+  "name": "khula",
+  "type": "astrotypes:font",
+  "title": "Khula",
+  "description": "Khula is a sans-serif font from Google Fonts offering 5 weights from Light to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Khula Variable",
+    "provider": "google",
+    "import": "Khula",
+    "variable": "--font-khula",
+    "weight": [
+      "300",
+      "400",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "tagesschrift",
+  "type": "astrotypes:font",
+  "title": "Tagesschrift",
+  "description": "Tagesschrift is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Tagesschrift Variable",
+    "provider": "google",
+    "import": "Tagesschrift",
+    "variable": "--font-tagesschrift",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

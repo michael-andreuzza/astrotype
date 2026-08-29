@@ -1,0 +1,34 @@
+{
+  "name": "cascadia-code",
+  "type": "astrotypes:font",
+  "title": "Cascadia Code",
+  "description": "Cascadia Code, a sans-serif face from Google Fonts, ships 6 weights from ExtraLight to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cascadia Code Variable",
+    "provider": "google",
+    "import": "Cascadia_Code",
+    "variable": "--font-cascadia-code",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "braille",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ]
+  }
+}

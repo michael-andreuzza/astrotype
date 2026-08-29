@@ -1,0 +1,23 @@
+{
+  "name": "orelega-one",
+  "type": "astrotypes:font",
+  "title": "Orelega One",
+  "description": "A display typeface on Google Fonts, Orelega One ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Orelega One Variable",
+    "provider": "google",
+    "import": "Orelega_One",
+    "variable": "--font-orelega-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "almendra-display",
+  "type": "astrotypes:font",
+  "title": "Almendra Display",
+  "description": "Almendra Display, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Almendra Display Variable",
+    "provider": "google",
+    "import": "Almendra_Display",
+    "variable": "--font-almendra-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-tz-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite TZ Guides",
+  "description": "Playwrite TZ Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite TZ Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_TZ_Guides",
+    "variable": "--font-playwrite-tz-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

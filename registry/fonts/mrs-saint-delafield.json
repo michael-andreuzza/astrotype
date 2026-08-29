@@ -1,0 +1,21 @@
+{
+  "name": "mrs-saint-delafield",
+  "type": "astrotypes:font",
+  "title": "Mrs Saint Delafield",
+  "description": "Mrs Saint Delafield brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mrs Saint Delafield Variable",
+    "provider": "google",
+    "import": "Mrs_Saint_Delafield",
+    "variable": "--font-mrs-saint-delafield",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

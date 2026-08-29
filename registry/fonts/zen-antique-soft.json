@@ -1,0 +1,24 @@
+{
+  "name": "zen-antique-soft",
+  "type": "astrotypes:font",
+  "title": "Zen Antique Soft",
+  "description": "Zen Antique Soft is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Zen Antique Soft Variable",
+    "provider": "google",
+    "import": "Zen_Antique_Soft",
+    "variable": "--font-zen-antique-soft",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

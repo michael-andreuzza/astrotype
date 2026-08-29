@@ -1,0 +1,22 @@
+{
+  "name": "ballet",
+  "type": "astrotypes:font",
+  "title": "Ballet",
+  "description": "Ballet is a handwriting typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ballet Variable",
+    "provider": "google",
+    "import": "Ballet",
+    "variable": "--font-ballet",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

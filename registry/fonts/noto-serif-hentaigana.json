@@ -1,0 +1,29 @@
+{
+  "name": "noto-serif-hentaigana",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Hentaigana",
+  "description": "Noto Serif Hentaigana is a serif font from Google Fonts offering 8 weights from ExtraLight to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Hentaigana Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Hentaigana",
+    "variable": "--font-noto-serif-hentaigana",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "kana-extended",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

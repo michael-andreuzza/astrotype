@@ -1,0 +1,21 @@
+{
+  "name": "dangrek",
+  "type": "astrotypes:font",
+  "title": "Dangrek",
+  "description": "Dangrek is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Dangrek Variable",
+    "provider": "google",
+    "import": "Dangrek",
+    "variable": "--font-dangrek",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ysabeau-office",
+  "type": "astrotypes:font",
+  "title": "Ysabeau Office",
+  "description": "Ysabeau Office, a sans-serif face from Google Fonts, ships 11 weights from 1 to 1000. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ysabeau Office Variable",
+    "provider": "google",
+    "import": "Ysabeau_Office",
+    "variable": "--font-ysabeau-office",
+    "weight": [
+      "1",
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

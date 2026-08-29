@@ -1,0 +1,24 @@
+{
+  "name": "kameron",
+  "type": "astrotypes:font",
+  "title": "Kameron",
+  "description": "Kameron brings 4 weights from Regular to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Kameron Variable",
+    "provider": "google",
+    "import": "Kameron",
+    "variable": "--font-kameron",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

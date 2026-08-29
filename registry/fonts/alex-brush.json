@@ -1,0 +1,22 @@
+{
+  "name": "alex-brush",
+  "type": "astrotypes:font",
+  "title": "Alex Brush",
+  "description": "Alex Brush, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Alex Brush Variable",
+    "provider": "google",
+    "import": "Alex_Brush",
+    "variable": "--font-alex-brush",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

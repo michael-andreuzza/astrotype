@@ -1,0 +1,20 @@
+{
+  "name": "dawning-of-a-new-day",
+  "type": "astrotypes:font",
+  "title": "Dawning of a New Day",
+  "description": "Dawning of a New Day is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Dawning of a New Day Variable",
+    "provider": "google",
+    "import": "Dawning_of_a_New_Day",
+    "variable": "--font-dawning-of-a-new-day",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

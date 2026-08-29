@@ -1,0 +1,31 @@
+{
+  "name": "noto-serif-sc",
+  "type": "astrotypes:font",
+  "title": "Noto Serif SC",
+  "description": "Noto Serif SC, a serif face from Google Fonts, ships 8 weights from ExtraLight to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif SC Variable",
+    "provider": "google",
+    "import": "Noto_Serif_SC",
+    "variable": "--font-noto-serif-sc",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

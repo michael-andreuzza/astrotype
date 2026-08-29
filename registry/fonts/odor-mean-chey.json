@@ -1,0 +1,21 @@
+{
+  "name": "odor-mean-chey",
+  "type": "astrotypes:font",
+  "title": "Odor Mean Chey",
+  "description": "A serif typeface on Google Fonts, Odor Mean Chey ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Odor Mean Chey Variable",
+    "provider": "google",
+    "import": "Odor_Mean_Chey",
+    "variable": "--font-odor-mean-chey",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

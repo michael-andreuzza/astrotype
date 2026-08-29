@@ -1,0 +1,21 @@
+{
+  "name": "jomhuria",
+  "type": "astrotypes:font",
+  "title": "Jomhuria",
+  "description": "Jomhuria is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Jomhuria Variable",
+    "provider": "google",
+    "import": "Jomhuria",
+    "variable": "--font-jomhuria",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

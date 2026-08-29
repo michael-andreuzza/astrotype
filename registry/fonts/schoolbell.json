@@ -1,0 +1,20 @@
+{
+  "name": "schoolbell",
+  "type": "astrotypes:font",
+  "title": "Schoolbell",
+  "description": "Schoolbell brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Schoolbell Variable",
+    "provider": "google",
+    "import": "Schoolbell",
+    "variable": "--font-schoolbell",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

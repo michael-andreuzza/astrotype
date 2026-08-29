@@ -1,0 +1,21 @@
+{
+  "name": "krona-one",
+  "type": "astrotypes:font",
+  "title": "Krona One",
+  "description": "Krona One is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Krona One Variable",
+    "provider": "google",
+    "import": "Krona_One",
+    "variable": "--font-krona-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

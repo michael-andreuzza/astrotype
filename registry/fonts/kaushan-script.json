@@ -1,0 +1,21 @@
+{
+  "name": "kaushan-script",
+  "type": "astrotypes:font",
+  "title": "Kaushan Script",
+  "description": "Kaushan Script brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Kaushan Script Variable",
+    "provider": "google",
+    "import": "Kaushan_Script",
+    "variable": "--font-kaushan-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

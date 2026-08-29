@@ -1,0 +1,22 @@
+{
+  "name": "splash",
+  "type": "astrotypes:font",
+  "title": "Splash",
+  "description": "Splash, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Splash Variable",
+    "provider": "google",
+    "import": "Splash",
+    "variable": "--font-splash",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

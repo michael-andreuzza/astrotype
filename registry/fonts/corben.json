@@ -1,0 +1,22 @@
+{
+  "name": "corben",
+  "type": "astrotypes:font",
+  "title": "Corben",
+  "description": "Corben, a display face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Corben Variable",
+    "provider": "google",
+    "import": "Corben",
+    "variable": "--font-corben",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "crimson-text",
+  "type": "astrotypes:font",
+  "title": "Crimson Text",
+  "description": "Crimson Text is a serif font from Google Fonts offering 3 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Crimson Text Variable",
+    "provider": "google",
+    "import": "Crimson_Text",
+    "variable": "--font-crimson-text",
+    "weight": [
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

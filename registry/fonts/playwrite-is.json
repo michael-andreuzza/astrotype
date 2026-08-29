@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-is",
+  "type": "astrotypes:font",
+  "title": "Playwrite IS",
+  "description": "Playwrite IS is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IS Variable",
+    "provider": "google",
+    "import": "Playwrite_IS",
+    "variable": "--font-playwrite-is",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

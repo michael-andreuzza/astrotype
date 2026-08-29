@@ -1,0 +1,23 @@
+{
+  "name": "sixtyfour",
+  "type": "astrotypes:font",
+  "title": "Sixtyfour",
+  "description": "Sixtyfour is a monospace font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Monospace",
+  "font": {
+    "family": "Sixtyfour Variable",
+    "provider": "google",
+    "import": "Sixtyfour",
+    "variable": "--font-sixtyfour",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

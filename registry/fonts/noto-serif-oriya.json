@@ -1,0 +1,25 @@
+{
+  "name": "noto-serif-oriya",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Oriya",
+  "description": "Noto Serif Oriya brings 4 weights from Regular to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Oriya Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Oriya",
+    "variable": "--font-noto-serif-oriya",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "oriya"
+    ]
+  }
+}

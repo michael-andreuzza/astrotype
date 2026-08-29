@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-za",
+  "type": "astrotypes:font",
+  "title": "Playwrite ZA",
+  "description": "Playwrite ZA is a handwriting font from Google Fonts offering 4 weights from Thin to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ZA Variable",
+    "provider": "google",
+    "import": "Playwrite_ZA",
+    "variable": "--font-playwrite-za",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

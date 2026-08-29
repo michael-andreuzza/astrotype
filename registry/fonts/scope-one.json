@@ -1,0 +1,21 @@
+{
+  "name": "scope-one",
+  "type": "astrotypes:font",
+  "title": "Scope One",
+  "description": "Scope One, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Scope One Variable",
+    "provider": "google",
+    "import": "Scope_One",
+    "variable": "--font-scope-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

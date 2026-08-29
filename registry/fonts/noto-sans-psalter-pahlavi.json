@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-psalter-pahlavi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Psalter Pahlavi",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Psalter Pahlavi ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Psalter Pahlavi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Psalter_Pahlavi",
+    "variable": "--font-noto-sans-psalter-pahlavi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "psalter-pahlavi"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "jaro",
+  "type": "astrotypes:font",
+  "title": "Jaro",
+  "description": "Preview Jaro, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Jaro Variable",
+    "provider": "google",
+    "import": "Jaro",
+    "variable": "--font-jaro",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

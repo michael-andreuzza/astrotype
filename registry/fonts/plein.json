@@ -1,0 +1,23 @@
+{
+  "name": "plein",
+  "type": "astrotypes:font",
+  "title": "Plein",
+  "description": "Plein on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Plein",
+    "provider": "fontshare",
+    "slug": "plein",
+    "variable": "--font-plein",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

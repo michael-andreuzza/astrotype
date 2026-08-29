@@ -1,0 +1,24 @@
+{
+  "name": "istok-web",
+  "type": "astrotypes:font",
+  "title": "Istok Web",
+  "description": "Istok Web is a sans-serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Istok Web Variable",
+    "provider": "google",
+    "import": "Istok_Web",
+    "variable": "--font-istok-web",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "hoover",
+  "type": "astrotypes:font",
+  "title": "Hoover",
+  "description": "Hoover on Fontshare (Indian Type Foundry).",
+  "category": "Slab",
+  "font": {
+    "family": "Hoover",
+    "provider": "fontshare",
+    "slug": "hoover",
+    "variable": "--font-hoover",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

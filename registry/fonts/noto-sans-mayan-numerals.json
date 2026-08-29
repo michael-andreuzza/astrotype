@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-mayan-numerals",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Mayan Numerals",
+  "description": "Noto Sans Mayan Numerals is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Mayan Numerals Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Mayan_Numerals",
+    "variable": "--font-noto-sans-mayan-numerals",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "mayan-numerals"
+    ]
+  }
+}

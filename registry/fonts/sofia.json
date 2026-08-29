@@ -1,0 +1,20 @@
+{
+  "name": "sofia",
+  "type": "astrotypes:font",
+  "title": "Sofia",
+  "description": "Preview Sofia, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sofia Variable",
+    "provider": "google",
+    "import": "Sofia",
+    "variable": "--font-sofia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

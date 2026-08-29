@@ -1,0 +1,28 @@
+{
+  "name": "eczar",
+  "type": "astrotypes:font",
+  "title": "Eczar",
+  "description": "Eczar is a serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Eczar Variable",
+    "provider": "google",
+    "import": "Eczar",
+    "variable": "--font-eczar",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "parisienne",
+  "type": "astrotypes:font",
+  "title": "Parisienne",
+  "description": "A handwriting typeface on Google Fonts, Parisienne ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Parisienne Variable",
+    "provider": "google",
+    "import": "Parisienne",
+    "variable": "--font-parisienne",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

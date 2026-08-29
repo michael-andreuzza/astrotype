@@ -1,0 +1,21 @@
+{
+  "name": "ramsina",
+  "type": "astrotypes:font",
+  "title": "Ramsina",
+  "description": "Ramsina brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Ramsina Variable",
+    "provider": "google",
+    "import": "Ramsina",
+    "variable": "--font-ramsina",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "syriac"
+    ]
+  }
+}

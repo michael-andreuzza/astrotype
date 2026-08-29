@@ -1,0 +1,24 @@
+{
+  "name": "kanchenjunga",
+  "type": "astrotypes:font",
+  "title": "Kanchenjunga",
+  "description": "Kanchenjunga, a sans-serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kanchenjunga Variable",
+    "provider": "google",
+    "import": "Kanchenjunga",
+    "variable": "--font-kanchenjunga",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "kirat-rai",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "moul",
+  "type": "astrotypes:font",
+  "title": "Moul",
+  "description": "Moul, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Moul Variable",
+    "provider": "google",
+    "import": "Moul",
+    "variable": "--font-moul",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

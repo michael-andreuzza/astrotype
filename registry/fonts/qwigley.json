@@ -1,0 +1,22 @@
+{
+  "name": "qwigley",
+  "type": "astrotypes:font",
+  "title": "Qwigley",
+  "description": "Preview Qwigley, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Qwigley Variable",
+    "provider": "google",
+    "import": "Qwigley",
+    "variable": "--font-qwigley",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

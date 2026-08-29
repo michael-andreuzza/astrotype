@@ -1,0 +1,20 @@
+{
+  "name": "henny-penny",
+  "type": "astrotypes:font",
+  "title": "Henny Penny",
+  "description": "Henny Penny, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Henny Penny Variable",
+    "provider": "google",
+    "import": "Henny_Penny",
+    "variable": "--font-henny-penny",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

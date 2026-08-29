@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-be-wal-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite BE WAL Guides",
+  "description": "Preview Playwrite BE WAL Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite BE WAL Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_BE_WAL_Guides",
+    "variable": "--font-playwrite-be-wal-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

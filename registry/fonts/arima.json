@@ -1,0 +1,32 @@
+{
+  "name": "arima",
+  "type": "astrotypes:font",
+  "title": "Arima",
+  "description": "Arima is a display typeface on Google Fonts with 7 weights from Thin to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Arima Variable",
+    "provider": "google",
+    "import": "Arima",
+    "variable": "--font-arima",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "malayalam",
+      "tamil",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-pt-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite PT Guides",
+  "description": "A handwriting typeface on Google Fonts, Playwrite PT Guides ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite PT Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_PT_Guides",
+    "variable": "--font-playwrite-pt-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

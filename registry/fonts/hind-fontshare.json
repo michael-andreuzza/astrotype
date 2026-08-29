@@ -1,0 +1,23 @@
+{
+  "name": "hind-fontshare",
+  "type": "astrotypes:font",
+  "title": "Hind",
+  "description": "Hind on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hind",
+    "provider": "fontshare",
+    "slug": "hind",
+    "variable": "--font-hind-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

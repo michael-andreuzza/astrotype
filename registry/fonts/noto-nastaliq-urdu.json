@@ -1,0 +1,25 @@
+{
+  "name": "noto-nastaliq-urdu",
+  "type": "astrotypes:font",
+  "title": "Noto Nastaliq Urdu",
+  "description": "Noto Nastaliq Urdu, a serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Nastaliq Urdu Variable",
+    "provider": "google",
+    "import": "Noto_Nastaliq_Urdu",
+    "variable": "--font-noto-nastaliq-urdu",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

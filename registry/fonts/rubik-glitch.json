@@ -1,0 +1,24 @@
+{
+  "name": "rubik-glitch",
+  "type": "astrotypes:font",
+  "title": "Rubik Glitch",
+  "description": "Rubik Glitch is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Glitch Variable",
+    "provider": "google",
+    "import": "Rubik_Glitch",
+    "variable": "--font-rubik-glitch",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

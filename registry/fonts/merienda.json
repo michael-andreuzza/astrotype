@@ -1,0 +1,28 @@
+{
+  "name": "merienda",
+  "type": "astrotypes:font",
+  "title": "Merienda",
+  "description": "Merienda brings 7 weights from Light to Black of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Merienda Variable",
+    "provider": "google",
+    "import": "Merienda",
+    "variable": "--font-merienda",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

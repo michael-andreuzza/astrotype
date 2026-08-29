@@ -1,0 +1,30 @@
+{
+  "name": "be-vietnam-pro",
+  "type": "astrotypes:font",
+  "title": "Be Vietnam Pro",
+  "description": "Preview Be Vietnam Pro, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Be Vietnam Pro Variable",
+    "provider": "google",
+    "import": "Be_Vietnam_Pro",
+    "variable": "--font-be-vietnam-pro",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

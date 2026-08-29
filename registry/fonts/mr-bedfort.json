@@ -1,0 +1,21 @@
+{
+  "name": "mr-bedfort",
+  "type": "astrotypes:font",
+  "title": "Mr Bedfort",
+  "description": "A handwriting typeface on Google Fonts, Mr Bedfort ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mr Bedfort Variable",
+    "provider": "google",
+    "import": "Mr_Bedfort",
+    "variable": "--font-mr-bedfort",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "voltaire",
+  "type": "astrotypes:font",
+  "title": "Voltaire",
+  "description": "Voltaire is a sans-serif typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Voltaire Variable",
+    "provider": "google",
+    "import": "Voltaire",
+    "variable": "--font-voltaire",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

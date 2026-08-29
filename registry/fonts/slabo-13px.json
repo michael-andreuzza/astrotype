@@ -1,0 +1,21 @@
+{
+  "name": "slabo-13px",
+  "type": "astrotypes:font",
+  "title": "Slabo 13px",
+  "description": "A serif typeface on Google Fonts, Slabo 13px ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Slabo 13px Variable",
+    "provider": "google",
+    "import": "Slabo_13px",
+    "variable": "--font-slabo-13px",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

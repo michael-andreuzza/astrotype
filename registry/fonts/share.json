@@ -1,0 +1,22 @@
+{
+  "name": "share",
+  "type": "astrotypes:font",
+  "title": "Share",
+  "description": "Share brings 2 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Share Variable",
+    "provider": "google",
+    "import": "Share",
+    "variable": "--font-share",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

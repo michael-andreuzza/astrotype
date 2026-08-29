@@ -1,0 +1,22 @@
+{
+  "name": "badeen-display",
+  "type": "astrotypes:font",
+  "title": "Badeen Display",
+  "description": "Badeen Display is a display typeface on Google Fonts with a single Regular weight and Arabic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Badeen Display Variable",
+    "provider": "google",
+    "import": "Badeen_Display",
+    "variable": "--font-badeen-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-au-sa-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU SA Guides",
+  "description": "Playwrite AU SA Guides, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU SA Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_SA_Guides",
+    "variable": "--font-playwrite-au-sa-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

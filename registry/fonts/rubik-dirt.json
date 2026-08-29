@@ -1,0 +1,24 @@
+{
+  "name": "rubik-dirt",
+  "type": "astrotypes:font",
+  "title": "Rubik Dirt",
+  "description": "Rubik Dirt, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Dirt Variable",
+    "provider": "google",
+    "import": "Rubik_Dirt",
+    "variable": "--font-rubik-dirt",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

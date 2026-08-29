@@ -1,0 +1,21 @@
+{
+  "name": "coral-pixels",
+  "type": "astrotypes:font",
+  "title": "Coral Pixels",
+  "description": "Coral Pixels, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Coral Pixels Variable",
+    "provider": "google",
+    "import": "Coral_Pixels",
+    "variable": "--font-coral-pixels",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

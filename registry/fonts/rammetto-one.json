@@ -1,0 +1,21 @@
+{
+  "name": "rammetto-one",
+  "type": "astrotypes:font",
+  "title": "Rammetto One",
+  "description": "A display typeface on Google Fonts, Rammetto One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Rammetto One Variable",
+    "provider": "google",
+    "import": "Rammetto_One",
+    "variable": "--font-rammetto-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

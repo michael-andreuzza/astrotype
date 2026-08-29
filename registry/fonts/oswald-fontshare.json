@@ -1,0 +1,24 @@
+{
+  "name": "oswald-fontshare",
+  "type": "astrotypes:font",
+  "title": "Oswald",
+  "description": "Oswald on Fontshare.",
+  "category": "Sans, Display",
+  "font": {
+    "family": "Oswald",
+    "provider": "fontshare",
+    "slug": "oswald",
+    "variable": "--font-oswald-fontshare",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

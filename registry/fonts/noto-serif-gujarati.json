@@ -1,0 +1,32 @@
+{
+  "name": "noto-serif-gujarati",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Gujarati",
+  "description": "A serif typeface on Google Fonts, Noto Serif Gujarati ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Gujarati Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Gujarati",
+    "variable": "--font-noto-serif-gujarati",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "gujarati",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

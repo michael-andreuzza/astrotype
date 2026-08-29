@@ -1,0 +1,30 @@
+{
+  "name": "vollkorn",
+  "type": "astrotypes:font",
+  "title": "Vollkorn",
+  "description": "Vollkorn, a serif face from Google Fonts, ships 6 weights from Regular to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Vollkorn Variable",
+    "provider": "google",
+    "import": "Vollkorn",
+    "variable": "--font-vollkorn",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

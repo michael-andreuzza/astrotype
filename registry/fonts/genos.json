@@ -1,0 +1,31 @@
+{
+  "name": "genos",
+  "type": "astrotypes:font",
+  "title": "Genos",
+  "description": "Genos is a sans-serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Genos Variable",
+    "provider": "google",
+    "import": "Genos",
+    "variable": "--font-genos",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cherokee",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

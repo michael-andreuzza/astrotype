@@ -1,0 +1,21 @@
+{
+  "name": "black-han-sans",
+  "type": "astrotypes:font",
+  "title": "Black Han Sans",
+  "description": "Black Han Sans, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Black Han Sans Variable",
+    "provider": "google",
+    "import": "Black_Han_Sans",
+    "variable": "--font-black-han-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

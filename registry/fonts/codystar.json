@@ -1,0 +1,22 @@
+{
+  "name": "codystar",
+  "type": "astrotypes:font",
+  "title": "Codystar",
+  "description": "Codystar, a display face from Google Fonts, ships 2 weights from Light to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Codystar Variable",
+    "provider": "google",
+    "import": "Codystar",
+    "variable": "--font-codystar",
+    "weight": [
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

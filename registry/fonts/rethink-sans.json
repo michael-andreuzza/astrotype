@@ -1,0 +1,25 @@
+{
+  "name": "rethink-sans",
+  "type": "astrotypes:font",
+  "title": "Rethink Sans",
+  "description": "Rethink Sans, a sans-serif face from Google Fonts, ships 5 weights from Regular to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rethink Sans Variable",
+    "provider": "google",
+    "import": "Rethink_Sans",
+    "variable": "--font-rethink-sans",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

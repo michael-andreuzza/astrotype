@@ -1,0 +1,21 @@
+{
+  "name": "neucha",
+  "type": "astrotypes:font",
+  "title": "Neucha",
+  "description": "Neucha is a handwriting typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Neucha Variable",
+    "provider": "google",
+    "import": "Neucha",
+    "variable": "--font-neucha",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin"
+    ]
+  }
+}

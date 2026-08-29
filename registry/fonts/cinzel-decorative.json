@@ -1,0 +1,23 @@
+{
+  "name": "cinzel-decorative",
+  "type": "astrotypes:font",
+  "title": "Cinzel Decorative",
+  "description": "A display typeface on Google Fonts, Cinzel Decorative ships 3 weights from Regular to Black. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Cinzel Decorative Variable",
+    "provider": "google",
+    "import": "Cinzel_Decorative",
+    "variable": "--font-cinzel-decorative",
+    "weight": [
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "20e210d8-fdc3-4a42-8384-13377666fd7e",
+  "name": "minimalist-ui",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Minimalist UI - manrope + manrope",
+  "description": "Minimal UI pairing with Manrope for heading and body, plus IBM Plex Mono for technical content.",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "manrope",
+    "body": "manrope"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-manrope)",
+    "--font-body": "var(--font-manrope)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-manrope)",
+      "--font-body": "var(--font-manrope)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "minimal",
+      "clean",
+      "neutral"
+    ],
+    "useCase": [
+      "ui",
+      "dashboard",
+      "app"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

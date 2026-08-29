@@ -1,0 +1,25 @@
+{
+  "name": "spline-sans",
+  "type": "astrotypes:font",
+  "title": "Spline Sans",
+  "description": "Spline Sans brings 5 weights from Light to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Spline Sans Variable",
+    "provider": "google",
+    "import": "Spline_Sans",
+    "variable": "--font-spline-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

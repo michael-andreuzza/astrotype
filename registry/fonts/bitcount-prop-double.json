@@ -1,0 +1,29 @@
+{
+  "name": "bitcount-prop-double",
+  "type": "astrotypes:font",
+  "title": "Bitcount Prop Double",
+  "description": "Preview Bitcount Prop Double, a display font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Prop Double Variable",
+    "provider": "google",
+    "import": "Bitcount_Prop_Double",
+    "variable": "--font-bitcount-prop-double",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

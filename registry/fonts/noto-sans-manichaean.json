@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-manichaean",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Manichaean",
+  "description": "Preview Noto Sans Manichaean, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Manichaean Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Manichaean",
+    "variable": "--font-noto-sans-manichaean",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "manichaean"
+    ]
+  }
+}

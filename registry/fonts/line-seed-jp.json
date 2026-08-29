@@ -1,0 +1,27 @@
+{
+  "name": "line-seed-jp",
+  "type": "astrotypes:font",
+  "title": "LINE Seed JP",
+  "description": "LINE Seed JP is a sans-serif font from Google Fonts offering 4 weights from Thin to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "LINE Seed JP Variable",
+    "provider": "google",
+    "import": "LINE_Seed_JP",
+    "variable": "--font-line-seed-jp",
+    "weight": [
+      "100",
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek-ext",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

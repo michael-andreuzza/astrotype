@@ -1,0 +1,26 @@
+{
+  "name": "rosario",
+  "type": "astrotypes:font",
+  "title": "Rosario",
+  "description": "Rosario is a sans-serif font from Google Fonts offering 5 weights from Light to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rosario Variable",
+    "provider": "google",
+    "import": "Rosario",
+    "variable": "--font-rosario",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

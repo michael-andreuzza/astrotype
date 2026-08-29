@@ -1,0 +1,32 @@
+{
+  "name": "libre-franklin",
+  "type": "astrotypes:font",
+  "title": "Libre Franklin",
+  "description": "Preview Libre Franklin, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Libre Franklin Variable",
+    "provider": "google",
+    "import": "Libre_Franklin",
+    "variable": "--font-libre-franklin",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

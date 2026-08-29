@@ -1,0 +1,21 @@
+{
+  "name": "cutive",
+  "type": "astrotypes:font",
+  "title": "Cutive",
+  "description": "Preview Cutive, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Cutive Variable",
+    "provider": "google",
+    "import": "Cutive",
+    "variable": "--font-cutive",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "charis-sil",
+  "type": "astrotypes:font",
+  "title": "Charis SIL",
+  "description": "Charis SIL brings 2 weights from Regular to Bold of serif character from Google Fonts, plus Cyrillic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Charis SIL Variable",
+    "provider": "google",
+    "import": "Charis_SIL",
+    "variable": "--font-charis-sil",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

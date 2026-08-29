@@ -1,0 +1,21 @@
+{
+  "name": "ma-shan-zheng",
+  "type": "astrotypes:font",
+  "title": "Ma Shan Zheng",
+  "description": "A handwriting typeface on Google Fonts, Ma Shan Zheng ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ma Shan Zheng Variable",
+    "provider": "google",
+    "import": "Ma_Shan_Zheng",
+    "variable": "--font-ma-shan-zheng",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

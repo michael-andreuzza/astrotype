@@ -1,0 +1,22 @@
+{
+  "name": "courier-prime",
+  "type": "astrotypes:font",
+  "title": "Courier Prime",
+  "description": "Courier Prime, a monospace face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Courier Prime Variable",
+    "provider": "google",
+    "import": "Courier_Prime",
+    "variable": "--font-courier-prime",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

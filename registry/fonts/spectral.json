@@ -1,0 +1,30 @@
+{
+  "name": "spectral",
+  "type": "astrotypes:font",
+  "title": "Spectral",
+  "description": "A serif typeface on Google Fonts, Spectral ships 7 weights from ExtraLight to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Spectral Variable",
+    "provider": "google",
+    "import": "Spectral",
+    "variable": "--font-spectral",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

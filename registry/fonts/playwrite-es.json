@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-es",
+  "type": "astrotypes:font",
+  "title": "Playwrite ES",
+  "description": "Preview Playwrite ES, a handwriting font on Google Fonts with 4 weights from Thin to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ES Variable",
+    "provider": "google",
+    "import": "Playwrite_ES",
+    "variable": "--font-playwrite-es",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

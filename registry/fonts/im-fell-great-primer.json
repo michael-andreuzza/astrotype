@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-great-primer",
+  "type": "astrotypes:font",
+  "title": "IM Fell Great Primer",
+  "description": "IM Fell Great Primer is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell Great Primer Variable",
+    "provider": "google",
+    "import": "IM_Fell_Great_Primer",
+    "variable": "--font-im-fell-great-primer",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

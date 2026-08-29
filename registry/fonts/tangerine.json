@@ -1,0 +1,21 @@
+{
+  "name": "tangerine",
+  "type": "astrotypes:font",
+  "title": "Tangerine",
+  "description": "Tangerine, a handwriting face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Tangerine Variable",
+    "provider": "google",
+    "import": "Tangerine",
+    "variable": "--font-tangerine",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-br",
+  "type": "astrotypes:font",
+  "title": "Playwrite BR",
+  "description": "A handwriting typeface on Google Fonts, Playwrite BR ships 4 weights from Thin to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite BR Variable",
+    "provider": "google",
+    "import": "Playwrite_BR",
+    "variable": "--font-playwrite-br",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

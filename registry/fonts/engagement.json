@@ -1,0 +1,21 @@
+{
+  "name": "engagement",
+  "type": "astrotypes:font",
+  "title": "Engagement",
+  "description": "Engagement, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Engagement Variable",
+    "provider": "google",
+    "import": "Engagement",
+    "variable": "--font-engagement",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-old-persian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old Persian",
+  "description": "Noto Sans Old Persian is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old Persian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_Persian",
+    "variable": "--font-noto-sans-old-persian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-persian"
+    ]
+  }
+}

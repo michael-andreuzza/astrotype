@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-gothic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Gothic",
+  "description": "Noto Sans Gothic, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Gothic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Gothic",
+    "variable": "--font-noto-sans-gothic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gothic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-us-trad-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite US Trad Guides",
+  "description": "Playwrite US Trad Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite US Trad Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_US_Trad_Guides",
+    "variable": "--font-playwrite-us-trad-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

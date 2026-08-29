@@ -1,0 +1,22 @@
+{
+  "name": "dekko",
+  "type": "astrotypes:font",
+  "title": "Dekko",
+  "description": "A handwriting typeface on Google Fonts, Dekko ships a single Regular weight and Devanagari support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Dekko Variable",
+    "provider": "google",
+    "import": "Dekko",
+    "variable": "--font-dekko",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

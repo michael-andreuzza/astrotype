@@ -1,0 +1,21 @@
+{
+  "name": "bilbo-swash-caps",
+  "type": "astrotypes:font",
+  "title": "Bilbo Swash Caps",
+  "description": "Bilbo Swash Caps is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Bilbo Swash Caps Variable",
+    "provider": "google",
+    "import": "Bilbo_Swash_Caps",
+    "variable": "--font-bilbo-swash-caps",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

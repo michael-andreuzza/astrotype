@@ -1,0 +1,22 @@
+{
+  "name": "sigmar",
+  "type": "astrotypes:font",
+  "title": "Sigmar",
+  "description": "Sigmar brings a single Regular weight of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Sigmar Variable",
+    "provider": "google",
+    "import": "Sigmar",
+    "variable": "--font-sigmar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

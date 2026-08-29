@@ -1,0 +1,30 @@
+{
+  "name": "ibm-plex-mono",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Mono",
+  "description": "Preview IBM Plex Mono, a monospace font on Google Fonts with 7 weights from Thin to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "IBM Plex Mono Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Mono",
+    "variable": "--font-ibm-plex-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

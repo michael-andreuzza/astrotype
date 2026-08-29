@@ -1,0 +1,29 @@
+{
+  "name": "reddit-sans",
+  "type": "astrotypes:font",
+  "title": "Reddit Sans",
+  "description": "A sans-serif typeface on Google Fonts, Reddit Sans ships 8 weights from ExtraLight to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Reddit Sans Variable",
+    "provider": "google",
+    "import": "Reddit_Sans",
+    "variable": "--font-reddit-sans",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

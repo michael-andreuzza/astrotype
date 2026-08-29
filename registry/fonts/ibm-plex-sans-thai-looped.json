@@ -1,0 +1,29 @@
+{
+  "name": "ibm-plex-sans-thai-looped",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Sans Thai Looped",
+  "description": "IBM Plex Sans Thai Looped is a sans-serif font from Google Fonts offering 7 weights from Thin to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "IBM Plex Sans Thai Looped Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Sans_Thai_Looped",
+    "variable": "--font-ibm-plex-sans-thai-looped",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "thai"
+    ]
+  }
+}

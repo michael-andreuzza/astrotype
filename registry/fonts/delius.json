@@ -1,0 +1,20 @@
+{
+  "name": "delius",
+  "type": "astrotypes:font",
+  "title": "Delius",
+  "description": "Delius is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Delius Variable",
+    "provider": "google",
+    "import": "Delius",
+    "variable": "--font-delius",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sanchez",
+  "type": "astrotypes:font",
+  "title": "Sanchez",
+  "description": "A serif typeface on Google Fonts, Sanchez ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Sanchez Variable",
+    "provider": "google",
+    "import": "Sanchez",
+    "variable": "--font-sanchez",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

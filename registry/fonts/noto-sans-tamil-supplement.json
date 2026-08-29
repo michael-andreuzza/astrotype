@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-tamil-supplement",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tamil Supplement",
+  "description": "Preview Noto Sans Tamil Supplement, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tamil Supplement Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tamil_Supplement",
+    "variable": "--font-noto-sans-tamil-supplement",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil-supplement"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "1b7c331a-597c-4639-b7fa-730688b41921",
+  "name": "riptide",
+  "aliases": [
+    "expose-bespoke-sans"
+  ],
+  "type": "astrotypes:pairing",
+  "title": "Expose + Bespoke Sans - expose + bespoke-sans",
+  "description": "Official pairing from Fontshare Pairs — Expose with Bespoke Sans. https://www.fontshare.com/pairs",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "expose",
+    "body": "bespoke-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-expose)",
+    "--font-body": "var(--font-bespoke-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-expose)",
+      "--font-body": "var(--font-bespoke-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "source": "fontshare-pairs",
+    "mood": [
+      "clean"
+    ],
+    "useCase": [
+      "web",
+      "branding"
+    ],
+    "preview": "Ray Liotta was so much more than Goodfellas"
+  }
+}

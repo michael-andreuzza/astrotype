@@ -1,0 +1,29 @@
+{
+  "name": "livvic",
+  "type": "astrotypes:font",
+  "title": "Livvic",
+  "description": "Livvic is a sans-serif font from Google Fonts offering 8 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Livvic Variable",
+    "provider": "google",
+    "import": "Livvic",
+    "variable": "--font-livvic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

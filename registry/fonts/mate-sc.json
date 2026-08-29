@@ -1,0 +1,21 @@
+{
+  "name": "mate-sc",
+  "type": "astrotypes:font",
+  "title": "Mate SC",
+  "description": "Preview Mate SC, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Mate SC Variable",
+    "provider": "google",
+    "import": "Mate_SC",
+    "variable": "--font-mate-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

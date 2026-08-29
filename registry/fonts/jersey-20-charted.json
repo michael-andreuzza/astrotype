@@ -1,0 +1,21 @@
+{
+  "name": "jersey-20-charted",
+  "type": "astrotypes:font",
+  "title": "Jersey 20 Charted",
+  "description": "Jersey 20 Charted brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 20 Charted Variable",
+    "provider": "google",
+    "import": "Jersey_20_Charted",
+    "variable": "--font-jersey-20-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

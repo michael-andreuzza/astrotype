@@ -1,0 +1,22 @@
+{
+  "name": "neonderthaw",
+  "type": "astrotypes:font",
+  "title": "Neonderthaw",
+  "description": "Neonderthaw is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Neonderthaw Variable",
+    "provider": "google",
+    "import": "Neonderthaw",
+    "variable": "--font-neonderthaw",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

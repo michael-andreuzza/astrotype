@@ -1,0 +1,34 @@
+{
+  "name": "playpen-sans",
+  "type": "astrotypes:font",
+  "title": "Playpen Sans",
+  "description": "Playpen Sans, a handwriting face from Google Fonts, ships 8 weights from Thin to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playpen Sans Variable",
+    "provider": "google",
+    "import": "Playpen_Sans",
+    "variable": "--font-playpen-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "emoji",
+      "greek",
+      "latin",
+      "latin-ext",
+      "math",
+      "vietnamese"
+    ]
+  }
+}

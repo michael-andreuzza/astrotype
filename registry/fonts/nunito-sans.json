@@ -1,0 +1,32 @@
+{
+  "name": "nunito-sans",
+  "type": "astrotypes:font",
+  "title": "Nunito Sans",
+  "description": "Nunito Sans, a sans-serif face from Google Fonts, ships 9 weights from ExtraLight to 1000. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Nunito Sans Variable",
+    "provider": "google",
+    "import": "Nunito_Sans",
+    "variable": "--font-nunito-sans",
+    "weight": [
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

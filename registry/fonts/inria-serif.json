@@ -1,0 +1,23 @@
+{
+  "name": "inria-serif",
+  "type": "astrotypes:font",
+  "title": "Inria Serif",
+  "description": "Inria Serif, a serif face from Google Fonts, ships 3 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Inria Serif Variable",
+    "provider": "google",
+    "import": "Inria_Serif",
+    "variable": "--font-inria-serif",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

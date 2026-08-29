@@ -1,0 +1,21 @@
+{
+  "name": "syne-tactile",
+  "type": "astrotypes:font",
+  "title": "Syne Tactile",
+  "description": "Syne Tactile is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Syne Tactile Variable",
+    "provider": "google",
+    "import": "Syne_Tactile",
+    "variable": "--font-syne-tactile",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

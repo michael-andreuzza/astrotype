@@ -1,0 +1,21 @@
+{
+  "name": "bigelow-rules",
+  "type": "astrotypes:font",
+  "title": "Bigelow Rules",
+  "description": "Bigelow Rules, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Bigelow Rules Variable",
+    "provider": "google",
+    "import": "Bigelow_Rules",
+    "variable": "--font-bigelow-rules",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

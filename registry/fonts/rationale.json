@@ -1,0 +1,20 @@
+{
+  "name": "rationale",
+  "type": "astrotypes:font",
+  "title": "Rationale",
+  "description": "Rationale, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rationale Variable",
+    "provider": "google",
+    "import": "Rationale",
+    "variable": "--font-rationale",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

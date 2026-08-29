@@ -1,0 +1,25 @@
+{
+  "name": "lato",
+  "type": "astrotypes:font",
+  "title": "Lato",
+  "description": "Lato is a sans-serif typeface on Google Fonts with 5 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Lato Variable",
+    "provider": "google",
+    "import": "Lato",
+    "variable": "--font-lato",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

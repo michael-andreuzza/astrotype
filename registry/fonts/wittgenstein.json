@@ -1,0 +1,26 @@
+{
+  "name": "wittgenstein",
+  "type": "astrotypes:font",
+  "title": "Wittgenstein",
+  "description": "Wittgenstein brings 6 weights from Regular to Black of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Wittgenstein Variable",
+    "provider": "google",
+    "import": "Wittgenstein",
+    "variable": "--font-wittgenstein",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

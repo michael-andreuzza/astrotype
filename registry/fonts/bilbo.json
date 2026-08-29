@@ -1,0 +1,22 @@
+{
+  "name": "bilbo",
+  "type": "astrotypes:font",
+  "title": "Bilbo",
+  "description": "A handwriting typeface on Google Fonts, Bilbo ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Bilbo Variable",
+    "provider": "google",
+    "import": "Bilbo",
+    "variable": "--font-bilbo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

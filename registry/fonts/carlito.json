@@ -1,0 +1,27 @@
+{
+  "name": "carlito",
+  "type": "astrotypes:font",
+  "title": "Carlito",
+  "description": "Carlito is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Carlito Variable",
+    "provider": "google",
+    "import": "Carlito",
+    "variable": "--font-carlito",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vast-shadow",
+  "type": "astrotypes:font",
+  "title": "Vast Shadow",
+  "description": "Vast Shadow brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Vast Shadow Variable",
+    "provider": "google",
+    "import": "Vast_Shadow",
+    "variable": "--font-vast-shadow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

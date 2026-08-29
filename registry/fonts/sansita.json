@@ -1,0 +1,24 @@
+{
+  "name": "sansita",
+  "type": "astrotypes:font",
+  "title": "Sansita",
+  "description": "Sansita is a sans-serif font from Google Fonts offering 4 weights from Regular to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sansita Variable",
+    "provider": "google",
+    "import": "Sansita",
+    "variable": "--font-sansita",
+    "weight": [
+      "400",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

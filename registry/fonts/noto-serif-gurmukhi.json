@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-gurmukhi",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Gurmukhi",
+  "description": "Noto Serif Gurmukhi, a serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Gurmukhi Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Gurmukhi",
+    "variable": "--font-noto-serif-gurmukhi",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

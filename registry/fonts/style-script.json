@@ -1,0 +1,22 @@
+{
+  "name": "style-script",
+  "type": "astrotypes:font",
+  "title": "Style Script",
+  "description": "Style Script is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Style Script Variable",
+    "provider": "google",
+    "import": "Style_Script",
+    "variable": "--font-style-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

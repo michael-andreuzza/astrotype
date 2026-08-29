@@ -1,0 +1,26 @@
+{
+  "name": "rubik-scribble",
+  "type": "astrotypes:font",
+  "title": "Rubik Scribble",
+  "description": "Rubik Scribble is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Scribble Variable",
+    "provider": "google",
+    "import": "Rubik_Scribble",
+    "variable": "--font-rubik-scribble",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

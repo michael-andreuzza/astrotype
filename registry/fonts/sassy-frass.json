@@ -1,0 +1,22 @@
+{
+  "name": "sassy-frass",
+  "type": "astrotypes:font",
+  "title": "Sassy Frass",
+  "description": "Sassy Frass, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sassy Frass Variable",
+    "provider": "google",
+    "import": "Sassy_Frass",
+    "variable": "--font-sassy-frass",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

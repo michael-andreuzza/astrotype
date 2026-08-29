@@ -1,0 +1,19 @@
+{
+  "name": "comico",
+  "type": "astrotypes:font",
+  "title": "Comico",
+  "description": "Comico on Fontshare (Indian Type Foundry).",
+  "category": "Handwritten",
+  "font": {
+    "family": "Comico",
+    "provider": "fontshare",
+    "slug": "comico",
+    "variable": "--font-comico",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

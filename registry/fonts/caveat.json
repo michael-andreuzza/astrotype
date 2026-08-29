@@ -1,0 +1,26 @@
+{
+  "name": "caveat",
+  "type": "astrotypes:font",
+  "title": "Caveat",
+  "description": "Caveat is a handwriting typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Caveat Variable",
+    "provider": "google",
+    "import": "Caveat",
+    "variable": "--font-caveat",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

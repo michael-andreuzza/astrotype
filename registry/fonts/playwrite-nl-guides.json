@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-nl-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite NL Guides",
+  "description": "Preview Playwrite NL Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NL Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_NL_Guides",
+    "variable": "--font-playwrite-nl-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

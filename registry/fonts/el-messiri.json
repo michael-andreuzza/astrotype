@@ -1,0 +1,26 @@
+{
+  "name": "el-messiri",
+  "type": "astrotypes:font",
+  "title": "El Messiri",
+  "description": "A sans-serif typeface on Google Fonts, El Messiri ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "El Messiri Variable",
+    "provider": "google",
+    "import": "El_Messiri",
+    "variable": "--font-el-messiri",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

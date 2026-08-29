@@ -1,0 +1,22 @@
+{
+  "name": "tiro-devanagari-sanskrit",
+  "type": "astrotypes:font",
+  "title": "Tiro Devanagari Sanskrit",
+  "description": "Tiro Devanagari Sanskrit brings a single Regular weight of serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Devanagari Sanskrit Variable",
+    "provider": "google",
+    "import": "Tiro_Devanagari_Sanskrit",
+    "variable": "--font-tiro-devanagari-sanskrit",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

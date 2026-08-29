@@ -1,0 +1,29 @@
+{
+  "name": "anek-kannada",
+  "type": "astrotypes:font",
+  "title": "Anek Kannada",
+  "description": "Preview Anek Kannada, a sans-serif font on Google Fonts with 8 weights from Thin to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Kannada Variable",
+    "provider": "google",
+    "import": "Anek_Kannada",
+    "variable": "--font-anek-kannada",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

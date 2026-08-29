@@ -1,0 +1,30 @@
+{
+  "name": "big-shoulders-inline",
+  "type": "astrotypes:font",
+  "title": "Big Shoulders Inline",
+  "description": "A display typeface on Google Fonts, Big Shoulders Inline ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Big Shoulders Inline Variable",
+    "provider": "google",
+    "import": "Big_Shoulders_Inline",
+    "variable": "--font-big-shoulders-inline",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

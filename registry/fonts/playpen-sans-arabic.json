@@ -1,0 +1,31 @@
+{
+  "name": "playpen-sans-arabic",
+  "type": "astrotypes:font",
+  "title": "Playpen Sans Arabic",
+  "description": "A handwriting typeface on Google Fonts, Playpen Sans Arabic ships 8 weights from Thin to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playpen Sans Arabic Variable",
+    "provider": "google",
+    "import": "Playpen_Sans_Arabic",
+    "variable": "--font-playpen-sans-arabic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "emoji",
+      "latin",
+      "latin-ext",
+      "math"
+    ]
+  }
+}

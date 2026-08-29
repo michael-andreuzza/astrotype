@@ -1,0 +1,23 @@
+{
+  "name": "khand-fontshare",
+  "type": "astrotypes:font",
+  "title": "Khand",
+  "description": "Khand on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Khand",
+    "provider": "fontshare",
+    "slug": "khand",
+    "variable": "--font-khand-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "kurale",
+  "type": "astrotypes:font",
+  "title": "Kurale",
+  "description": "Preview Kurale, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Kurale Variable",
+    "provider": "google",
+    "import": "Kurale",
+    "variable": "--font-kurale",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

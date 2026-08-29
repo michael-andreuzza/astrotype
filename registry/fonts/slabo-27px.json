@@ -1,0 +1,21 @@
+{
+  "name": "slabo-27px",
+  "type": "astrotypes:font",
+  "title": "Slabo 27px",
+  "description": "Slabo 27px is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Slabo 27px Variable",
+    "provider": "google",
+    "import": "Slabo_27px",
+    "variable": "--font-slabo-27px",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

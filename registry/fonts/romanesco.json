@@ -1,0 +1,21 @@
+{
+  "name": "romanesco",
+  "type": "astrotypes:font",
+  "title": "Romanesco",
+  "description": "Romanesco is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Romanesco Variable",
+    "provider": "google",
+    "import": "Romanesco",
+    "variable": "--font-romanesco",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

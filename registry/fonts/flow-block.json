@@ -1,0 +1,24 @@
+{
+  "name": "flow-block",
+  "type": "astrotypes:font",
+  "title": "Flow Block",
+  "description": "Preview Flow Block, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Flow Block Variable",
+    "provider": "google",
+    "import": "Flow_Block",
+    "variable": "--font-flow-block",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

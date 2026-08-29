@@ -1,0 +1,22 @@
+{
+  "name": "sedgwick-ave-display",
+  "type": "astrotypes:font",
+  "title": "Sedgwick Ave Display",
+  "description": "Sedgwick Ave Display brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sedgwick Ave Display Variable",
+    "provider": "google",
+    "import": "Sedgwick_Ave_Display",
+    "variable": "--font-sedgwick-ave-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

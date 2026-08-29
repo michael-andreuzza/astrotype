@@ -1,0 +1,21 @@
+{
+  "name": "pathway-gothic-one",
+  "type": "astrotypes:font",
+  "title": "Pathway Gothic One",
+  "description": "Pathway Gothic One is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pathway Gothic One Variable",
+    "provider": "google",
+    "import": "Pathway_Gothic_One",
+    "variable": "--font-pathway-gothic-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "corinthia",
+  "type": "astrotypes:font",
+  "title": "Corinthia",
+  "description": "Corinthia brings 2 weights from Regular to Bold of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Corinthia Variable",
+    "provider": "google",
+    "import": "Corinthia",
+    "variable": "--font-corinthia",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

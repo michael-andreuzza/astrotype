@@ -1,0 +1,23 @@
+{
+  "name": "kosugi",
+  "type": "astrotypes:font",
+  "title": "Kosugi",
+  "description": "Kosugi is a sans-serif typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kosugi Variable",
+    "provider": "google",
+    "import": "Kosugi",
+    "variable": "--font-kosugi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

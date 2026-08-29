@@ -1,0 +1,26 @@
+{
+  "name": "rubik-lines",
+  "type": "astrotypes:font",
+  "title": "Rubik Lines",
+  "description": "Rubik Lines brings a single Regular weight of display character from Google Fonts, plus Cyrillic and Hebrew support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Lines Variable",
+    "provider": "google",
+    "import": "Rubik_Lines",
+    "variable": "--font-rubik-lines",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

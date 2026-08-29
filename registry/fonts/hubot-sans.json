@@ -1,0 +1,29 @@
+{
+  "name": "hubot-sans",
+  "type": "astrotypes:font",
+  "title": "Hubot Sans",
+  "description": "Preview Hubot Sans, a sans-serif font on Google Fonts with 8 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hubot Sans Variable",
+    "provider": "google",
+    "import": "Hubot_Sans",
+    "variable": "--font-hubot-sans",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

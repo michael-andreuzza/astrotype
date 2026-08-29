@@ -1,0 +1,21 @@
+{
+  "name": "racing-sans-one",
+  "type": "astrotypes:font",
+  "title": "Racing Sans One",
+  "description": "Racing Sans One is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Racing Sans One Variable",
+    "provider": "google",
+    "import": "Racing_Sans_One",
+    "variable": "--font-racing-sans-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

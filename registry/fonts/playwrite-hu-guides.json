@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-hu-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite HU Guides",
+  "description": "Playwrite HU Guides, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite HU Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_HU_Guides",
+    "variable": "--font-playwrite-hu-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

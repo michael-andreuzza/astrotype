@@ -1,0 +1,22 @@
+{
+  "name": "sigmar-one",
+  "type": "astrotypes:font",
+  "title": "Sigmar One",
+  "description": "Preview Sigmar One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Sigmar One Variable",
+    "provider": "google",
+    "import": "Sigmar_One",
+    "variable": "--font-sigmar-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

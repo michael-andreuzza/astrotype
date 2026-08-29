@@ -1,0 +1,21 @@
+{
+  "name": "felipa",
+  "type": "astrotypes:font",
+  "title": "Felipa",
+  "description": "Felipa brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Felipa Variable",
+    "provider": "google",
+    "import": "Felipa",
+    "variable": "--font-felipa",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

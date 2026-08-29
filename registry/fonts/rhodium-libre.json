@@ -1,0 +1,22 @@
+{
+  "name": "rhodium-libre",
+  "type": "astrotypes:font",
+  "title": "Rhodium Libre",
+  "description": "Rhodium Libre brings a single Regular weight of serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Rhodium Libre Variable",
+    "provider": "google",
+    "import": "Rhodium_Libre",
+    "variable": "--font-rhodium-libre",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "glass-antiqua",
+  "type": "astrotypes:font",
+  "title": "Glass Antiqua",
+  "description": "Glass Antiqua is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Glass Antiqua Variable",
+    "provider": "google",
+    "import": "Glass_Antiqua",
+    "variable": "--font-glass-antiqua",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

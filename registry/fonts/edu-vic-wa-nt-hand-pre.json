@@ -1,0 +1,24 @@
+{
+  "name": "edu-vic-wa-nt-hand-pre",
+  "type": "astrotypes:font",
+  "title": "Edu VIC WA NT Hand Pre",
+  "description": "Edu VIC WA NT Hand Pre is a handwriting font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu VIC WA NT Hand Pre Variable",
+    "provider": "google",
+    "import": "Edu_VIC_WA_NT_Hand_Pre",
+    "variable": "--font-edu-vic-wa-nt-hand-pre",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

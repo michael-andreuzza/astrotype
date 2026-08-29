@@ -1,0 +1,22 @@
+{
+  "name": "hubballi",
+  "type": "astrotypes:font",
+  "title": "Hubballi",
+  "description": "Hubballi brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hubballi Variable",
+    "provider": "google",
+    "import": "Hubballi",
+    "variable": "--font-hubballi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

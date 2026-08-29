@@ -1,0 +1,21 @@
+{
+  "name": "smokum",
+  "type": "astrotypes:font",
+  "title": "Smokum",
+  "description": "Preview Smokum, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Smokum Variable",
+    "provider": "google",
+    "import": "Smokum",
+    "variable": "--font-smokum",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

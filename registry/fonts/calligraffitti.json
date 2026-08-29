@@ -1,0 +1,20 @@
+{
+  "name": "calligraffitti",
+  "type": "astrotypes:font",
+  "title": "Calligraffitti",
+  "description": "Calligraffitti brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Calligraffitti Variable",
+    "provider": "google",
+    "import": "Calligraffitti",
+    "variable": "--font-calligraffitti",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "mitr",
+  "type": "astrotypes:font",
+  "title": "Mitr",
+  "description": "Mitr is a sans-serif typeface on Google Fonts with 6 weights from ExtraLight to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mitr Variable",
+    "provider": "google",
+    "import": "Mitr",
+    "variable": "--font-mitr",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

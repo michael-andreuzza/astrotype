@@ -1,0 +1,21 @@
+{
+  "name": "bayon",
+  "type": "astrotypes:font",
+  "title": "Bayon",
+  "description": "Bayon brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bayon Variable",
+    "provider": "google",
+    "import": "Bayon",
+    "variable": "--font-bayon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mr-de-haviland",
+  "type": "astrotypes:font",
+  "title": "Mr De Haviland",
+  "description": "Mr De Haviland is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mr De Haviland Variable",
+    "provider": "google",
+    "import": "Mr_De_Haviland",
+    "variable": "--font-mr-de-haviland",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

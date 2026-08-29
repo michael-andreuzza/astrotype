@@ -1,0 +1,28 @@
+{
+  "name": "fustat",
+  "type": "astrotypes:font",
+  "title": "Fustat",
+  "description": "Fustat, a sans-serif face from Google Fonts, ships 7 weights from ExtraLight to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Fustat Variable",
+    "provider": "google",
+    "import": "Fustat",
+    "variable": "--font-fustat",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

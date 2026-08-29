@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-nl",
+  "type": "astrotypes:font",
+  "title": "Playwrite NL",
+  "description": "A handwriting typeface on Google Fonts, Playwrite NL ships 4 weights from Thin to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NL Variable",
+    "provider": "google",
+    "import": "Playwrite_NL",
+    "variable": "--font-playwrite-nl",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

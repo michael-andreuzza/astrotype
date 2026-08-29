@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-dw-pica",
+  "type": "astrotypes:font",
+  "title": "IM Fell DW Pica",
+  "description": "IM Fell DW Pica is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell DW Pica Variable",
+    "provider": "google",
+    "import": "IM_Fell_DW_Pica",
+    "variable": "--font-im-fell-dw-pica",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

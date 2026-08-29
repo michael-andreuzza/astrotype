@@ -1,0 +1,21 @@
+{
+  "name": "happy-monkey",
+  "type": "astrotypes:font",
+  "title": "Happy Monkey",
+  "description": "A display typeface on Google Fonts, Happy Monkey ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Happy Monkey Variable",
+    "provider": "google",
+    "import": "Happy_Monkey",
+    "variable": "--font-happy-monkey",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

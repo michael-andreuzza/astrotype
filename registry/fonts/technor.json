@@ -1,0 +1,25 @@
+{
+  "name": "technor",
+  "type": "astrotypes:font",
+  "title": "Technor",
+  "description": "Technor on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Technor",
+    "provider": "fontshare",
+    "slug": "technor",
+    "variable": "--font-technor",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "sarabun",
+  "type": "astrotypes:font",
+  "title": "Sarabun",
+  "description": "A sans-serif typeface on Google Fonts, Sarabun ships 8 weights from Thin to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sarabun Variable",
+    "provider": "google",
+    "import": "Sarabun",
+    "variable": "--font-sarabun",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

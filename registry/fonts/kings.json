@@ -1,0 +1,22 @@
+{
+  "name": "kings",
+  "type": "astrotypes:font",
+  "title": "Kings",
+  "description": "Kings is a handwriting typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Kings Variable",
+    "provider": "google",
+    "import": "Kings",
+    "variable": "--font-kings",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

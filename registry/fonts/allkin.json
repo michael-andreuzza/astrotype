@@ -1,0 +1,19 @@
+{
+  "name": "allkin",
+  "type": "astrotypes:font",
+  "title": "Allkin",
+  "description": "Allkin is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Allkin Variable",
+    "provider": "google",
+    "import": "Allkin",
+    "variable": "--font-allkin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

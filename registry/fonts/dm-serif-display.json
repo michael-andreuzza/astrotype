@@ -1,0 +1,21 @@
+{
+  "name": "dm-serif-display",
+  "type": "astrotypes:font",
+  "title": "DM Serif Display",
+  "description": "A serif typeface on Google Fonts, DM Serif Display ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "DM Serif Display Variable",
+    "provider": "google",
+    "import": "DM_Serif_Display",
+    "variable": "--font-dm-serif-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

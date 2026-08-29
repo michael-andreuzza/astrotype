@@ -1,0 +1,21 @@
+{
+  "name": "lancelot",
+  "type": "astrotypes:font",
+  "title": "Lancelot",
+  "description": "A display typeface on Google Fonts, Lancelot ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Lancelot Variable",
+    "provider": "google",
+    "import": "Lancelot",
+    "variable": "--font-lancelot",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

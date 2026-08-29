@@ -1,0 +1,24 @@
+{
+  "name": "general-sans",
+  "type": "astrotypes:font",
+  "title": "General Sans",
+  "description": "General Sans on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "General Sans",
+    "provider": "fontshare",
+    "slug": "general-sans",
+    "variable": "--font-general-sans",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

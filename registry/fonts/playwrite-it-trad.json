@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-it-trad",
+  "type": "astrotypes:font",
+  "title": "Playwrite IT Trad",
+  "description": "Playwrite IT Trad, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IT Trad Variable",
+    "provider": "google",
+    "import": "Playwrite_IT_Trad",
+    "variable": "--font-playwrite-it-trad",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

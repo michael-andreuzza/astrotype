@@ -1,0 +1,27 @@
+{
+  "name": "outfit-fontshare",
+  "type": "astrotypes:font",
+  "title": "Outfit",
+  "description": "Outfit on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Outfit",
+    "provider": "fontshare",
+    "slug": "outfit",
+    "variable": "--font-outfit-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

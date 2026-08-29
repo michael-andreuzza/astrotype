@@ -1,0 +1,21 @@
+{
+  "name": "faster-one",
+  "type": "astrotypes:font",
+  "title": "Faster One",
+  "description": "Preview Faster One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Faster One Variable",
+    "provider": "google",
+    "import": "Faster_One",
+    "variable": "--font-faster-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

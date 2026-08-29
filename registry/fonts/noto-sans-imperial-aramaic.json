@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-imperial-aramaic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Imperial Aramaic",
+  "description": "Noto Sans Imperial Aramaic is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Imperial Aramaic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Imperial_Aramaic",
+    "variable": "--font-noto-sans-imperial-aramaic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "imperial-aramaic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

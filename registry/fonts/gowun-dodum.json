@@ -1,0 +1,23 @@
+{
+  "name": "gowun-dodum",
+  "type": "astrotypes:font",
+  "title": "Gowun Dodum",
+  "description": "Preview Gowun Dodum, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gowun Dodum Variable",
+    "provider": "google",
+    "import": "Gowun_Dodum",
+    "variable": "--font-gowun-dodum",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

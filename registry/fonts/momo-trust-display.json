@@ -1,0 +1,22 @@
+{
+  "name": "momo-trust-display",
+  "type": "astrotypes:font",
+  "title": "Momo Trust Display",
+  "description": "A sans-serif typeface on Google Fonts, Momo Trust Display ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Momo Trust Display Variable",
+    "provider": "google",
+    "import": "Momo_Trust_Display",
+    "variable": "--font-momo-trust-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

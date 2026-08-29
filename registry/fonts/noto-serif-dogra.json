@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-dogra",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Dogra",
+  "description": "A serif typeface on Google Fonts, Noto Serif Dogra ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Dogra Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Dogra",
+    "variable": "--font-noto-serif-dogra",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "dogra",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "sahitya",
+  "type": "astrotypes:font",
+  "title": "Sahitya",
+  "description": "Sahitya is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Sahitya Variable",
+    "provider": "google",
+    "import": "Sahitya",
+    "variable": "--font-sahitya",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin"
+    ]
+  }
+}

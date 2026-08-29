@@ -1,0 +1,21 @@
+{
+  "name": "sonsie-one",
+  "type": "astrotypes:font",
+  "title": "Sonsie One",
+  "description": "Preview Sonsie One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Sonsie One Variable",
+    "provider": "google",
+    "import": "Sonsie_One",
+    "variable": "--font-sonsie-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

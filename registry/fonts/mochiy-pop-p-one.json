@@ -1,0 +1,21 @@
+{
+  "name": "mochiy-pop-p-one",
+  "type": "astrotypes:font",
+  "title": "Mochiy Pop P One",
+  "description": "Mochiy Pop P One brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mochiy Pop P One Variable",
+    "provider": "google",
+    "import": "Mochiy_Pop_P_One",
+    "variable": "--font-mochiy-pop-p-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin"
+    ]
+  }
+}

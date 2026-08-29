@@ -1,0 +1,21 @@
+{
+  "name": "norican",
+  "type": "astrotypes:font",
+  "title": "Norican",
+  "description": "Norican is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Norican Variable",
+    "provider": "google",
+    "import": "Norican",
+    "variable": "--font-norican",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

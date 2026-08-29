@@ -1,0 +1,25 @@
+{
+  "name": "cabin-condensed",
+  "type": "astrotypes:font",
+  "title": "Cabin Condensed",
+  "description": "Cabin Condensed brings 4 weights from Regular to Bold of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cabin Condensed Variable",
+    "provider": "google",
+    "import": "Cabin_Condensed",
+    "variable": "--font-cabin-condensed",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

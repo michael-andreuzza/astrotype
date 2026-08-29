@@ -1,0 +1,27 @@
+{
+  "name": "tirra",
+  "type": "astrotypes:font",
+  "title": "Tirra",
+  "description": "Tirra is a sans-serif typeface on Google Fonts with 6 weights from Regular to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tirra Variable",
+    "provider": "google",
+    "import": "Tirra",
+    "variable": "--font-tirra",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tifinagh"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "notable",
+  "type": "astrotypes:font",
+  "title": "Notable",
+  "description": "Notable, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Notable Variable",
+    "provider": "google",
+    "import": "Notable",
+    "variable": "--font-notable",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

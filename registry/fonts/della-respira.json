@@ -1,0 +1,20 @@
+{
+  "name": "della-respira",
+  "type": "astrotypes:font",
+  "title": "Della Respira",
+  "description": "Della Respira, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Della Respira Variable",
+    "provider": "google",
+    "import": "Della_Respira",
+    "variable": "--font-della-respira",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

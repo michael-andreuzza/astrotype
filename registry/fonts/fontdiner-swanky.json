@@ -1,0 +1,20 @@
+{
+  "name": "fontdiner-swanky",
+  "type": "astrotypes:font",
+  "title": "Fontdiner Swanky",
+  "description": "Fontdiner Swanky is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Fontdiner Swanky Variable",
+    "provider": "google",
+    "import": "Fontdiner_Swanky",
+    "variable": "--font-fontdiner-swanky",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

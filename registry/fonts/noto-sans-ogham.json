@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-ogham",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Ogham",
+  "description": "Noto Sans Ogham is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Ogham Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Ogham",
+    "variable": "--font-noto-sans-ogham",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "ogham"
+    ]
+  }
+}

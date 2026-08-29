@@ -1,0 +1,21 @@
+{
+  "name": "kotta-one",
+  "type": "astrotypes:font",
+  "title": "Kotta One",
+  "description": "A serif typeface on Google Fonts, Kotta One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Kotta One Variable",
+    "provider": "google",
+    "import": "Kotta_One",
+    "variable": "--font-kotta-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

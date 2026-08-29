@@ -1,0 +1,23 @@
+{
+  "name": "alatsi",
+  "type": "astrotypes:font",
+  "title": "Alatsi",
+  "description": "Preview Alatsi, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alatsi Variable",
+    "provider": "google",
+    "import": "Alatsi",
+    "variable": "--font-alatsi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

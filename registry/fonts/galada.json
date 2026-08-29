@@ -1,0 +1,21 @@
+{
+  "name": "galada",
+  "type": "astrotypes:font",
+  "title": "Galada",
+  "description": "Preview Galada, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Galada Variable",
+    "provider": "google",
+    "import": "Galada",
+    "variable": "--font-galada",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin"
+    ]
+  }
+}

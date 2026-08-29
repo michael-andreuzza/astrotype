@@ -1,0 +1,23 @@
+{
+  "name": "sentient",
+  "type": "astrotypes:font",
+  "title": "Sentient",
+  "description": "Sentient on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Sentient",
+    "provider": "fontshare",
+    "slug": "sentient",
+    "variable": "--font-sentient",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

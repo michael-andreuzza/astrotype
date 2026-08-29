@@ -1,0 +1,21 @@
+{
+  "name": "karla-tamil-upright",
+  "type": "astrotypes:font",
+  "title": "Karla Tamil Upright",
+  "description": "Karla Tamil Upright, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Karla Tamil Upright Variable",
+    "provider": "google",
+    "import": "Karla_Tamil_Upright",
+    "variable": "--font-karla-tamil-upright",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "tamil"
+    ]
+  }
+}

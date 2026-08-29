@@ -1,0 +1,22 @@
+{
+  "name": "yarndings-12-charted",
+  "type": "astrotypes:font",
+  "title": "Yarndings 12 Charted",
+  "description": "Yarndings 12 Charted, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Yarndings 12 Charted Variable",
+    "provider": "google",
+    "import": "Yarndings_12_Charted",
+    "variable": "--font-yarndings-12-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "math",
+      "symbols"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "arya",
+  "type": "astrotypes:font",
+  "title": "Arya",
+  "description": "Arya brings 2 weights from Regular to Bold of sans-serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Arya Variable",
+    "provider": "google",
+    "import": "Arya",
+    "variable": "--font-arya",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

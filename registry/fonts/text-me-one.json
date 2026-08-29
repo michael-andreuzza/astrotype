@@ -1,0 +1,21 @@
+{
+  "name": "text-me-one",
+  "type": "astrotypes:font",
+  "title": "Text Me One",
+  "description": "Text Me One is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Text Me One Variable",
+    "provider": "google",
+    "import": "Text_Me_One",
+    "variable": "--font-text-me-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

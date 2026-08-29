@@ -1,0 +1,27 @@
+{
+  "name": "manuale",
+  "type": "astrotypes:font",
+  "title": "Manuale",
+  "description": "Manuale is a serif font from Google Fonts offering 6 weights from Light to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Manuale Variable",
+    "provider": "google",
+    "import": "Manuale",
+    "variable": "--font-manuale",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "biz-udpmincho",
+  "type": "astrotypes:font",
+  "title": "BIZ UDPMincho",
+  "description": "BIZ UDPMincho, a serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "BIZ UDPMincho Variable",
+    "provider": "google",
+    "import": "BIZ_UDPMincho",
+    "variable": "--font-biz-udpmincho",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek-ext",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

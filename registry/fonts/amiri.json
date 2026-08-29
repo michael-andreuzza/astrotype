@@ -1,0 +1,23 @@
+{
+  "name": "amiri",
+  "type": "astrotypes:font",
+  "title": "Amiri",
+  "description": "Preview Amiri, a serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Amiri Variable",
+    "provider": "google",
+    "import": "Amiri",
+    "variable": "--font-amiri",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

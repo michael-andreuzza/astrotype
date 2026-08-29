@@ -1,0 +1,23 @@
+{
+  "name": "bespoke-slab",
+  "type": "astrotypes:font",
+  "title": "Bespoke Slab",
+  "description": "Bespoke Slab on Fontshare (Indian Type Foundry).",
+  "category": "Slab",
+  "font": {
+    "family": "Bespoke Slab",
+    "provider": "fontshare",
+    "slug": "bespoke-slab",
+    "variable": "--font-bespoke-slab",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

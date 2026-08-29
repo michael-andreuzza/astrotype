@@ -1,0 +1,21 @@
+{
+  "name": "lugrasimo",
+  "type": "astrotypes:font",
+  "title": "Lugrasimo",
+  "description": "Lugrasimo, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Lugrasimo Variable",
+    "provider": "google",
+    "import": "Lugrasimo",
+    "variable": "--font-lugrasimo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

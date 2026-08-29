@@ -1,0 +1,21 @@
+{
+  "name": "lakki-reddy",
+  "type": "astrotypes:font",
+  "title": "Lakki Reddy",
+  "description": "Lakki Reddy is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Lakki Reddy Variable",
+    "provider": "google",
+    "import": "Lakki_Reddy",
+    "variable": "--font-lakki-reddy",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

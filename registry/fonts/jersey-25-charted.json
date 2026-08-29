@@ -1,0 +1,21 @@
+{
+  "name": "jersey-25-charted",
+  "type": "astrotypes:font",
+  "title": "Jersey 25 Charted",
+  "description": "A display typeface on Google Fonts, Jersey 25 Charted ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 25 Charted Variable",
+    "provider": "google",
+    "import": "Jersey_25_Charted",
+    "variable": "--font-jersey-25-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

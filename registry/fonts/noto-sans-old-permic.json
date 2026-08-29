@@ -1,0 +1,23 @@
+{
+  "name": "noto-sans-old-permic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old Permic",
+  "description": "Noto Sans Old Permic is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old Permic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_Permic",
+    "variable": "--font-noto-sans-old-permic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "old-permic"
+    ]
+  }
+}

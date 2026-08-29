@@ -1,0 +1,30 @@
+{
+  "name": "tektur",
+  "type": "astrotypes:font",
+  "title": "Tektur",
+  "description": "Tektur is a display font from Google Fonts offering 6 weights from Regular to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Tektur Variable",
+    "provider": "google",
+    "import": "Tektur",
+    "variable": "--font-tektur",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

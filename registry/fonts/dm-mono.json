@@ -1,0 +1,23 @@
+{
+  "name": "dm-mono",
+  "type": "astrotypes:font",
+  "title": "DM Mono",
+  "description": "DM Mono is a monospace font from Google Fonts offering 3 weights from Light to Medium. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Monospace",
+  "font": {
+    "family": "DM Mono Variable",
+    "provider": "google",
+    "import": "DM_Mono",
+    "variable": "--font-dm-mono",
+    "weight": [
+      "300",
+      "400",
+      "500"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

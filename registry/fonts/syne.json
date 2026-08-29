@@ -1,0 +1,26 @@
+{
+  "name": "syne",
+  "type": "astrotypes:font",
+  "title": "Syne",
+  "description": "Syne brings 5 weights from Regular to ExtraBold of sans-serif character from Google Fonts, plus Greek support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Syne Variable",
+    "provider": "google",
+    "import": "Syne",
+    "variable": "--font-syne",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

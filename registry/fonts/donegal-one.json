@@ -1,0 +1,21 @@
+{
+  "name": "donegal-one",
+  "type": "astrotypes:font",
+  "title": "Donegal One",
+  "description": "Donegal One is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Donegal One Variable",
+    "provider": "google",
+    "import": "Donegal_One",
+    "variable": "--font-donegal-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

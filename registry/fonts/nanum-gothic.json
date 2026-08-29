@@ -1,0 +1,23 @@
+{
+  "name": "nanum-gothic",
+  "type": "astrotypes:font",
+  "title": "Nanum Gothic",
+  "description": "A sans-serif typeface on Google Fonts, Nanum Gothic ships 3 weights from Regular to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Nanum Gothic Variable",
+    "provider": "google",
+    "import": "Nanum_Gothic",
+    "variable": "--font-nanum-gothic",
+    "weight": [
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

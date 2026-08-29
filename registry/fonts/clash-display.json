@@ -1,0 +1,24 @@
+{
+  "name": "clash-display",
+  "type": "astrotypes:font",
+  "title": "Clash Display",
+  "description": "Clash Display on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Clash Display",
+    "provider": "fontshare",
+    "slug": "clash-display",
+    "variable": "--font-clash-display",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "habibi",
+  "type": "astrotypes:font",
+  "title": "Habibi",
+  "description": "Habibi brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Habibi Variable",
+    "provider": "google",
+    "import": "Habibi",
+    "variable": "--font-habibi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

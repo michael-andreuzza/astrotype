@@ -1,0 +1,20 @@
+{
+  "name": "rancho",
+  "type": "astrotypes:font",
+  "title": "Rancho",
+  "description": "Rancho is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Rancho Variable",
+    "provider": "google",
+    "import": "Rancho",
+    "variable": "--font-rancho",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

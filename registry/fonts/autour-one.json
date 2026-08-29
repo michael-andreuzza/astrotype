@@ -1,0 +1,21 @@
+{
+  "name": "autour-one",
+  "type": "astrotypes:font",
+  "title": "Autour One",
+  "description": "Autour One is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Autour One Variable",
+    "provider": "google",
+    "import": "Autour_One",
+    "variable": "--font-autour-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

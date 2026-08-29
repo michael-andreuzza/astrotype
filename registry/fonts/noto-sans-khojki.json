@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-khojki",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Khojki",
+  "description": "Noto Sans Khojki is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Khojki Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Khojki",
+    "variable": "--font-noto-sans-khojki",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khojki",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

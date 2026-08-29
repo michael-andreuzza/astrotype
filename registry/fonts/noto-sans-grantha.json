@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-grantha",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Grantha",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Grantha ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Grantha Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Grantha",
+    "variable": "--font-noto-sans-grantha",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "grantha",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

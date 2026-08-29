@@ -1,0 +1,32 @@
+{
+  "name": "alegreya-sans",
+  "type": "astrotypes:font",
+  "title": "Alegreya Sans",
+  "description": "Alegreya Sans is a sans-serif typeface on Google Fonts with 7 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alegreya Sans Variable",
+    "provider": "google",
+    "import": "Alegreya_Sans",
+    "variable": "--font-alegreya-sans",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

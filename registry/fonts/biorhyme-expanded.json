@@ -1,0 +1,25 @@
+{
+  "name": "biorhyme-expanded",
+  "type": "astrotypes:font",
+  "title": "BioRhyme Expanded",
+  "description": "BioRhyme Expanded brings 5 weights from ExtraLight to ExtraBold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "BioRhyme Expanded Variable",
+    "provider": "google",
+    "import": "BioRhyme_Expanded",
+    "variable": "--font-biorhyme-expanded",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "inder",
+  "type": "astrotypes:font",
+  "title": "Inder",
+  "description": "Preview Inder, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Inder Variable",
+    "provider": "google",
+    "import": "Inder",
+    "variable": "--font-inder",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

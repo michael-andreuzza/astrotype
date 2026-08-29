@@ -1,0 +1,20 @@
+{
+  "name": "salsa",
+  "type": "astrotypes:font",
+  "title": "Salsa",
+  "description": "A display typeface on Google Fonts, Salsa ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Salsa Variable",
+    "provider": "google",
+    "import": "Salsa",
+    "variable": "--font-salsa",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

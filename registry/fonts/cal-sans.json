@@ -1,0 +1,22 @@
+{
+  "name": "cal-sans",
+  "type": "astrotypes:font",
+  "title": "Cal Sans",
+  "description": "A sans-serif typeface on Google Fonts, Cal Sans ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cal Sans Variable",
+    "provider": "google",
+    "import": "Cal_Sans",
+    "variable": "--font-cal-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

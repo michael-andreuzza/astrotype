@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-indic-siyaq-numbers",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Indic Siyaq Numbers",
+  "description": "Noto Sans Indic Siyaq Numbers brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Indic Siyaq Numbers Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Indic_Siyaq_Numbers",
+    "variable": "--font-noto-sans-indic-siyaq-numbers",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "indic-siyaq-numbers",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

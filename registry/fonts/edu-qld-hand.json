@@ -1,0 +1,25 @@
+{
+  "name": "edu-qld-hand",
+  "type": "astrotypes:font",
+  "title": "Edu QLD Hand",
+  "description": "A handwriting typeface on Google Fonts, Edu QLD Hand ships 4 weights from Regular to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu QLD Hand Variable",
+    "provider": "google",
+    "import": "Edu_QLD_Hand",
+    "variable": "--font-edu-qld-hand",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

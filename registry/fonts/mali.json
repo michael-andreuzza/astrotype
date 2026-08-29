@@ -1,0 +1,28 @@
+{
+  "name": "mali",
+  "type": "astrotypes:font",
+  "title": "Mali",
+  "description": "Mali is a handwriting font from Google Fonts offering 6 weights from ExtraLight to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mali Variable",
+    "provider": "google",
+    "import": "Mali",
+    "variable": "--font-mali",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

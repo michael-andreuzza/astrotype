@@ -1,0 +1,21 @@
+{
+  "name": "spicy-rice",
+  "type": "astrotypes:font",
+  "title": "Spicy Rice",
+  "description": "Preview Spicy Rice, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Spicy Rice Variable",
+    "provider": "google",
+    "import": "Spicy_Rice",
+    "variable": "--font-spicy-rice",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

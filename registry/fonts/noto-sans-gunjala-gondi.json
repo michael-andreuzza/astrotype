@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-gunjala-gondi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Gunjala Gondi",
+  "description": "Noto Sans Gunjala Gondi, a sans-serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Gunjala Gondi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Gunjala_Gondi",
+    "variable": "--font-noto-sans-gunjala-gondi",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "gunjala-gondi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

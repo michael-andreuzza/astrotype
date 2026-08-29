@@ -1,0 +1,21 @@
+{
+  "name": "waiting-for-the-sunrise",
+  "type": "astrotypes:font",
+  "title": "Waiting for the Sunrise",
+  "description": "Waiting for the Sunrise is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Waiting for the Sunrise Variable",
+    "provider": "google",
+    "import": "Waiting_for_the_Sunrise",
+    "variable": "--font-waiting-for-the-sunrise",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

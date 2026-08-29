@@ -1,0 +1,21 @@
+{
+  "name": "herr-von-muellerhoff",
+  "type": "astrotypes:font",
+  "title": "Herr Von Muellerhoff",
+  "description": "Herr Von Muellerhoff is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Herr Von Muellerhoff Variable",
+    "provider": "google",
+    "import": "Herr_Von_Muellerhoff",
+    "variable": "--font-herr-von-muellerhoff",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

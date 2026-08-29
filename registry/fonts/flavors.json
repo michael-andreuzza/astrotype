@@ -1,0 +1,21 @@
+{
+  "name": "flavors",
+  "type": "astrotypes:font",
+  "title": "Flavors",
+  "description": "Flavors, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Flavors Variable",
+    "provider": "google",
+    "import": "Flavors",
+    "variable": "--font-flavors",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

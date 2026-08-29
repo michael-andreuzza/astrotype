@@ -1,0 +1,27 @@
+{
+  "name": "baloo-2",
+  "type": "astrotypes:font",
+  "title": "Baloo 2",
+  "description": "A display typeface on Google Fonts, Baloo 2 ships 5 weights from Regular to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Baloo 2 Variable",
+    "provider": "google",
+    "import": "Baloo_2",
+    "variable": "--font-baloo-2",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

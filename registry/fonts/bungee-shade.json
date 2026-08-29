@@ -1,0 +1,22 @@
+{
+  "name": "bungee-shade",
+  "type": "astrotypes:font",
+  "title": "Bungee Shade",
+  "description": "Bungee Shade is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Bungee Shade Variable",
+    "provider": "google",
+    "import": "Bungee_Shade",
+    "variable": "--font-bungee-shade",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "iceland",
+  "type": "astrotypes:font",
+  "title": "Iceland",
+  "description": "Preview Iceland, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Iceland Variable",
+    "provider": "google",
+    "import": "Iceland",
+    "variable": "--font-iceland",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

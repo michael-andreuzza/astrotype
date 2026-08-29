@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-pl",
+  "type": "astrotypes:font",
+  "title": "Playwrite PL",
+  "description": "Playwrite PL is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite PL Variable",
+    "provider": "google",
+    "import": "Playwrite_PL",
+    "variable": "--font-playwrite-pl",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

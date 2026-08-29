@@ -1,0 +1,22 @@
+{
+  "name": "yatra-one",
+  "type": "astrotypes:font",
+  "title": "Yatra One",
+  "description": "A display typeface on Google Fonts, Yatra One ships a single Regular weight and Devanagari support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Yatra One Variable",
+    "provider": "google",
+    "import": "Yatra_One",
+    "variable": "--font-yatra-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

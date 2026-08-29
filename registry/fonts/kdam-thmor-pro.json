@@ -1,0 +1,22 @@
+{
+  "name": "kdam-thmor-pro",
+  "type": "astrotypes:font",
+  "title": "Kdam Thmor Pro",
+  "description": "A sans-serif typeface on Google Fonts, Kdam Thmor Pro ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kdam Thmor Pro Variable",
+    "provider": "google",
+    "import": "Kdam_Thmor_Pro",
+    "variable": "--font-kdam-thmor-pro",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

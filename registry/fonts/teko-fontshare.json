@@ -1,0 +1,23 @@
+{
+  "name": "teko-fontshare",
+  "type": "astrotypes:font",
+  "title": "Teko",
+  "description": "Teko on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Teko",
+    "provider": "fontshare",
+    "slug": "teko",
+    "variable": "--font-teko-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

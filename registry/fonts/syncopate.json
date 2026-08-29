@@ -1,0 +1,22 @@
+{
+  "name": "syncopate",
+  "type": "astrotypes:font",
+  "title": "Syncopate",
+  "description": "Syncopate is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Syncopate Variable",
+    "provider": "google",
+    "import": "Syncopate",
+    "variable": "--font-syncopate",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

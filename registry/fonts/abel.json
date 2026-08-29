@@ -1,0 +1,20 @@
+{
+  "name": "abel",
+  "type": "astrotypes:font",
+  "title": "Abel",
+  "description": "Preview Abel, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Abel Variable",
+    "provider": "google",
+    "import": "Abel",
+    "variable": "--font-abel",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

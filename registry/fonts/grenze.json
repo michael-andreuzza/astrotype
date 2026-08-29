@@ -1,0 +1,30 @@
+{
+  "name": "grenze",
+  "type": "astrotypes:font",
+  "title": "Grenze",
+  "description": "Grenze, a serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Grenze Variable",
+    "provider": "google",
+    "import": "Grenze",
+    "variable": "--font-grenze",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "jost",
+  "type": "astrotypes:font",
+  "title": "Jost",
+  "description": "A sans-serif typeface on Google Fonts, Jost ships 9 weights from Thin to Black and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Jost Variable",
+    "provider": "google",
+    "import": "Jost",
+    "variable": "--font-jost",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

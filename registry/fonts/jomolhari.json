@@ -1,0 +1,21 @@
+{
+  "name": "jomolhari",
+  "type": "astrotypes:font",
+  "title": "Jomolhari",
+  "description": "Jomolhari is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Jomolhari Variable",
+    "provider": "google",
+    "import": "Jomolhari",
+    "variable": "--font-jomolhari",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "tibetan"
+    ]
+  }
+}

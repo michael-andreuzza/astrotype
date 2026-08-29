@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-us-trad",
+  "type": "astrotypes:font",
+  "title": "Playwrite US Trad",
+  "description": "Preview Playwrite US Trad, a handwriting font on Google Fonts with 4 weights from Thin to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite US Trad Variable",
+    "provider": "google",
+    "import": "Playwrite_US_Trad",
+    "variable": "--font-playwrite-us-trad",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

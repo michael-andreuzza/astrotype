@@ -1,0 +1,26 @@
+{
+  "name": "rajdhani",
+  "type": "astrotypes:font",
+  "title": "Rajdhani",
+  "description": "Rajdhani, a sans-serif face from Google Fonts, ships 5 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rajdhani Variable",
+    "provider": "google",
+    "import": "Rajdhani",
+    "variable": "--font-rajdhani",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

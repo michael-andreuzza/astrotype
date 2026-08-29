@@ -1,0 +1,27 @@
+{
+  "name": "oxanium",
+  "type": "astrotypes:font",
+  "title": "Oxanium",
+  "description": "Oxanium is a display font from Google Fonts offering 7 weights from ExtraLight to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Oxanium Variable",
+    "provider": "google",
+    "import": "Oxanium",
+    "variable": "--font-oxanium",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

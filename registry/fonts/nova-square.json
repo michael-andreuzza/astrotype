@@ -1,0 +1,21 @@
+{
+  "name": "nova-square",
+  "type": "astrotypes:font",
+  "title": "Nova Square",
+  "description": "A display typeface on Google Fonts, Nova Square ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Nova Square Variable",
+    "provider": "google",
+    "import": "Nova_Square",
+    "variable": "--font-nova-square",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

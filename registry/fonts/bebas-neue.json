@@ -1,0 +1,21 @@
+{
+  "name": "bebas-neue",
+  "type": "astrotypes:font",
+  "title": "Bebas Neue",
+  "description": "Bebas Neue is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bebas Neue Variable",
+    "provider": "google",
+    "import": "Bebas_Neue",
+    "variable": "--font-bebas-neue",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

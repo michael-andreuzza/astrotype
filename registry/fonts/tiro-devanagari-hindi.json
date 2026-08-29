@@ -1,0 +1,22 @@
+{
+  "name": "tiro-devanagari-hindi",
+  "type": "astrotypes:font",
+  "title": "Tiro Devanagari Hindi",
+  "description": "A serif typeface on Google Fonts, Tiro Devanagari Hindi ships a single Regular weight and Devanagari support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Devanagari Hindi Variable",
+    "provider": "google",
+    "import": "Tiro_Devanagari_Hindi",
+    "variable": "--font-tiro-devanagari-hindi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "lora",
+  "type": "astrotypes:font",
+  "title": "Lora",
+  "description": "A serif typeface on Google Fonts, Lora ships 4 weights from Regular to Bold and Cyrillic and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Lora Variable",
+    "provider": "google",
+    "import": "Lora",
+    "variable": "--font-lora",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

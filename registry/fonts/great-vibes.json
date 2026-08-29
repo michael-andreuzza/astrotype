@@ -1,0 +1,25 @@
+{
+  "name": "great-vibes",
+  "type": "astrotypes:font",
+  "title": "Great Vibes",
+  "description": "Great Vibes, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Great Vibes Variable",
+    "provider": "google",
+    "import": "Great_Vibes",
+    "variable": "--font-great-vibes",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

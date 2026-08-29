@@ -1,0 +1,26 @@
+{
+  "name": "host-grotesk",
+  "type": "astrotypes:font",
+  "title": "Host Grotesk",
+  "description": "Host Grotesk is a sans-serif typeface on Google Fonts with 6 weights from Light to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Host Grotesk Variable",
+    "provider": "google",
+    "import": "Host_Grotesk",
+    "variable": "--font-host-grotesk",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

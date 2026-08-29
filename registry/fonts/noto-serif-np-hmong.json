@@ -1,0 +1,24 @@
+{
+  "name": "noto-serif-np-hmong",
+  "type": "astrotypes:font",
+  "title": "Noto Serif NP Hmong",
+  "description": "Noto Serif NP Hmong, a serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif NP Hmong Variable",
+    "provider": "google",
+    "import": "Noto_Serif_NP_Hmong",
+    "variable": "--font-noto-serif-np-hmong",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "nyiakeng-puachue-hmong"
+    ]
+  }
+}

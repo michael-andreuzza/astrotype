@@ -1,0 +1,66 @@
+{
+  "id": "28ce701a-e692-4fbc-b21f-f88bd6e3f537",
+  "name": "apex",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Apex - noto-serif + noto-sans",
+  "description": "Universal typography for multilingual products.",
+  "category": "serif",
+  "fonts": {
+    "heading": "noto-serif",
+    "body": "noto-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-noto-serif)",
+    "--font-body": "var(--font-noto-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-noto-serif)",
+      "--font-body": "var(--font-noto-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "universal",
+      "professional"
+    ],
+    "useCase": [
+      "documentation",
+      "i18n",
+      "enterprise"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

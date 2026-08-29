@@ -1,0 +1,25 @@
+{
+  "name": "amatic-sc",
+  "type": "astrotypes:font",
+  "title": "Amatic SC",
+  "description": "Preview Amatic SC, a handwriting font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Amatic SC Variable",
+    "provider": "google",
+    "import": "Amatic_SC",
+    "variable": "--font-amatic-sc",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

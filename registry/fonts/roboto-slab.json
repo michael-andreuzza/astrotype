@@ -1,0 +1,34 @@
+{
+  "name": "roboto-slab",
+  "type": "astrotypes:font",
+  "title": "Roboto Slab",
+  "description": "Roboto Slab is a serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Roboto Slab Variable",
+    "provider": "google",
+    "import": "Roboto_Slab",
+    "variable": "--font-roboto-slab",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

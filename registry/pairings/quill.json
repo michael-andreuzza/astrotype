@@ -1,0 +1,68 @@
+{
+  "id": "5546f59c-77c2-400b-86d2-36c9bb6d2241",
+  "name": "quill",
+  "aliases": [
+    "roadrunner",
+    "chillax-synonym"
+  ],
+  "type": "astrotypes:pairing",
+  "title": "Chillax + Synonym - chillax + synonym",
+  "description": "Official pairing from Fontshare Pairs — Chillax with Synonym. https://www.fontshare.com/pairs",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "chillax",
+    "body": "synonym"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-chillax)",
+    "--font-body": "var(--font-synonym)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-chillax)",
+      "--font-body": "var(--font-synonym)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "source": "fontshare-pairs",
+    "mood": [
+      "clean"
+    ],
+    "useCase": [
+      "web",
+      "branding"
+    ],
+    "preview": "The man–made islands emerging from the sea"
+  }
+}

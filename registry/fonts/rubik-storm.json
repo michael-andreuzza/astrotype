@@ -1,0 +1,24 @@
+{
+  "name": "rubik-storm",
+  "type": "astrotypes:font",
+  "title": "Rubik Storm",
+  "description": "Rubik Storm, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Storm Variable",
+    "provider": "google",
+    "import": "Rubik_Storm",
+    "variable": "--font-rubik-storm",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

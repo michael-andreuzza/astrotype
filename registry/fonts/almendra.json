@@ -1,0 +1,22 @@
+{
+  "name": "almendra",
+  "type": "astrotypes:font",
+  "title": "Almendra",
+  "description": "Almendra is a serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Almendra Variable",
+    "provider": "google",
+    "import": "Almendra",
+    "variable": "--font-almendra",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

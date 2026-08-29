@@ -1,0 +1,32 @@
+{
+  "name": "mulish",
+  "type": "astrotypes:font",
+  "title": "Mulish",
+  "description": "Mulish is a sans-serif typeface on Google Fonts with 9 weights from ExtraLight to 1000. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mulish Variable",
+    "provider": "google",
+    "import": "Mulish",
+    "variable": "--font-mulish",
+    "weight": [
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

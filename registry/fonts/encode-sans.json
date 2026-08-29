@@ -1,0 +1,30 @@
+{
+  "name": "encode-sans",
+  "type": "astrotypes:font",
+  "title": "Encode Sans",
+  "description": "A sans-serif typeface on Google Fonts, Encode Sans ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Encode Sans Variable",
+    "provider": "google",
+    "import": "Encode_Sans",
+    "variable": "--font-encode-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

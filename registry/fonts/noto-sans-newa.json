@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-newa",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Newa",
+  "description": "Preview Noto Sans Newa, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Newa Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Newa",
+    "variable": "--font-noto-sans-newa",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "newa"
+    ]
+  }
+}

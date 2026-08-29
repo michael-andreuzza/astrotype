@@ -1,0 +1,24 @@
+{
+  "name": "cactus-classical-serif",
+  "type": "astrotypes:font",
+  "title": "Cactus Classical Serif",
+  "description": "Cactus Classical Serif brings a single Regular weight of serif character from Google Fonts, plus Cyrillic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Cactus Classical Serif Variable",
+    "provider": "google",
+    "import": "Cactus_Classical_Serif",
+    "variable": "--font-cactus-classical-serif",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

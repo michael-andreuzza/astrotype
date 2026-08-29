@@ -1,0 +1,21 @@
+{
+  "name": "ribeye",
+  "type": "astrotypes:font",
+  "title": "Ribeye",
+  "description": "Ribeye is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Ribeye Variable",
+    "provider": "google",
+    "import": "Ribeye",
+    "variable": "--font-ribeye",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "tienne",
+  "type": "astrotypes:font",
+  "title": "Tienne",
+  "description": "Tienne brings 3 weights from Regular to Black of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Tienne Variable",
+    "provider": "google",
+    "import": "Tienne",
+    "variable": "--font-tienne",
+    "weight": [
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

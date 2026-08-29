@@ -1,0 +1,23 @@
+{
+  "name": "qwitcher-grypen",
+  "type": "astrotypes:font",
+  "title": "Qwitcher Grypen",
+  "description": "Qwitcher Grypen is a handwriting font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Qwitcher Grypen Variable",
+    "provider": "google",
+    "import": "Qwitcher_Grypen",
+    "variable": "--font-qwitcher-grypen",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

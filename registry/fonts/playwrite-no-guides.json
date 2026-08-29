@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-no-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite NO Guides",
+  "description": "Playwrite NO Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NO Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_NO_Guides",
+    "variable": "--font-playwrite-no-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

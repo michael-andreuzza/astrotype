@@ -1,0 +1,24 @@
+{
+  "name": "wdxl-lubrifont-tc",
+  "type": "astrotypes:font",
+  "title": "WDXL Lubrifont TC",
+  "description": "WDXL Lubrifont TC, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "WDXL Lubrifont TC Variable",
+    "provider": "google",
+    "import": "WDXL_Lubrifont_TC",
+    "variable": "--font-wdxl-lubrifont-tc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "symbols2"
+    ]
+  }
+}

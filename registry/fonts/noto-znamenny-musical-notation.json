@@ -1,0 +1,24 @@
+{
+  "name": "noto-znamenny-musical-notation",
+  "type": "astrotypes:font",
+  "title": "Noto Znamenny Musical Notation",
+  "description": "Noto Znamenny Musical Notation, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Znamenny Musical Notation Variable",
+    "provider": "google",
+    "import": "Noto_Znamenny_Musical_Notation",
+    "variable": "--font-noto-znamenny-musical-notation",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "znamenny"
+    ]
+  }
+}

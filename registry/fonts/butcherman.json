@@ -1,0 +1,21 @@
+{
+  "name": "butcherman",
+  "type": "astrotypes:font",
+  "title": "Butcherman",
+  "description": "Butcherman brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Butcherman Variable",
+    "provider": "google",
+    "import": "Butcherman",
+    "variable": "--font-butcherman",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

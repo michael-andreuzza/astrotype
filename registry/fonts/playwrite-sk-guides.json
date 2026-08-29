@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-sk-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite SK Guides",
+  "description": "Playwrite SK Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite SK Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_SK_Guides",
+    "variable": "--font-playwrite-sk-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

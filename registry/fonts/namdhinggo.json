@@ -1,0 +1,26 @@
+{
+  "name": "namdhinggo",
+  "type": "astrotypes:font",
+  "title": "Namdhinggo",
+  "description": "A serif typeface on Google Fonts, Namdhinggo ships 5 weights from Regular to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Namdhinggo Variable",
+    "provider": "google",
+    "import": "Namdhinggo",
+    "variable": "--font-namdhinggo",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "limbu"
+    ]
+  }
+}

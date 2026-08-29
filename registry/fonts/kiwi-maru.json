@@ -1,0 +1,25 @@
+{
+  "name": "kiwi-maru",
+  "type": "astrotypes:font",
+  "title": "Kiwi Maru",
+  "description": "A serif typeface on Google Fonts, Kiwi Maru ships 3 weights from Light to Medium and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Kiwi Maru Variable",
+    "provider": "google",
+    "import": "Kiwi_Maru",
+    "variable": "--font-kiwi-maru",
+    "weight": [
+      "300",
+      "400",
+      "500"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

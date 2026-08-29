@@ -1,0 +1,31 @@
+{
+  "name": "hanken-grotesk",
+  "type": "astrotypes:font",
+  "title": "Hanken Grotesk",
+  "description": "Hanken Grotesk is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hanken Grotesk Variable",
+    "provider": "google",
+    "import": "Hanken_Grotesk",
+    "variable": "--font-hanken-grotesk",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

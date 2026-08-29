@@ -1,0 +1,20 @@
+{
+  "name": "graduate",
+  "type": "astrotypes:font",
+  "title": "Graduate",
+  "description": "Graduate is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Graduate Variable",
+    "provider": "google",
+    "import": "Graduate",
+    "variable": "--font-graduate",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

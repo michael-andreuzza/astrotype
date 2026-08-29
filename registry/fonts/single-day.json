@@ -1,0 +1,20 @@
+{
+  "name": "single-day",
+  "type": "astrotypes:font",
+  "title": "Single Day",
+  "description": "Single Day, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Single Day Variable",
+    "provider": "google",
+    "import": "Single_Day",
+    "variable": "--font-single-day",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean"
+    ]
+  }
+}

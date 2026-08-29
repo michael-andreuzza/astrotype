@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-miao",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Miao",
+  "description": "Noto Sans Miao, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Miao Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Miao",
+    "variable": "--font-noto-sans-miao",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "miao"
+    ]
+  }
+}

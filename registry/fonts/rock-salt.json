@@ -1,0 +1,20 @@
+{
+  "name": "rock-salt",
+  "type": "astrotypes:font",
+  "title": "Rock Salt",
+  "description": "Rock Salt is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Rock Salt Variable",
+    "provider": "google",
+    "import": "Rock_Salt",
+    "variable": "--font-rock-salt",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

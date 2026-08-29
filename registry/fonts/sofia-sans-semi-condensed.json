@@ -1,0 +1,34 @@
+{
+  "name": "sofia-sans-semi-condensed",
+  "type": "astrotypes:font",
+  "title": "Sofia Sans Semi Condensed",
+  "description": "Sofia Sans Semi Condensed brings 11 weights from 1 to 1000 of sans-serif character from Google Fonts, plus Cyrillic and Greek support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sofia Sans Semi Condensed Variable",
+    "provider": "google",
+    "import": "Sofia_Sans_Semi_Condensed",
+    "variable": "--font-sofia-sans-semi-condensed",
+    "weight": [
+      "1",
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

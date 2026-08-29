@@ -1,0 +1,30 @@
+{
+  "name": "gluten",
+  "type": "astrotypes:font",
+  "title": "Gluten",
+  "description": "Gluten brings 9 weights from Thin to Black of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Gluten Variable",
+    "provider": "google",
+    "import": "Gluten",
+    "variable": "--font-gluten",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

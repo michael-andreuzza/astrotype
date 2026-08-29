@@ -1,0 +1,21 @@
+{
+  "name": "bruno-ace",
+  "type": "astrotypes:font",
+  "title": "Bruno Ace",
+  "description": "A display typeface on Google Fonts, Bruno Ace ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Bruno Ace Variable",
+    "provider": "google",
+    "import": "Bruno_Ace",
+    "variable": "--font-bruno-ace",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "britney",
+  "type": "astrotypes:font",
+  "title": "Britney",
+  "description": "Britney on Fontshare (Indian Type Foundry).",
+  "category": "Script",
+  "font": {
+    "family": "Britney",
+    "provider": "fontshare",
+    "slug": "britney",
+    "variable": "--font-britney",
+    "weight": [
+      "300",
+      "400",
+      "700",
+      "1000"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

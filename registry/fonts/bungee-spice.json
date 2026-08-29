@@ -1,0 +1,22 @@
+{
+  "name": "bungee-spice",
+  "type": "astrotypes:font",
+  "title": "Bungee Spice",
+  "description": "Bungee Spice brings a single Regular weight of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bungee Spice Variable",
+    "provider": "google",
+    "import": "Bungee_Spice",
+    "variable": "--font-bungee-spice",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

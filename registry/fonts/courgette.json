@@ -1,0 +1,21 @@
+{
+  "name": "courgette",
+  "type": "astrotypes:font",
+  "title": "Courgette",
+  "description": "Preview Courgette, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Courgette Variable",
+    "provider": "google",
+    "import": "Courgette",
+    "variable": "--font-courgette",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

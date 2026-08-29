@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-tirhuta",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tirhuta",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Tirhuta ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tirhuta Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tirhuta",
+    "variable": "--font-noto-sans-tirhuta",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tirhuta"
+    ]
+  }
+}

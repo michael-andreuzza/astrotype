@@ -1,0 +1,22 @@
+{
+  "name": "orbit",
+  "type": "astrotypes:font",
+  "title": "Orbit",
+  "description": "A sans-serif typeface on Google Fonts, Orbit ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Orbit Variable",
+    "provider": "google",
+    "import": "Orbit",
+    "variable": "--font-orbit",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

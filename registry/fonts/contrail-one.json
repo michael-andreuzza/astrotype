@@ -1,0 +1,20 @@
+{
+  "name": "contrail-one",
+  "type": "astrotypes:font",
+  "title": "Contrail One",
+  "description": "Contrail One is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Contrail One Variable",
+    "provider": "google",
+    "import": "Contrail_One",
+    "variable": "--font-contrail-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "passero-one",
+  "type": "astrotypes:font",
+  "title": "Passero One",
+  "description": "A display typeface on Google Fonts, Passero One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Passero One Variable",
+    "provider": "google",
+    "import": "Passero_One",
+    "variable": "--font-passero-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "darker-grotesque",
+  "type": "astrotypes:font",
+  "title": "Darker Grotesque",
+  "description": "Darker Grotesque, a sans-serif face from Google Fonts, ships 7 weights from Light to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Darker Grotesque Variable",
+    "provider": "google",
+    "import": "Darker_Grotesque",
+    "variable": "--font-darker-grotesque",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

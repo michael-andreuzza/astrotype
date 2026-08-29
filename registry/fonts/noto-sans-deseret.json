@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-deseret",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Deseret",
+  "description": "Noto Sans Deseret, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Deseret Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Deseret",
+    "variable": "--font-noto-sans-deseret",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "deseret",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

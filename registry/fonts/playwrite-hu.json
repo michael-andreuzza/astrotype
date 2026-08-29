@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-hu",
+  "type": "astrotypes:font",
+  "title": "Playwrite HU",
+  "description": "Playwrite HU, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite HU Variable",
+    "provider": "google",
+    "import": "Playwrite_HU",
+    "variable": "--font-playwrite-hu",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

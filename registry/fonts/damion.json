@@ -1,0 +1,21 @@
+{
+  "name": "damion",
+  "type": "astrotypes:font",
+  "title": "Damion",
+  "description": "Preview Damion, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Damion Variable",
+    "provider": "google",
+    "import": "Damion",
+    "variable": "--font-damion",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

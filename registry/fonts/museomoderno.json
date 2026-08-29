@@ -1,0 +1,30 @@
+{
+  "name": "museomoderno",
+  "type": "astrotypes:font",
+  "title": "MuseoModerno",
+  "description": "MuseoModerno, a display face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "MuseoModerno Variable",
+    "provider": "google",
+    "import": "MuseoModerno",
+    "variable": "--font-museomoderno",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-kharoshthi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Kharoshthi",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Kharoshthi ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Kharoshthi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Kharoshthi",
+    "variable": "--font-noto-sans-kharoshthi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kharoshthi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

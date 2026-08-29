@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-de-sas-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite DE SAS Guides",
+  "description": "Playwrite DE SAS Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DE SAS Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_DE_SAS_Guides",
+    "variable": "--font-playwrite-de-sas-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

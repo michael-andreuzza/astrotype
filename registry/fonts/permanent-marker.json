@@ -1,0 +1,20 @@
+{
+  "name": "permanent-marker",
+  "type": "astrotypes:font",
+  "title": "Permanent Marker",
+  "description": "Permanent Marker is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Permanent Marker Variable",
+    "provider": "google",
+    "import": "Permanent_Marker",
+    "variable": "--font-permanent-marker",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

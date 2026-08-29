@@ -1,0 +1,23 @@
+{
+  "name": "mynerve",
+  "type": "astrotypes:font",
+  "title": "Mynerve",
+  "description": "A handwriting typeface on Google Fonts, Mynerve ships a single Regular weight and Greek and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mynerve Variable",
+    "provider": "google",
+    "import": "Mynerve",
+    "variable": "--font-mynerve",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

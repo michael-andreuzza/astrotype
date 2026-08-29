@@ -1,0 +1,25 @@
+{
+  "name": "dancing-script",
+  "type": "astrotypes:font",
+  "title": "Dancing Script",
+  "description": "A handwriting typeface on Google Fonts, Dancing Script ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Dancing Script Variable",
+    "provider": "google",
+    "import": "Dancing_Script",
+    "variable": "--font-dancing-script",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

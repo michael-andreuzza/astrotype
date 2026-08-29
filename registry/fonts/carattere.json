@@ -1,0 +1,22 @@
+{
+  "name": "carattere",
+  "type": "astrotypes:font",
+  "title": "Carattere",
+  "description": "Carattere brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Carattere Variable",
+    "provider": "google",
+    "import": "Carattere",
+    "variable": "--font-carattere",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

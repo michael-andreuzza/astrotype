@@ -1,0 +1,22 @@
+{
+  "name": "caramel",
+  "type": "astrotypes:font",
+  "title": "Caramel",
+  "description": "Caramel is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Caramel Variable",
+    "provider": "google",
+    "import": "Caramel",
+    "variable": "--font-caramel",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

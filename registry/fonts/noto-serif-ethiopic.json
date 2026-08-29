@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-ethiopic",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Ethiopic",
+  "description": "Preview Noto Serif Ethiopic, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Ethiopic Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Ethiopic",
+    "variable": "--font-noto-serif-ethiopic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "ethiopic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-hr-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite HR Guides",
+  "description": "A handwriting typeface on Google Fonts, Playwrite HR Guides ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite HR Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_HR_Guides",
+    "variable": "--font-playwrite-hr-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

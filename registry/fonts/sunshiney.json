@@ -1,0 +1,20 @@
+{
+  "name": "sunshiney",
+  "type": "astrotypes:font",
+  "title": "Sunshiney",
+  "description": "A handwriting typeface on Google Fonts, Sunshiney ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sunshiney Variable",
+    "provider": "google",
+    "import": "Sunshiney",
+    "variable": "--font-sunshiney",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

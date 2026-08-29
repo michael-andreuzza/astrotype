@@ -1,0 +1,22 @@
+{
+  "name": "yusei-magic",
+  "type": "astrotypes:font",
+  "title": "Yusei Magic",
+  "description": "Yusei Magic brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Yusei Magic Variable",
+    "provider": "google",
+    "import": "Yusei_Magic",
+    "variable": "--font-yusei-magic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

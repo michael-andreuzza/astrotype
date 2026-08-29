@@ -1,0 +1,23 @@
+{
+  "name": "gambetta",
+  "type": "astrotypes:font",
+  "title": "Gambetta",
+  "description": "Gambetta on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Gambetta",
+    "provider": "fontshare",
+    "slug": "gambetta",
+    "variable": "--font-gambetta",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

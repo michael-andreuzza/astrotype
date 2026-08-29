@@ -1,0 +1,22 @@
+{
+  "name": "libre-caslon-text",
+  "type": "astrotypes:font",
+  "title": "Libre Caslon Text",
+  "description": "Libre Caslon Text, a serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Libre Caslon Text Variable",
+    "provider": "google",
+    "import": "Libre_Caslon_Text",
+    "variable": "--font-libre-caslon-text",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

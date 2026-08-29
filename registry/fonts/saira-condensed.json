@@ -1,0 +1,30 @@
+{
+  "name": "saira-condensed",
+  "type": "astrotypes:font",
+  "title": "Saira Condensed",
+  "description": "A sans-serif typeface on Google Fonts, Saira Condensed ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Saira Condensed Variable",
+    "provider": "google",
+    "import": "Saira_Condensed",
+    "variable": "--font-saira-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "chubbo",
+  "type": "astrotypes:font",
+  "title": "Chubbo",
+  "description": "Chubbo on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Chubbo",
+    "provider": "fontshare",
+    "slug": "chubbo",
+    "variable": "--font-chubbo",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "asar",
+  "type": "astrotypes:font",
+  "title": "Asar",
+  "description": "Asar brings a single Regular weight of serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Asar Variable",
+    "provider": "google",
+    "import": "Asar",
+    "variable": "--font-asar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

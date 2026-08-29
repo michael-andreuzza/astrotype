@@ -1,0 +1,20 @@
+{
+  "name": "antic-slab",
+  "type": "astrotypes:font",
+  "title": "Antic Slab",
+  "description": "Antic Slab is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Antic Slab Variable",
+    "provider": "google",
+    "import": "Antic_Slab",
+    "variable": "--font-antic-slab",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

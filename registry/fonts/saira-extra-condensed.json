@@ -1,0 +1,30 @@
+{
+  "name": "saira-extra-condensed",
+  "type": "astrotypes:font",
+  "title": "Saira Extra Condensed",
+  "description": "Saira Extra Condensed brings 9 weights from Thin to Black of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Saira Extra Condensed Variable",
+    "provider": "google",
+    "import": "Saira_Extra_Condensed",
+    "variable": "--font-saira-extra-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

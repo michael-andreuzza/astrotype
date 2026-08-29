@@ -1,0 +1,25 @@
+{
+  "name": "biz-udgothic",
+  "type": "astrotypes:font",
+  "title": "BIZ UDGothic",
+  "description": "BIZ UDGothic is a sans-serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "BIZ UDGothic Variable",
+    "provider": "google",
+    "import": "BIZ_UDGothic",
+    "variable": "--font-biz-udgothic",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek-ext",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "offside",
+  "type": "astrotypes:font",
+  "title": "Offside",
+  "description": "Preview Offside, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Offside Variable",
+    "provider": "google",
+    "import": "Offside",
+    "variable": "--font-offside",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

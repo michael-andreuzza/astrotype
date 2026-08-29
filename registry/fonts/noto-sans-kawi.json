@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-kawi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Kawi",
+  "description": "Noto Sans Kawi, a sans-serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Kawi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Kawi",
+    "variable": "--font-noto-sans-kawi",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "kawi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

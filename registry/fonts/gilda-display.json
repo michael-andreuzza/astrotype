@@ -1,0 +1,21 @@
+{
+  "name": "gilda-display",
+  "type": "astrotypes:font",
+  "title": "Gilda Display",
+  "description": "Gilda Display is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Gilda Display Variable",
+    "provider": "google",
+    "import": "Gilda_Display",
+    "variable": "--font-gilda-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

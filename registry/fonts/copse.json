@@ -1,0 +1,20 @@
+{
+  "name": "copse",
+  "type": "astrotypes:font",
+  "title": "Copse",
+  "description": "A serif typeface on Google Fonts, Copse ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Copse Variable",
+    "provider": "google",
+    "import": "Copse",
+    "variable": "--font-copse",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

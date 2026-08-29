@@ -1,0 +1,22 @@
+{
+  "name": "jaini-purva",
+  "type": "astrotypes:font",
+  "title": "Jaini Purva",
+  "description": "Preview Jaini Purva, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Jaini Purva Variable",
+    "provider": "google",
+    "import": "Jaini_Purva",
+    "variable": "--font-jaini-purva",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "marcellus",
+  "type": "astrotypes:font",
+  "title": "Marcellus",
+  "description": "Preview Marcellus, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Marcellus Variable",
+    "provider": "google",
+    "import": "Marcellus",
+    "variable": "--font-marcellus",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

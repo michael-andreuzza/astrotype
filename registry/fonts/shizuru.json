@@ -1,0 +1,21 @@
+{
+  "name": "shizuru",
+  "type": "astrotypes:font",
+  "title": "Shizuru",
+  "description": "Preview Shizuru, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Shizuru Variable",
+    "provider": "google",
+    "import": "Shizuru",
+    "variable": "--font-shizuru",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-symbols-2",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Symbols 2",
+  "description": "Noto Sans Symbols 2 is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Symbols 2 Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Symbols_2",
+    "variable": "--font-noto-sans-symbols-2",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "braille",
+      "latin",
+      "latin-ext",
+      "math",
+      "mayan-numerals",
+      "symbols"
+    ]
+  }
+}

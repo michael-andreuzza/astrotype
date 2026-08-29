@@ -1,0 +1,35 @@
+{
+  "name": "noto-serif",
+  "type": "astrotypes:font",
+  "title": "Noto Serif",
+  "description": "Noto Serif is a serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Variable",
+    "provider": "google",
+    "import": "Noto_Serif",
+    "variable": "--font-noto-serif",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "vietnamese"
+    ]
+  }
+}

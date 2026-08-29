@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-tagalog",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tagalog",
+  "description": "Noto Sans Tagalog is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tagalog Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tagalog",
+    "variable": "--font-noto-sans-tagalog",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tagalog"
+    ]
+  }
+}

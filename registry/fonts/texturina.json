@@ -1,0 +1,30 @@
+{
+  "name": "texturina",
+  "type": "astrotypes:font",
+  "title": "Texturina",
+  "description": "Preview Texturina, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Texturina Variable",
+    "provider": "google",
+    "import": "Texturina",
+    "variable": "--font-texturina",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "nippo",
+  "type": "astrotypes:font",
+  "title": "Nippo",
+  "description": "Nippo on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Nippo",
+    "provider": "fontshare",
+    "slug": "nippo",
+    "variable": "--font-nippo",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

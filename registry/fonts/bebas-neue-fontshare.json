@@ -1,0 +1,19 @@
+{
+  "name": "bebas-neue-fontshare",
+  "type": "astrotypes:font",
+  "title": "Bebas Neue",
+  "description": "Bebas Neue on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bebas Neue",
+    "provider": "fontshare",
+    "slug": "bebas-neue",
+    "variable": "--font-bebas-neue-fontshare",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

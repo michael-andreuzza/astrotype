@@ -1,0 +1,22 @@
+{
+  "name": "jaini",
+  "type": "astrotypes:font",
+  "title": "Jaini",
+  "description": "Jaini, a display face from Google Fonts, ships a single Regular weight and Devanagari support. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Jaini Variable",
+    "provider": "google",
+    "import": "Jaini",
+    "variable": "--font-jaini",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

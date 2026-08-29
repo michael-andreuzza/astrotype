@@ -1,0 +1,27 @@
+{
+  "name": "akatab",
+  "type": "astrotypes:font",
+  "title": "Akatab",
+  "description": "A sans-serif typeface on Google Fonts, Akatab ships 6 weights from Regular to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Akatab Variable",
+    "provider": "google",
+    "import": "Akatab",
+    "variable": "--font-akatab",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tifinagh"
+    ]
+  }
+}

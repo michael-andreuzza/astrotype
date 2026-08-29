@@ -1,0 +1,30 @@
+{
+  "name": "lexend-zetta",
+  "type": "astrotypes:font",
+  "title": "Lexend Zetta",
+  "description": "Lexend Zetta is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Lexend Zetta Variable",
+    "provider": "google",
+    "import": "Lexend_Zetta",
+    "variable": "--font-lexend-zetta",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

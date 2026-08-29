@@ -1,0 +1,30 @@
+{
+  "name": "lxgw-wenkai-tc",
+  "type": "astrotypes:font",
+  "title": "LXGW WenKai TC",
+  "description": "A handwriting typeface on Google Fonts, LXGW WenKai TC ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "LXGW WenKai TC Variable",
+    "provider": "google",
+    "import": "LXGW_WenKai_TC",
+    "variable": "--font-lxgw-wenkai-tc",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "lisu",
+      "vietnamese"
+    ]
+  }
+}

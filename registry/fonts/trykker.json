@@ -1,0 +1,21 @@
+{
+  "name": "trykker",
+  "type": "astrotypes:font",
+  "title": "Trykker",
+  "description": "A serif typeface on Google Fonts, Trykker ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Trykker Variable",
+    "provider": "google",
+    "import": "Trykker",
+    "variable": "--font-trykker",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

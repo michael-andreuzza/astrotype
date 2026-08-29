@@ -1,0 +1,21 @@
+{
+  "name": "raleway-dots",
+  "type": "astrotypes:font",
+  "title": "Raleway Dots",
+  "description": "Preview Raleway Dots, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Raleway Dots Variable",
+    "provider": "google",
+    "import": "Raleway_Dots",
+    "variable": "--font-raleway-dots",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

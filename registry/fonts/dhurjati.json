@@ -1,0 +1,21 @@
+{
+  "name": "dhurjati",
+  "type": "astrotypes:font",
+  "title": "Dhurjati",
+  "description": "Dhurjati is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Dhurjati Variable",
+    "provider": "google",
+    "import": "Dhurjati",
+    "variable": "--font-dhurjati",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

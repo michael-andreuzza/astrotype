@@ -1,0 +1,22 @@
+{
+  "name": "tiro-bangla",
+  "type": "astrotypes:font",
+  "title": "Tiro Bangla",
+  "description": "Tiro Bangla is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Bangla Variable",
+    "provider": "google",
+    "import": "Tiro_Bangla",
+    "variable": "--font-tiro-bangla",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

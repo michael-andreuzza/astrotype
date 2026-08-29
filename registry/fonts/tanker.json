@@ -1,0 +1,19 @@
+{
+  "name": "tanker",
+  "type": "astrotypes:font",
+  "title": "Tanker",
+  "description": "Tanker on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tanker",
+    "provider": "fontshare",
+    "slug": "tanker",
+    "variable": "--font-tanker",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

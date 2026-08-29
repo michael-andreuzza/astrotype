@@ -1,0 +1,21 @@
+{
+  "name": "qahiri",
+  "type": "astrotypes:font",
+  "title": "Qahiri",
+  "description": "Preview Qahiri, a sans-serif font on Google Fonts with a single Regular weight and Arabic support. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Qahiri Variable",
+    "provider": "google",
+    "import": "Qahiri",
+    "variable": "--font-qahiri",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

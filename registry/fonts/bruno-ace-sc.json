@@ -1,0 +1,21 @@
+{
+  "name": "bruno-ace-sc",
+  "type": "astrotypes:font",
+  "title": "Bruno Ace SC",
+  "description": "Bruno Ace SC brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bruno Ace SC Variable",
+    "provider": "google",
+    "import": "Bruno_Ace_SC",
+    "variable": "--font-bruno-ace-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

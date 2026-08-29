@@ -1,0 +1,21 @@
+{
+  "name": "lilita-one",
+  "type": "astrotypes:font",
+  "title": "Lilita One",
+  "description": "Preview Lilita One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Lilita One Variable",
+    "provider": "google",
+    "import": "Lilita_One",
+    "variable": "--font-lilita-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

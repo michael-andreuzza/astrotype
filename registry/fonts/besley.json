@@ -1,0 +1,26 @@
+{
+  "name": "besley",
+  "type": "astrotypes:font",
+  "title": "Besley",
+  "description": "Preview Besley, a serif font on Google Fonts with 6 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Besley Variable",
+    "provider": "google",
+    "import": "Besley",
+    "variable": "--font-besley",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

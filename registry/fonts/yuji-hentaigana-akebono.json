@@ -1,0 +1,22 @@
+{
+  "name": "yuji-hentaigana-akebono",
+  "type": "astrotypes:font",
+  "title": "Yuji Hentaigana Akebono",
+  "description": "A handwriting typeface on Google Fonts, Yuji Hentaigana Akebono ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Yuji Hentaigana Akebono Variable",
+    "provider": "google",
+    "import": "Yuji_Hentaigana_Akebono",
+    "variable": "--font-yuji-hentaigana-akebono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

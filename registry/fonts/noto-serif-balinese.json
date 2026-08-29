@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-balinese",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Balinese",
+  "description": "Noto Serif Balinese is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Balinese Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Balinese",
+    "variable": "--font-noto-serif-balinese",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "balinese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

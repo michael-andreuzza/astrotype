@@ -1,0 +1,25 @@
+{
+  "name": "pontano-sans",
+  "type": "astrotypes:font",
+  "title": "Pontano Sans",
+  "description": "Pontano Sans, a sans-serif face from Google Fonts, ships 5 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pontano Sans Variable",
+    "provider": "google",
+    "import": "Pontano_Sans",
+    "variable": "--font-pontano-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

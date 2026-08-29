@@ -1,0 +1,22 @@
+{
+  "name": "ruge-boogie",
+  "type": "astrotypes:font",
+  "title": "Ruge Boogie",
+  "description": "Ruge Boogie is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ruge Boogie Variable",
+    "provider": "google",
+    "import": "Ruge_Boogie",
+    "variable": "--font-ruge-boogie",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

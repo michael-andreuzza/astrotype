@@ -1,0 +1,21 @@
+{
+  "name": "jersey-10",
+  "type": "astrotypes:font",
+  "title": "Jersey 10",
+  "description": "Preview Jersey 10, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 10 Variable",
+    "provider": "google",
+    "import": "Jersey_10",
+    "variable": "--font-jersey-10",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "dorsa",
+  "type": "astrotypes:font",
+  "title": "Dorsa",
+  "description": "Dorsa brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Dorsa Variable",
+    "provider": "google",
+    "import": "Dorsa",
+    "variable": "--font-dorsa",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

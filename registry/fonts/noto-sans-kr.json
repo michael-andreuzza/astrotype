@@ -1,0 +1,32 @@
+{
+  "name": "noto-sans-kr",
+  "type": "astrotypes:font",
+  "title": "Noto Sans KR",
+  "description": "Preview Noto Sans KR, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans KR Variable",
+    "provider": "google",
+    "import": "Noto_Sans_KR",
+    "variable": "--font-noto-sans-kr",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "korean",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

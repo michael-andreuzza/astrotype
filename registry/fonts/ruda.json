@@ -1,0 +1,28 @@
+{
+  "name": "ruda",
+  "type": "astrotypes:font",
+  "title": "Ruda",
+  "description": "Preview Ruda, a sans-serif font on Google Fonts with 6 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ruda Variable",
+    "provider": "google",
+    "import": "Ruda",
+    "variable": "--font-ruda",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

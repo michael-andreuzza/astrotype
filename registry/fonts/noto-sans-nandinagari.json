@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-nandinagari",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Nandinagari",
+  "description": "Noto Sans Nandinagari brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Nandinagari Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Nandinagari",
+    "variable": "--font-noto-sans-nandinagari",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nandinagari"
+    ]
+  }
+}

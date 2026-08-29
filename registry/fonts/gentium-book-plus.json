@@ -1,0 +1,27 @@
+{
+  "name": "gentium-book-plus",
+  "type": "astrotypes:font",
+  "title": "Gentium Book Plus",
+  "description": "Gentium Book Plus is a serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Gentium Book Plus Variable",
+    "provider": "google",
+    "import": "Gentium_Book_Plus",
+    "variable": "--font-gentium-book-plus",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

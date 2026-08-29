@@ -1,0 +1,21 @@
+{
+  "name": "sedan",
+  "type": "astrotypes:font",
+  "title": "Sedan",
+  "description": "Sedan, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Sedan Variable",
+    "provider": "google",
+    "import": "Sedan",
+    "variable": "--font-sedan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

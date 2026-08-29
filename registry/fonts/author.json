@@ -1,0 +1,24 @@
+{
+  "name": "author",
+  "type": "astrotypes:font",
+  "title": "Author",
+  "description": "Author on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Author",
+    "provider": "fontshare",
+    "slug": "author",
+    "variable": "--font-author",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

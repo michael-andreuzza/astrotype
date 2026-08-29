@@ -1,0 +1,28 @@
+{
+  "name": "wavefont",
+  "type": "astrotypes:font",
+  "title": "Wavefont",
+  "description": "A display typeface on Google Fonts, Wavefont ships 10 weights from Thin to 1000. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Wavefont Variable",
+    "provider": "google",
+    "import": "Wavefont",
+    "variable": "--font-wavefont",
+    "weight": [
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

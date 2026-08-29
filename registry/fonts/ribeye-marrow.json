@@ -1,0 +1,21 @@
+{
+  "name": "ribeye-marrow",
+  "type": "astrotypes:font",
+  "title": "Ribeye Marrow",
+  "description": "Ribeye Marrow, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Ribeye Marrow Variable",
+    "provider": "google",
+    "import": "Ribeye_Marrow",
+    "variable": "--font-ribeye-marrow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

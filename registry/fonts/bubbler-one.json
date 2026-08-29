@@ -1,0 +1,21 @@
+{
+  "name": "bubbler-one",
+  "type": "astrotypes:font",
+  "title": "Bubbler One",
+  "description": "Bubbler One, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bubbler One Variable",
+    "provider": "google",
+    "import": "Bubbler_One",
+    "variable": "--font-bubbler-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

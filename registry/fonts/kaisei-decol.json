@@ -1,0 +1,25 @@
+{
+  "name": "kaisei-decol",
+  "type": "astrotypes:font",
+  "title": "Kaisei Decol",
+  "description": "Preview Kaisei Decol, a serif font on Google Fonts with 3 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Kaisei Decol Variable",
+    "provider": "google",
+    "import": "Kaisei_Decol",
+    "variable": "--font-kaisei-decol",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

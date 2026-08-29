@@ -1,0 +1,22 @@
+{
+  "name": "montecarlo",
+  "type": "astrotypes:font",
+  "title": "MonteCarlo",
+  "description": "A handwriting typeface on Google Fonts, MonteCarlo ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "MonteCarlo Variable",
+    "provider": "google",
+    "import": "MonteCarlo",
+    "variable": "--font-montecarlo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

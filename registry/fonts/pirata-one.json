@@ -1,0 +1,21 @@
+{
+  "name": "pirata-one",
+  "type": "astrotypes:font",
+  "title": "Pirata One",
+  "description": "Pirata One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Pirata One Variable",
+    "provider": "google",
+    "import": "Pirata_One",
+    "variable": "--font-pirata-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

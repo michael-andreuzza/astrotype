@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-carian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Carian",
+  "description": "Noto Sans Carian is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Carian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Carian",
+    "variable": "--font-noto-sans-carian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "carian",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

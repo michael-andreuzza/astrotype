@@ -1,0 +1,22 @@
+{
+  "name": "barriecito",
+  "type": "astrotypes:font",
+  "title": "Barriecito",
+  "description": "Preview Barriecito, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Barriecito Variable",
+    "provider": "google",
+    "import": "Barriecito",
+    "variable": "--font-barriecito",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

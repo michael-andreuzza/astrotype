@@ -1,0 +1,23 @@
+{
+  "name": "reggae-one",
+  "type": "astrotypes:font",
+  "title": "Reggae One",
+  "description": "Preview Reggae One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Reggae One Variable",
+    "provider": "google",
+    "import": "Reggae_One",
+    "variable": "--font-reggae-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

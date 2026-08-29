@@ -1,0 +1,22 @@
+{
+  "name": "sedgwick-ave",
+  "type": "astrotypes:font",
+  "title": "Sedgwick Ave",
+  "description": "A handwriting typeface on Google Fonts, Sedgwick Ave ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sedgwick Ave Variable",
+    "provider": "google",
+    "import": "Sedgwick_Ave",
+    "variable": "--font-sedgwick-ave",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

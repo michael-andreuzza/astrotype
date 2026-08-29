@@ -1,0 +1,23 @@
+{
+  "name": "jacquard-12",
+  "type": "astrotypes:font",
+  "title": "Jacquard 12",
+  "description": "Jacquard 12 brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Jacquard 12 Variable",
+    "provider": "google",
+    "import": "Jacquard_12",
+    "variable": "--font-jacquard-12",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

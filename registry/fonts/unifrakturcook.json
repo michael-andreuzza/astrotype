@@ -1,0 +1,20 @@
+{
+  "name": "unifrakturcook",
+  "type": "astrotypes:font",
+  "title": "UnifrakturCook",
+  "description": "UnifrakturCook, a display face from Google Fonts, ships a single Bold weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "UnifrakturCook Variable",
+    "provider": "google",
+    "import": "UnifrakturCook",
+    "variable": "--font-unifrakturcook",
+    "weight": [
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

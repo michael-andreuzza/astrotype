@@ -1,0 +1,20 @@
+{
+  "name": "jacques-francois-shadow",
+  "type": "astrotypes:font",
+  "title": "Jacques Francois Shadow",
+  "description": "Jacques Francois Shadow brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Jacques Francois Shadow Variable",
+    "provider": "google",
+    "import": "Jacques_Francois_Shadow",
+    "variable": "--font-jacques-francois-shadow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

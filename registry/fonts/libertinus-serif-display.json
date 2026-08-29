@@ -1,0 +1,26 @@
+{
+  "name": "libertinus-serif-display",
+  "type": "astrotypes:font",
+  "title": "Libertinus Serif Display",
+  "description": "Preview Libertinus Serif Display, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Libertinus Serif Display Variable",
+    "provider": "google",
+    "import": "Libertinus_Serif_Display",
+    "variable": "--font-libertinus-serif-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

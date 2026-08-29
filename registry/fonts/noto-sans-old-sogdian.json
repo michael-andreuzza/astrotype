@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-old-sogdian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old Sogdian",
+  "description": "Noto Sans Old Sogdian is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old Sogdian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_Sogdian",
+    "variable": "--font-noto-sans-old-sogdian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-sogdian"
+    ]
+  }
+}

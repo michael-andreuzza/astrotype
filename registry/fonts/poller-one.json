@@ -1,0 +1,20 @@
+{
+  "name": "poller-one",
+  "type": "astrotypes:font",
+  "title": "Poller One",
+  "description": "Poller One, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Poller One Variable",
+    "provider": "google",
+    "import": "Poller_One",
+    "variable": "--font-poller-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

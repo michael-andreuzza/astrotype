@@ -1,0 +1,22 @@
+{
+  "name": "neco",
+  "type": "astrotypes:font",
+  "title": "Neco",
+  "description": "Neco on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Neco",
+    "provider": "fontshare",
+    "slug": "neco",
+    "variable": "--font-neco",
+    "weight": [
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

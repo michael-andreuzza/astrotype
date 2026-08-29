@@ -1,0 +1,27 @@
+{
+  "name": "sarpanch",
+  "type": "astrotypes:font",
+  "title": "Sarpanch",
+  "description": "A sans-serif typeface on Google Fonts, Sarpanch ships 6 weights from Regular to Black and Devanagari support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sarpanch Variable",
+    "provider": "google",
+    "import": "Sarpanch",
+    "variable": "--font-sarpanch",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

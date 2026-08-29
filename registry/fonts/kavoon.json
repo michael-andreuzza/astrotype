@@ -1,0 +1,21 @@
+{
+  "name": "kavoon",
+  "type": "astrotypes:font",
+  "title": "Kavoon",
+  "description": "A display typeface on Google Fonts, Kavoon ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Kavoon Variable",
+    "provider": "google",
+    "import": "Kavoon",
+    "variable": "--font-kavoon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

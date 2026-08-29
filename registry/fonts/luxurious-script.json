@@ -1,0 +1,22 @@
+{
+  "name": "luxurious-script",
+  "type": "astrotypes:font",
+  "title": "Luxurious Script",
+  "description": "A handwriting typeface on Google Fonts, Luxurious Script ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Luxurious Script Variable",
+    "provider": "google",
+    "import": "Luxurious_Script",
+    "variable": "--font-luxurious-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

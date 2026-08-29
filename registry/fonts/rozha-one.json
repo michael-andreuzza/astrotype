@@ -1,0 +1,22 @@
+{
+  "name": "rozha-one",
+  "type": "astrotypes:font",
+  "title": "Rozha One",
+  "description": "Rozha One is a serif font from Google Fonts offering a single Regular weight and Devanagari support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Rozha One Variable",
+    "provider": "google",
+    "import": "Rozha_One",
+    "variable": "--font-rozha-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

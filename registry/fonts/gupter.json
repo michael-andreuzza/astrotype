@@ -1,0 +1,22 @@
+{
+  "name": "gupter",
+  "type": "astrotypes:font",
+  "title": "Gupter",
+  "description": "Gupter, a serif face from Google Fonts, ships 3 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Gupter Variable",
+    "provider": "google",
+    "import": "Gupter",
+    "variable": "--font-gupter",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

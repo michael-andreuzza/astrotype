@@ -1,0 +1,26 @@
+{
+  "name": "pramukh-rounded",
+  "type": "astrotypes:font",
+  "title": "Pramukh Rounded",
+  "description": "Pramukh Rounded on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pramukh Rounded",
+    "provider": "fontshare",
+    "slug": "pramukh-rounded",
+    "variable": "--font-pramukh-rounded",
+    "weight": [
+      "200",
+      "300",
+      "350",
+      "400",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

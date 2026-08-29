@@ -1,0 +1,20 @@
+{
+  "name": "antic-didone",
+  "type": "astrotypes:font",
+  "title": "Antic Didone",
+  "description": "Antic Didone brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Antic Didone Variable",
+    "provider": "google",
+    "import": "Antic_Didone",
+    "variable": "--font-antic-didone",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

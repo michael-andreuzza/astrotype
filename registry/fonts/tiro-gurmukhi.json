@@ -1,0 +1,22 @@
+{
+  "name": "tiro-gurmukhi",
+  "type": "astrotypes:font",
+  "title": "Tiro Gurmukhi",
+  "description": "Tiro Gurmukhi is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Gurmukhi Variable",
+    "provider": "google",
+    "import": "Tiro_Gurmukhi",
+    "variable": "--font-tiro-gurmukhi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

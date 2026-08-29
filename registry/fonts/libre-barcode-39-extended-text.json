@@ -1,0 +1,20 @@
+{
+  "name": "libre-barcode-39-extended-text",
+  "type": "astrotypes:font",
+  "title": "Libre Barcode 39 Extended Text",
+  "description": "Libre Barcode 39 Extended Text is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Libre Barcode 39 Extended Text Variable",
+    "provider": "google",
+    "import": "Libre_Barcode_39_Extended_Text",
+    "variable": "--font-libre-barcode-39-extended-text",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

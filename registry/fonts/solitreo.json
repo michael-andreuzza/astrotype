@@ -1,0 +1,22 @@
+{
+  "name": "solitreo",
+  "type": "astrotypes:font",
+  "title": "Solitreo",
+  "description": "Solitreo, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Solitreo Variable",
+    "provider": "google",
+    "import": "Solitreo",
+    "variable": "--font-solitreo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

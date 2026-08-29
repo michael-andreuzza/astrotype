@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-ahom",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Ahom",
+  "description": "Preview Noto Serif Ahom, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Ahom Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Ahom",
+    "variable": "--font-noto-serif-ahom",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "ahom",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

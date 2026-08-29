@@ -1,0 +1,24 @@
+{
+  "name": "special-gothic",
+  "type": "astrotypes:font",
+  "title": "Special Gothic",
+  "description": "A sans-serif typeface on Google Fonts, Special Gothic ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Special Gothic Variable",
+    "provider": "google",
+    "import": "Special_Gothic",
+    "variable": "--font-special-gothic",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

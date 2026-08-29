@@ -1,0 +1,21 @@
+{
+  "name": "nanum-brush-script",
+  "type": "astrotypes:font",
+  "title": "Nanum Brush Script",
+  "description": "Preview Nanum Brush Script, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Nanum Brush Script Variable",
+    "provider": "google",
+    "import": "Nanum_Brush_Script",
+    "variable": "--font-nanum-brush-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

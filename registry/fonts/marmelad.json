@@ -1,0 +1,24 @@
+{
+  "name": "marmelad",
+  "type": "astrotypes:font",
+  "title": "Marmelad",
+  "description": "Marmelad is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Marmelad Variable",
+    "provider": "google",
+    "import": "Marmelad",
+    "variable": "--font-marmelad",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

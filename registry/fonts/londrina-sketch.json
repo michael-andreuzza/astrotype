@@ -1,0 +1,20 @@
+{
+  "name": "londrina-sketch",
+  "type": "astrotypes:font",
+  "title": "Londrina Sketch",
+  "description": "Preview Londrina Sketch, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Londrina Sketch Variable",
+    "provider": "google",
+    "import": "Londrina_Sketch",
+    "variable": "--font-londrina-sketch",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

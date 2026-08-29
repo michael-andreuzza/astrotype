@@ -1,0 +1,23 @@
+{
+  "name": "erode",
+  "type": "astrotypes:font",
+  "title": "Erode",
+  "description": "Erode on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Erode",
+    "provider": "fontshare",
+    "slug": "erode",
+    "variable": "--font-erode",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

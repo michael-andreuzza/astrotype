@@ -1,0 +1,21 @@
+{
+  "name": "manufacturing-consent",
+  "type": "astrotypes:font",
+  "title": "Manufacturing Consent",
+  "description": "Manufacturing Consent is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Manufacturing Consent Variable",
+    "provider": "google",
+    "import": "Manufacturing_Consent",
+    "variable": "--font-manufacturing-consent",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

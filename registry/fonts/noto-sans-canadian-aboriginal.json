@@ -1,0 +1,32 @@
+{
+  "name": "noto-sans-canadian-aboriginal",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Canadian Aboriginal",
+  "description": "Noto Sans Canadian Aboriginal brings 9 weights from Thin to Black of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Canadian Aboriginal Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Canadian_Aboriginal",
+    "variable": "--font-noto-sans-canadian-aboriginal",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "canadian-aboriginal",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

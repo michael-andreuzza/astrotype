@@ -1,0 +1,21 @@
+{
+  "name": "arbutus",
+  "type": "astrotypes:font",
+  "title": "Arbutus",
+  "description": "Arbutus is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Arbutus Variable",
+    "provider": "google",
+    "import": "Arbutus",
+    "variable": "--font-arbutus",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

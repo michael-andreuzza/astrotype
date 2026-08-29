@@ -1,0 +1,21 @@
+{
+  "name": "euphoria-script",
+  "type": "astrotypes:font",
+  "title": "Euphoria Script",
+  "description": "Euphoria Script is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Euphoria Script Variable",
+    "provider": "google",
+    "import": "Euphoria_Script",
+    "variable": "--font-euphoria-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

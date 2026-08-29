@@ -1,0 +1,21 @@
+{
+  "name": "bentham",
+  "type": "astrotypes:font",
+  "title": "Bentham",
+  "description": "Bentham brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Bentham Variable",
+    "provider": "google",
+    "import": "Bentham",
+    "variable": "--font-bentham",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

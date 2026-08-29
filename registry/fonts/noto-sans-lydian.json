@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-lydian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Lydian",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Lydian ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Lydian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Lydian",
+    "variable": "--font-noto-sans-lydian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "lydian"
+    ]
+  }
+}

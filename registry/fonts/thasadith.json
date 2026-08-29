@@ -1,0 +1,24 @@
+{
+  "name": "thasadith",
+  "type": "astrotypes:font",
+  "title": "Thasadith",
+  "description": "Preview Thasadith, a sans-serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Thasadith Variable",
+    "provider": "google",
+    "import": "Thasadith",
+    "variable": "--font-thasadith",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

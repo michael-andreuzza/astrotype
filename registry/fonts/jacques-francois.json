@@ -1,0 +1,20 @@
+{
+  "name": "jacques-francois",
+  "type": "astrotypes:font",
+  "title": "Jacques Francois",
+  "description": "Preview Jacques Francois, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Jacques Francois Variable",
+    "provider": "google",
+    "import": "Jacques_Francois",
+    "variable": "--font-jacques-francois",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gideon-roman",
+  "type": "astrotypes:font",
+  "title": "Gideon Roman",
+  "description": "Gideon Roman is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Gideon Roman Variable",
+    "provider": "google",
+    "import": "Gideon_Roman",
+    "variable": "--font-gideon-roman",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

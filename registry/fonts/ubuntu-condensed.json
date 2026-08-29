@@ -1,0 +1,25 @@
+{
+  "name": "ubuntu-condensed",
+  "type": "astrotypes:font",
+  "title": "Ubuntu Condensed",
+  "description": "Ubuntu Condensed is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ubuntu Condensed Variable",
+    "provider": "google",
+    "import": "Ubuntu_Condensed",
+    "variable": "--font-ubuntu-condensed",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

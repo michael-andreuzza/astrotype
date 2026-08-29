@@ -1,0 +1,22 @@
+{
+  "name": "quilon",
+  "type": "astrotypes:font",
+  "title": "Quilon",
+  "description": "Quilon on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Quilon",
+    "provider": "fontshare",
+    "slug": "quilon",
+    "variable": "--font-quilon",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

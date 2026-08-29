@@ -1,0 +1,31 @@
+{
+  "name": "manrope",
+  "type": "astrotypes:font",
+  "title": "Manrope",
+  "description": "Preview Manrope, a sans-serif font on Google Fonts with 7 weights from ExtraLight to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Manrope Variable",
+    "provider": "google",
+    "import": "Manrope",
+    "variable": "--font-manrope",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

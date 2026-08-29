@@ -1,0 +1,28 @@
+{
+  "name": "readex-pro",
+  "type": "astrotypes:font",
+  "title": "Readex Pro",
+  "description": "Readex Pro, a sans-serif face from Google Fonts, ships 6 weights from ExtraLight to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Readex Pro Variable",
+    "provider": "google",
+    "import": "Readex_Pro",
+    "variable": "--font-readex-pro",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

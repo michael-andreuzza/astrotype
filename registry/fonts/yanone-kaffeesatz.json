@@ -1,0 +1,31 @@
+{
+  "name": "yanone-kaffeesatz",
+  "type": "astrotypes:font",
+  "title": "Yanone Kaffeesatz",
+  "description": "Yanone Kaffeesatz is a sans-serif font from Google Fonts offering 6 weights from ExtraLight to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Yanone Kaffeesatz Variable",
+    "provider": "google",
+    "import": "Yanone_Kaffeesatz",
+    "variable": "--font-yanone-kaffeesatz",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

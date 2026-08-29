@@ -1,0 +1,67 @@
+{
+  "id": "e31e77ef-75e6-44df-b175-56a2dd1dd6ee",
+  "name": "mica",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Mica - schibsted-grotesk + dm-sans",
+  "description": "Auto-generated stack using Schibsted Grotesk, DM Sans, and JetBrains Mono.",
+  "category": "serif",
+  "fonts": {
+    "heading": "schibsted-grotesk",
+    "body": "dm-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-schibsted-grotesk)",
+    "--font-body": "var(--font-dm-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-schibsted-grotesk)",
+      "--font-body": "var(--font-dm-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "elegant",
+      "dramatic",
+      "neutral"
+    ],
+    "useCase": [
+      "magazine",
+      "luxury",
+      "fashion"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

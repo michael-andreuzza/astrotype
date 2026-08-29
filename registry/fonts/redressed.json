@@ -1,0 +1,21 @@
+{
+  "name": "redressed",
+  "type": "astrotypes:font",
+  "title": "Redressed",
+  "description": "Redressed is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Redressed Variable",
+    "provider": "google",
+    "import": "Redressed",
+    "variable": "--font-redressed",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "unkempt",
+  "type": "astrotypes:font",
+  "title": "Unkempt",
+  "description": "Unkempt is a display typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Unkempt Variable",
+    "provider": "google",
+    "import": "Unkempt",
+    "variable": "--font-unkempt",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

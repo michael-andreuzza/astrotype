@@ -1,0 +1,23 @@
+{
+  "name": "rajdhani-fontshare",
+  "type": "astrotypes:font",
+  "title": "Rajdhani",
+  "description": "Rajdhani on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rajdhani",
+    "provider": "fontshare",
+    "slug": "rajdhani",
+    "variable": "--font-rajdhani-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

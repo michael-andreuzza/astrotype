@@ -1,0 +1,29 @@
+{
+  "name": "libertinus-serif",
+  "type": "astrotypes:font",
+  "title": "Libertinus Serif",
+  "description": "Libertinus Serif brings 3 weights from Regular to Bold of serif character from Google Fonts, plus Cyrillic, Greek, Hebrew, and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Libertinus Serif Variable",
+    "provider": "google",
+    "import": "Libertinus_Serif",
+    "variable": "--font-libertinus-serif",
+    "weight": [
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

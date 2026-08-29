@@ -1,0 +1,28 @@
+{
+  "name": "mukta-malar",
+  "type": "astrotypes:font",
+  "title": "Mukta Malar",
+  "description": "A sans-serif typeface on Google Fonts, Mukta Malar ships 7 weights from ExtraLight to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mukta Malar Variable",
+    "provider": "google",
+    "import": "Mukta_Malar",
+    "variable": "--font-mukta-malar",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil"
+    ]
+  }
+}

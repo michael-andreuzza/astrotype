@@ -1,0 +1,22 @@
+{
+  "name": "noto-music",
+  "type": "astrotypes:font",
+  "title": "Noto Music",
+  "description": "A sans-serif typeface on Google Fonts, Noto Music ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Music Variable",
+    "provider": "google",
+    "import": "Noto_Music",
+    "variable": "--font-noto-music",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "music"
+    ]
+  }
+}

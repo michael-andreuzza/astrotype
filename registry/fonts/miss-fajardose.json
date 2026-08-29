@@ -1,0 +1,21 @@
+{
+  "name": "miss-fajardose",
+  "type": "astrotypes:font",
+  "title": "Miss Fajardose",
+  "description": "A handwriting typeface on Google Fonts, Miss Fajardose ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Miss Fajardose Variable",
+    "provider": "google",
+    "import": "Miss_Fajardose",
+    "variable": "--font-miss-fajardose",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

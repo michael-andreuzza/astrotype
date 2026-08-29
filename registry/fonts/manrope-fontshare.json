@@ -1,0 +1,25 @@
+{
+  "name": "manrope-fontshare",
+  "type": "astrotypes:font",
+  "title": "Manrope",
+  "description": "Manrope on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Manrope",
+    "provider": "fontshare",
+    "slug": "manrope",
+    "variable": "--font-manrope-fontshare",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

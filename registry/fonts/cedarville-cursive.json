@@ -1,0 +1,20 @@
+{
+  "name": "cedarville-cursive",
+  "type": "astrotypes:font",
+  "title": "Cedarville Cursive",
+  "description": "Cedarville Cursive, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Cedarville Cursive Variable",
+    "provider": "google",
+    "import": "Cedarville_Cursive",
+    "variable": "--font-cedarville-cursive",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

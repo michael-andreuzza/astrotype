@@ -1,0 +1,21 @@
+{
+  "name": "bahiana",
+  "type": "astrotypes:font",
+  "title": "Bahiana",
+  "description": "Bahiana is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Bahiana Variable",
+    "provider": "google",
+    "import": "Bahiana",
+    "variable": "--font-bahiana",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

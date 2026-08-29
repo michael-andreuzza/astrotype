@@ -1,0 +1,21 @@
+{
+  "name": "yeon-sung",
+  "type": "astrotypes:font",
+  "title": "Yeon Sung",
+  "description": "Yeon Sung brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Yeon Sung Variable",
+    "provider": "google",
+    "import": "Yeon_Sung",
+    "variable": "--font-yeon-sung",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

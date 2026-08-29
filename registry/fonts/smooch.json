@@ -1,0 +1,22 @@
+{
+  "name": "smooch",
+  "type": "astrotypes:font",
+  "title": "Smooch",
+  "description": "Smooch brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Smooch Variable",
+    "provider": "google",
+    "import": "Smooch",
+    "variable": "--font-smooch",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

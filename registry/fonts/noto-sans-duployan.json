@@ -1,0 +1,23 @@
+{
+  "name": "noto-sans-duployan",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Duployan",
+  "description": "Noto Sans Duployan, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Duployan Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Duployan",
+    "variable": "--font-noto-sans-duployan",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "duployan",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

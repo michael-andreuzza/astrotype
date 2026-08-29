@@ -1,0 +1,35 @@
+{
+  "name": "google-sans-code",
+  "type": "astrotypes:font",
+  "title": "Google Sans Code",
+  "description": "Google Sans Code brings 6 weights from Light to ExtraBold of monospace character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Monospace",
+  "font": {
+    "family": "Google Sans Code Variable",
+    "provider": "google",
+    "import": "Google_Sans_Code",
+    "variable": "--font-google-sans-code",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "adlam",
+      "canadian-aboriginal",
+      "cherokee",
+      "latin",
+      "latin-ext",
+      "math",
+      "old-permic",
+      "symbols",
+      "symbols2",
+      "syriac",
+      "vietnamese"
+    ]
+  }
+}

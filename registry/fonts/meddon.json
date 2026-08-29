@@ -1,0 +1,21 @@
+{
+  "name": "meddon",
+  "type": "astrotypes:font",
+  "title": "Meddon",
+  "description": "Meddon brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Meddon Variable",
+    "provider": "google",
+    "import": "Meddon",
+    "variable": "--font-meddon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

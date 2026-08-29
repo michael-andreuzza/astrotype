@@ -1,0 +1,33 @@
+{
+  "name": "geologica",
+  "type": "astrotypes:font",
+  "title": "Geologica",
+  "description": "A sans-serif typeface on Google Fonts, Geologica ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Geologica Variable",
+    "provider": "google",
+    "import": "Geologica",
+    "variable": "--font-geologica",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

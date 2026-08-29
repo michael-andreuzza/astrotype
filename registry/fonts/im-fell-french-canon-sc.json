@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-french-canon-sc",
+  "type": "astrotypes:font",
+  "title": "IM Fell French Canon SC",
+  "description": "Preview IM Fell French Canon SC, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell French Canon SC Variable",
+    "provider": "google",
+    "import": "IM_Fell_French_Canon_SC",
+    "variable": "--font-im-fell-french-canon-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

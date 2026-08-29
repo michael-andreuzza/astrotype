@@ -1,0 +1,22 @@
+{
+  "name": "bungee-inline",
+  "type": "astrotypes:font",
+  "title": "Bungee Inline",
+  "description": "A display typeface on Google Fonts, Bungee Inline ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Bungee Inline Variable",
+    "provider": "google",
+    "import": "Bungee_Inline",
+    "variable": "--font-bungee-inline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

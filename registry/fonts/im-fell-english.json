@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-english",
+  "type": "astrotypes:font",
+  "title": "IM Fell English",
+  "description": "IM Fell English brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell English Variable",
+    "provider": "google",
+    "import": "IM_Fell_English",
+    "variable": "--font-im-fell-english",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

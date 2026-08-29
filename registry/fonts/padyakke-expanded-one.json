@@ -1,0 +1,22 @@
+{
+  "name": "padyakke-expanded-one",
+  "type": "astrotypes:font",
+  "title": "Padyakke Expanded One",
+  "description": "Padyakke Expanded One, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Padyakke Expanded One Variable",
+    "provider": "google",
+    "import": "Padyakke_Expanded_One",
+    "variable": "--font-padyakke-expanded-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

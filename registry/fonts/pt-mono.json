@@ -1,0 +1,23 @@
+{
+  "name": "pt-mono",
+  "type": "astrotypes:font",
+  "title": "PT Mono",
+  "description": "PT Mono is a monospace typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "PT Mono Variable",
+    "provider": "google",
+    "import": "PT_Mono",
+    "variable": "--font-pt-mono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

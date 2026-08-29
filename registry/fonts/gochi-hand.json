@@ -1,0 +1,20 @@
+{
+  "name": "gochi-hand",
+  "type": "astrotypes:font",
+  "title": "Gochi Hand",
+  "description": "Preview Gochi Hand, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gochi Hand Variable",
+    "provider": "google",
+    "import": "Gochi_Hand",
+    "variable": "--font-gochi-hand",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

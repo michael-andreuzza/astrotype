@@ -1,0 +1,22 @@
+{
+  "name": "story-script",
+  "type": "astrotypes:font",
+  "title": "Story Script",
+  "description": "Story Script brings a single Regular weight of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Story Script Variable",
+    "provider": "google",
+    "import": "Story_Script",
+    "variable": "--font-story-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "actor",
+  "type": "astrotypes:font",
+  "title": "Actor",
+  "description": "Actor brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Actor Variable",
+    "provider": "google",
+    "import": "Actor",
+    "variable": "--font-actor",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

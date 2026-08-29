@@ -1,0 +1,21 @@
+{
+  "name": "abeezee",
+  "type": "astrotypes:font",
+  "title": "ABeeZee",
+  "description": "ABeeZee is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "ABeeZee Variable",
+    "provider": "google",
+    "import": "ABeeZee",
+    "variable": "--font-abeezee",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

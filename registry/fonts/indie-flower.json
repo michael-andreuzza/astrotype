@@ -1,0 +1,21 @@
+{
+  "name": "indie-flower",
+  "type": "astrotypes:font",
+  "title": "Indie Flower",
+  "description": "Indie Flower, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Indie Flower Variable",
+    "provider": "google",
+    "import": "Indie_Flower",
+    "variable": "--font-indie-flower",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

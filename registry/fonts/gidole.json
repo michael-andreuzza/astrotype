@@ -1,0 +1,24 @@
+{
+  "name": "gidole",
+  "type": "astrotypes:font",
+  "title": "Gidole",
+  "description": "Gidole is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gidole Variable",
+    "provider": "google",
+    "import": "Gidole",
+    "variable": "--font-gidole",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

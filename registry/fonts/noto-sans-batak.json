@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-batak",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Batak",
+  "description": "Preview Noto Sans Batak, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Batak Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Batak",
+    "variable": "--font-noto-sans-batak",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "batak",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

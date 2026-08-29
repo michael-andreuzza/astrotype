@@ -1,0 +1,26 @@
+{
+  "name": "marhey",
+  "type": "astrotypes:font",
+  "title": "Marhey",
+  "description": "Marhey is a display typeface on Google Fonts with 5 weights from Light to Bold and Arabic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Marhey Variable",
+    "provider": "google",
+    "import": "Marhey",
+    "variable": "--font-marhey",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

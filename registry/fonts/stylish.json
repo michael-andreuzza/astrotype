@@ -1,0 +1,20 @@
+{
+  "name": "stylish",
+  "type": "astrotypes:font",
+  "title": "Stylish",
+  "description": "Stylish is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Stylish Variable",
+    "provider": "google",
+    "import": "Stylish",
+    "variable": "--font-stylish",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean"
+    ]
+  }
+}

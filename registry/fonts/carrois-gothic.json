@@ -1,0 +1,20 @@
+{
+  "name": "carrois-gothic",
+  "type": "astrotypes:font",
+  "title": "Carrois Gothic",
+  "description": "Carrois Gothic is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Carrois Gothic Variable",
+    "provider": "google",
+    "import": "Carrois_Gothic",
+    "variable": "--font-carrois-gothic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

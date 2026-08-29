@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-great-primer-sc",
+  "type": "astrotypes:font",
+  "title": "IM Fell Great Primer SC",
+  "description": "IM Fell Great Primer SC is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell Great Primer SC Variable",
+    "provider": "google",
+    "import": "IM_Fell_Great_Primer_SC",
+    "variable": "--font-im-fell-great-primer-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

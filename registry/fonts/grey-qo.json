@@ -1,0 +1,22 @@
+{
+  "name": "grey-qo",
+  "type": "astrotypes:font",
+  "title": "Grey Qo",
+  "description": "Preview Grey Qo, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Grey Qo Variable",
+    "provider": "google",
+    "import": "Grey_Qo",
+    "variable": "--font-grey-qo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

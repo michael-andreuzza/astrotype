@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-ie",
+  "type": "astrotypes:font",
+  "title": "Playwrite IE",
+  "description": "A handwriting typeface on Google Fonts, Playwrite IE ships 4 weights from Thin to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IE Variable",
+    "provider": "google",
+    "import": "Playwrite_IE",
+    "variable": "--font-playwrite-ie",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

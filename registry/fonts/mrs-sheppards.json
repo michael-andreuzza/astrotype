@@ -1,0 +1,21 @@
+{
+  "name": "mrs-sheppards",
+  "type": "astrotypes:font",
+  "title": "Mrs Sheppards",
+  "description": "Mrs Sheppards, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Mrs Sheppards Variable",
+    "provider": "google",
+    "import": "Mrs_Sheppards",
+    "variable": "--font-mrs-sheppards",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sree-krushnadevaraya",
+  "type": "astrotypes:font",
+  "title": "Sree Krushnadevaraya",
+  "description": "Sree Krushnadevaraya is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Sree Krushnadevaraya Variable",
+    "provider": "google",
+    "import": "Sree_Krushnadevaraya",
+    "variable": "--font-sree-krushnadevaraya",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

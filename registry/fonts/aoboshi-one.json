@@ -1,0 +1,22 @@
+{
+  "name": "aoboshi-one",
+  "type": "astrotypes:font",
+  "title": "Aoboshi One",
+  "description": "A serif typeface on Google Fonts, Aoboshi One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Aoboshi One Variable",
+    "provider": "google",
+    "import": "Aoboshi_One",
+    "variable": "--font-aoboshi-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

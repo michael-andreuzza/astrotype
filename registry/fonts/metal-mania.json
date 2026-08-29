@@ -1,0 +1,21 @@
+{
+  "name": "metal-mania",
+  "type": "astrotypes:font",
+  "title": "Metal Mania",
+  "description": "A display typeface on Google Fonts, Metal Mania ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Metal Mania Variable",
+    "provider": "google",
+    "import": "Metal_Mania",
+    "variable": "--font-metal-mania",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

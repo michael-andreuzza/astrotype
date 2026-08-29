@@ -1,0 +1,23 @@
+{
+  "name": "rowan",
+  "type": "astrotypes:font",
+  "title": "Rowan",
+  "description": "Rowan on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Rowan",
+    "provider": "fontshare",
+    "slug": "rowan",
+    "variable": "--font-rowan",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

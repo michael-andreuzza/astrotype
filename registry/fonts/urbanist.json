@@ -1,0 +1,29 @@
+{
+  "name": "urbanist",
+  "type": "astrotypes:font",
+  "title": "Urbanist",
+  "description": "A sans-serif typeface on Google Fonts, Urbanist ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Urbanist Variable",
+    "provider": "google",
+    "import": "Urbanist",
+    "variable": "--font-urbanist",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

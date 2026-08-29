@@ -1,0 +1,30 @@
+{
+  "name": "lxgw-wenkai-mono-tc",
+  "type": "astrotypes:font",
+  "title": "LXGW WenKai Mono TC",
+  "description": "A monospace typeface on Google Fonts, LXGW WenKai Mono TC ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Monospace",
+  "font": {
+    "family": "LXGW WenKai Mono TC Variable",
+    "provider": "google",
+    "import": "LXGW_WenKai_Mono_TC",
+    "variable": "--font-lxgw-wenkai-mono-tc",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "lisu",
+      "vietnamese"
+    ]
+  }
+}

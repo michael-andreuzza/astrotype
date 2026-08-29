@@ -1,0 +1,25 @@
+{
+  "name": "orbitron",
+  "type": "astrotypes:font",
+  "title": "Orbitron",
+  "description": "Orbitron brings 6 weights from Regular to Black of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Orbitron Variable",
+    "provider": "google",
+    "import": "Orbitron",
+    "variable": "--font-orbitron",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

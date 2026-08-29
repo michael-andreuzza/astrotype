@@ -1,0 +1,23 @@
+{
+  "name": "cherry-bomb-one",
+  "type": "astrotypes:font",
+  "title": "Cherry Bomb One",
+  "description": "Cherry Bomb One brings a single Regular weight of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Cherry Bomb One Variable",
+    "provider": "google",
+    "import": "Cherry_Bomb_One",
+    "variable": "--font-cherry-bomb-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

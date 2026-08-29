@@ -1,0 +1,21 @@
+{
+  "name": "castoro-titling",
+  "type": "astrotypes:font",
+  "title": "Castoro Titling",
+  "description": "Castoro Titling is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Castoro Titling Variable",
+    "provider": "google",
+    "import": "Castoro_Titling",
+    "variable": "--font-castoro-titling",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

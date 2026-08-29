@@ -1,0 +1,24 @@
+{
+  "name": "amiko",
+  "type": "astrotypes:font",
+  "title": "Amiko",
+  "description": "Amiko, a sans-serif face from Google Fonts, ships 3 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Amiko Variable",
+    "provider": "google",
+    "import": "Amiko",
+    "variable": "--font-amiko",
+    "weight": [
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

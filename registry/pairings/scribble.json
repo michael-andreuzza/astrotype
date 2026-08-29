@@ -1,0 +1,67 @@
+{
+  "id": "fb267290-4b60-4918-985c-e52b24b00167",
+  "name": "scribble",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Scribble - caveat + merriweather",
+  "description": "Caveat sketches notes and quotes; Merriweather carries serious reading in paragraphs.",
+  "category": "handwriting",
+  "fonts": {
+    "heading": "caveat",
+    "body": "merriweather"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-caveat)",
+    "--font-body": "var(--font-merriweather)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-caveat)",
+      "--font-body": "var(--font-merriweather)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "personal",
+      "warm",
+      "expressive"
+    ],
+    "useCase": [
+      "invitations",
+      "editorial",
+      "playful brands"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

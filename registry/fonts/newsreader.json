@@ -1,0 +1,28 @@
+{
+  "name": "newsreader",
+  "type": "astrotypes:font",
+  "title": "Newsreader",
+  "description": "A serif typeface on Google Fonts, Newsreader ships 7 weights from ExtraLight to ExtraBold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Newsreader Variable",
+    "provider": "google",
+    "import": "Newsreader",
+    "variable": "--font-newsreader",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

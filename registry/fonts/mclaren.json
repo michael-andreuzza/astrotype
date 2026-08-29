@@ -1,0 +1,21 @@
+{
+  "name": "mclaren",
+  "type": "astrotypes:font",
+  "title": "McLaren",
+  "description": "A display typeface on Google Fonts, McLaren ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "McLaren Variable",
+    "provider": "google",
+    "import": "McLaren",
+    "variable": "--font-mclaren",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mountains-of-christmas",
+  "type": "astrotypes:font",
+  "title": "Mountains of Christmas",
+  "description": "Mountains of Christmas is a display font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Mountains of Christmas Variable",
+    "provider": "google",
+    "import": "Mountains_of_Christmas",
+    "variable": "--font-mountains-of-christmas",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

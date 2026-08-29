@@ -1,0 +1,21 @@
+{
+  "name": "lobster-two",
+  "type": "astrotypes:font",
+  "title": "Lobster Two",
+  "description": "A display typeface on Google Fonts, Lobster Two ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Lobster Two Variable",
+    "provider": "google",
+    "import": "Lobster_Two",
+    "variable": "--font-lobster-two",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "workbench",
+  "type": "astrotypes:font",
+  "title": "Workbench",
+  "description": "Workbench brings a single Regular weight of monospace character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Monospace",
+  "font": {
+    "family": "Workbench Variable",
+    "provider": "google",
+    "import": "Workbench",
+    "variable": "--font-workbench",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "math",
+      "symbols"
+    ]
+  }
+}

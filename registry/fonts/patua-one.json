@@ -1,0 +1,20 @@
+{
+  "name": "patua-one",
+  "type": "astrotypes:font",
+  "title": "Patua One",
+  "description": "Patua One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Patua One Variable",
+    "provider": "google",
+    "import": "Patua_One",
+    "variable": "--font-patua-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

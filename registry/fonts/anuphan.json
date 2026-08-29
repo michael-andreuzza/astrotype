@@ -1,0 +1,29 @@
+{
+  "name": "anuphan",
+  "type": "astrotypes:font",
+  "title": "Anuphan",
+  "description": "Anuphan brings 7 weights from Thin to Bold of sans-serif character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anuphan Variable",
+    "provider": "google",
+    "import": "Anuphan",
+    "variable": "--font-anuphan",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "nova-round",
+  "type": "astrotypes:font",
+  "title": "Nova Round",
+  "description": "Nova Round, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Nova Round Variable",
+    "provider": "google",
+    "import": "Nova_Round",
+    "variable": "--font-nova-round",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

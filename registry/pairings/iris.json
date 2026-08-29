@@ -1,0 +1,67 @@
+{
+  "id": "66edf827-5511-4cfa-9471-e20e12f87109",
+  "name": "iris",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Iris - exo-2 + inter",
+  "description": "Auto-generated stack using Exo 2, Inter, and JetBrains Mono.",
+  "category": "serif",
+  "fonts": {
+    "heading": "exo-2",
+    "body": "inter"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-exo-2)",
+    "--font-body": "var(--font-inter)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-exo-2)",
+      "--font-body": "var(--font-inter)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "reliable",
+      "editorial",
+      "warm"
+    ],
+    "useCase": [
+      "newsletter",
+      "blog",
+      "content"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

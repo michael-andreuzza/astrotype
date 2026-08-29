@@ -1,0 +1,26 @@
+{
+  "name": "funnel-sans",
+  "type": "astrotypes:font",
+  "title": "Funnel Sans",
+  "description": "Preview Funnel Sans, a sans-serif font on Google Fonts with 6 weights from Light to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Funnel Sans Variable",
+    "provider": "google",
+    "import": "Funnel_Sans",
+    "variable": "--font-funnel-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

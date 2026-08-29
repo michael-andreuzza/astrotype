@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-math",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Math",
+  "description": "Noto Sans Math brings a single Regular weight of sans-serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Math Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Math",
+    "variable": "--font-noto-sans-math",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "math"
+    ]
+  }
+}

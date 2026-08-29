@@ -1,0 +1,22 @@
+{
+  "name": "meow-script",
+  "type": "astrotypes:font",
+  "title": "Meow Script",
+  "description": "A handwriting typeface on Google Fonts, Meow Script ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Meow Script Variable",
+    "provider": "google",
+    "import": "Meow_Script",
+    "variable": "--font-meow-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "slackside-one",
+  "type": "astrotypes:font",
+  "title": "Slackside One",
+  "description": "Preview Slackside One, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Slackside One Variable",
+    "provider": "google",
+    "import": "Slackside_One",
+    "variable": "--font-slackside-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

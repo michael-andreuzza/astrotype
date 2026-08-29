@@ -1,0 +1,26 @@
+{
+  "name": "shippori-mincho",
+  "type": "astrotypes:font",
+  "title": "Shippori Mincho",
+  "description": "Shippori Mincho, a serif face from Google Fonts, ships 5 weights from Regular to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Shippori Mincho Variable",
+    "provider": "google",
+    "import": "Shippori_Mincho",
+    "variable": "--font-shippori-mincho",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

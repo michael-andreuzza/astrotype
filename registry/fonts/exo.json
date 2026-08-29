@@ -1,0 +1,30 @@
+{
+  "name": "exo",
+  "type": "astrotypes:font",
+  "title": "Exo",
+  "description": "Preview Exo, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Exo Variable",
+    "provider": "google",
+    "import": "Exo",
+    "variable": "--font-exo",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

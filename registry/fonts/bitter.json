@@ -1,0 +1,32 @@
+{
+  "name": "bitter",
+  "type": "astrotypes:font",
+  "title": "Bitter",
+  "description": "Preview Bitter, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Bitter Variable",
+    "provider": "google",
+    "import": "Bitter",
+    "variable": "--font-bitter",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

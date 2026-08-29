@@ -1,0 +1,24 @@
+{
+  "name": "almarai",
+  "type": "astrotypes:font",
+  "title": "Almarai",
+  "description": "Almarai is a sans-serif font from Google Fonts offering 4 weights from Light to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Almarai Variable",
+    "provider": "google",
+    "import": "Almarai",
+    "variable": "--font-almarai",
+    "weight": [
+      "300",
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

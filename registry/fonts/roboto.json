@@ -1,0 +1,36 @@
+{
+  "name": "roboto",
+  "type": "astrotypes:font",
+  "title": "Roboto",
+  "description": "Roboto brings 9 weights from Thin to Black of sans-serif character from Google Fonts, plus Cyrillic, Greek, and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Roboto Variable",
+    "provider": "google",
+    "import": "Roboto",
+    "variable": "--font-roboto",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

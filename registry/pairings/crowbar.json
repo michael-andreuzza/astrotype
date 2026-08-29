@@ -1,0 +1,66 @@
+{
+  "id": "f9764ce6-28bf-4810-8b3f-027c0c478379",
+  "name": "crowbar",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Crowbar - cabin + mukta",
+  "description": "Inclusive humanist pairing across scripts.",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "cabin",
+    "body": "mukta"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-cabin)",
+    "--font-body": "var(--font-mukta)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-cabin)",
+      "--font-body": "var(--font-mukta)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "approachable",
+      "inclusive"
+    ],
+    "useCase": [
+      "community",
+      "nonprofit",
+      "education"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

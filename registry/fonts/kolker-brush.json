@@ -1,0 +1,22 @@
+{
+  "name": "kolker-brush",
+  "type": "astrotypes:font",
+  "title": "Kolker Brush",
+  "description": "Kolker Brush, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Kolker Brush Variable",
+    "provider": "google",
+    "import": "Kolker_Brush",
+    "variable": "--font-kolker-brush",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

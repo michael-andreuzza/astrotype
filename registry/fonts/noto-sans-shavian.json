@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-shavian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Shavian",
+  "description": "Noto Sans Shavian is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Shavian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Shavian",
+    "variable": "--font-noto-sans-shavian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "shavian"
+    ]
+  }
+}

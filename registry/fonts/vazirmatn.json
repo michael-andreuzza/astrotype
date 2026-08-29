@@ -1,0 +1,30 @@
+{
+  "name": "vazirmatn",
+  "type": "astrotypes:font",
+  "title": "Vazirmatn",
+  "description": "A sans-serif typeface on Google Fonts, Vazirmatn ships 9 weights from Thin to Black and Arabic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Vazirmatn Variable",
+    "provider": "google",
+    "import": "Vazirmatn",
+    "variable": "--font-vazirmatn",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

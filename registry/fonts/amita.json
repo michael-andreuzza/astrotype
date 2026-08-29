@@ -1,0 +1,23 @@
+{
+  "name": "amita",
+  "type": "astrotypes:font",
+  "title": "Amita",
+  "description": "Preview Amita, a handwriting font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Amita Variable",
+    "provider": "google",
+    "import": "Amita",
+    "variable": "--font-amita",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

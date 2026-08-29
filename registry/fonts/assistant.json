@@ -1,0 +1,28 @@
+{
+  "name": "assistant",
+  "type": "astrotypes:font",
+  "title": "Assistant",
+  "description": "A sans-serif typeface on Google Fonts, Assistant ships 7 weights from ExtraLight to ExtraBold and Hebrew support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Assistant Variable",
+    "provider": "google",
+    "import": "Assistant",
+    "variable": "--font-assistant",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dotgothic16",
+  "type": "astrotypes:font",
+  "title": "DotGothic16",
+  "description": "A sans-serif typeface on Google Fonts, DotGothic16 ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "DotGothic16 Variable",
+    "provider": "google",
+    "import": "DotGothic16",
+    "variable": "--font-dotgothic16",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

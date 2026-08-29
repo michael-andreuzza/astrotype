@@ -1,0 +1,21 @@
+{
+  "name": "poor-story",
+  "type": "astrotypes:font",
+  "title": "Poor Story",
+  "description": "Poor Story is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Poor Story Variable",
+    "provider": "google",
+    "import": "Poor_Story",
+    "variable": "--font-poor-story",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

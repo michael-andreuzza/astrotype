@@ -1,0 +1,22 @@
+{
+  "name": "tiro-devanagari-marathi",
+  "type": "astrotypes:font",
+  "title": "Tiro Devanagari Marathi",
+  "description": "Tiro Devanagari Marathi is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Devanagari Marathi Variable",
+    "provider": "google",
+    "import": "Tiro_Devanagari_Marathi",
+    "variable": "--font-tiro-devanagari-marathi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

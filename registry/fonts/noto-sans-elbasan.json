@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-elbasan",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Elbasan",
+  "description": "Noto Sans Elbasan brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Elbasan Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Elbasan",
+    "variable": "--font-noto-sans-elbasan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "elbasan",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

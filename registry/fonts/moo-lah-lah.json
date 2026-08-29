@@ -1,0 +1,22 @@
+{
+  "name": "moo-lah-lah",
+  "type": "astrotypes:font",
+  "title": "Moo Lah Lah",
+  "description": "Moo Lah Lah is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Moo Lah Lah Variable",
+    "provider": "google",
+    "import": "Moo_Lah_Lah",
+    "variable": "--font-moo-lah-lah",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

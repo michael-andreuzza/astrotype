@@ -1,0 +1,28 @@
+{
+  "name": "wix-madefor-text",
+  "type": "astrotypes:font",
+  "title": "Wix Madefor Text",
+  "description": "Wix Madefor Text is a sans-serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Wix Madefor Text Variable",
+    "provider": "google",
+    "import": "Wix_Madefor_Text",
+    "variable": "--font-wix-madefor-text",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

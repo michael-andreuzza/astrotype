@@ -1,0 +1,25 @@
+{
+  "name": "scheherazade-new",
+  "type": "astrotypes:font",
+  "title": "Scheherazade New",
+  "description": "Preview Scheherazade New, a serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Scheherazade New Variable",
+    "provider": "google",
+    "import": "Scheherazade_New",
+    "variable": "--font-scheherazade-new",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

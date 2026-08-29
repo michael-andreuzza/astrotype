@@ -1,0 +1,26 @@
+{
+  "name": "tillana",
+  "type": "astrotypes:font",
+  "title": "Tillana",
+  "description": "Tillana, a display face from Google Fonts, ships 5 weights from Regular to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Tillana Variable",
+    "provider": "google",
+    "import": "Tillana",
+    "variable": "--font-tillana",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

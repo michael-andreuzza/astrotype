@@ -1,0 +1,26 @@
+{
+  "name": "caudex",
+  "type": "astrotypes:font",
+  "title": "Caudex",
+  "description": "Caudex is a serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Caudex Variable",
+    "provider": "google",
+    "import": "Caudex",
+    "variable": "--font-caudex",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "runic",
+      "vietnamese"
+    ]
+  }
+}

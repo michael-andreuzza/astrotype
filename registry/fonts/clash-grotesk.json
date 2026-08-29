@@ -1,0 +1,24 @@
+{
+  "name": "clash-grotesk",
+  "type": "astrotypes:font",
+  "title": "Clash Grotesk",
+  "description": "Clash Grotesk on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Clash Grotesk",
+    "provider": "fontshare",
+    "slug": "clash-grotesk",
+    "variable": "--font-clash-grotesk",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

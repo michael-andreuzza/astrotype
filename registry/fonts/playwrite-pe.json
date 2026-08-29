@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-pe",
+  "type": "astrotypes:font",
+  "title": "Playwrite PE",
+  "description": "Playwrite PE is a handwriting font from Google Fonts offering 4 weights from Thin to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite PE Variable",
+    "provider": "google",
+    "import": "Playwrite_PE",
+    "variable": "--font-playwrite-pe",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "noto-serif-toto",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Toto",
+  "description": "Noto Serif Toto is a serif font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Toto Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Toto",
+    "variable": "--font-noto-serif-toto",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "toto"
+    ]
+  }
+}

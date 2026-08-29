@@ -1,0 +1,29 @@
+{
+  "name": "bitcount-ink",
+  "type": "astrotypes:font",
+  "title": "Bitcount Ink",
+  "description": "Bitcount Ink, a display face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Ink Variable",
+    "provider": "google",
+    "import": "Bitcount_Ink",
+    "variable": "--font-bitcount-ink",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "blinker",
+  "type": "astrotypes:font",
+  "title": "Blinker",
+  "description": "Blinker, a sans-serif face from Google Fonts, ships 8 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Blinker Variable",
+    "provider": "google",
+    "import": "Blinker",
+    "variable": "--font-blinker",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

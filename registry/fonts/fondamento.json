@@ -1,0 +1,21 @@
+{
+  "name": "fondamento",
+  "type": "astrotypes:font",
+  "title": "Fondamento",
+  "description": "Fondamento, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Fondamento Variable",
+    "provider": "google",
+    "import": "Fondamento",
+    "variable": "--font-fondamento",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

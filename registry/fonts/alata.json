@@ -1,0 +1,22 @@
+{
+  "name": "alata",
+  "type": "astrotypes:font",
+  "title": "Alata",
+  "description": "Alata is a sans-serif font from Google Fonts offering a single Regular weight and Vietnamese support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alata Variable",
+    "provider": "google",
+    "import": "Alata",
+    "variable": "--font-alata",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

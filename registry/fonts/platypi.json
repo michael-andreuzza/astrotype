@@ -1,0 +1,27 @@
+{
+  "name": "platypi",
+  "type": "astrotypes:font",
+  "title": "Platypi",
+  "description": "Platypi brings 6 weights from Light to ExtraBold of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Platypi Variable",
+    "provider": "google",
+    "import": "Platypi",
+    "variable": "--font-platypi",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

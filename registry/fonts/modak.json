@@ -1,0 +1,22 @@
+{
+  "name": "modak",
+  "type": "astrotypes:font",
+  "title": "Modak",
+  "description": "Preview Modak, a display font on Google Fonts with a single Regular weight and Devanagari support. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Modak Variable",
+    "provider": "google",
+    "import": "Modak",
+    "variable": "--font-modak",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

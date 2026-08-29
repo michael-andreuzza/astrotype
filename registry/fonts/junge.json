@@ -1,0 +1,20 @@
+{
+  "name": "junge",
+  "type": "astrotypes:font",
+  "title": "Junge",
+  "description": "Junge brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Junge Variable",
+    "provider": "google",
+    "import": "Junge",
+    "variable": "--font-junge",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

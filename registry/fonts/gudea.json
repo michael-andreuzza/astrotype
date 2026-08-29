@@ -1,0 +1,22 @@
+{
+  "name": "gudea",
+  "type": "astrotypes:font",
+  "title": "Gudea",
+  "description": "Preview Gudea, a sans-serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gudea Variable",
+    "provider": "google",
+    "import": "Gudea",
+    "variable": "--font-gudea",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

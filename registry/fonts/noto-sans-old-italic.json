@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-old-italic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old Italic",
+  "description": "Noto Sans Old Italic brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old Italic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_Italic",
+    "variable": "--font-noto-sans-old-italic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-italic"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mochiy-pop-one",
+  "type": "astrotypes:font",
+  "title": "Mochiy Pop One",
+  "description": "Preview Mochiy Pop One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mochiy Pop One Variable",
+    "provider": "google",
+    "import": "Mochiy_Pop_One",
+    "variable": "--font-mochiy-pop-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin"
+    ]
+  }
+}

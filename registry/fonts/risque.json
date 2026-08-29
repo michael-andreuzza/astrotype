@@ -1,0 +1,21 @@
+{
+  "name": "risque",
+  "type": "astrotypes:font",
+  "title": "Risque",
+  "description": "Risque is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Risque Variable",
+    "provider": "google",
+    "import": "Risque",
+    "variable": "--font-risque",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

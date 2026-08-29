@@ -1,0 +1,20 @@
+{
+  "name": "reenie-beanie",
+  "type": "astrotypes:font",
+  "title": "Reenie Beanie",
+  "description": "Reenie Beanie, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Reenie Beanie Variable",
+    "provider": "google",
+    "import": "Reenie_Beanie",
+    "variable": "--font-reenie-beanie",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

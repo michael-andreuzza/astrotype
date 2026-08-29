@@ -1,0 +1,22 @@
+{
+  "name": "rubik-mono-one",
+  "type": "astrotypes:font",
+  "title": "Rubik Mono One",
+  "description": "Rubik Mono One is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rubik Mono One Variable",
+    "provider": "google",
+    "import": "Rubik_Mono_One",
+    "variable": "--font-rubik-mono-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

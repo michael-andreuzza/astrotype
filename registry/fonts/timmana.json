@@ -1,0 +1,21 @@
+{
+  "name": "timmana",
+  "type": "astrotypes:font",
+  "title": "Timmana",
+  "description": "Timmana is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Timmana Variable",
+    "provider": "google",
+    "import": "Timmana",
+    "variable": "--font-timmana",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

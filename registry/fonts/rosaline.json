@@ -1,0 +1,19 @@
+{
+  "name": "rosaline",
+  "type": "astrotypes:font",
+  "title": "Rosaline",
+  "description": "Rosaline on Fontshare (Indian Type Foundry).",
+  "category": "Script",
+  "font": {
+    "family": "Rosaline",
+    "provider": "fontshare",
+    "slug": "rosaline",
+    "variable": "--font-rosaline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

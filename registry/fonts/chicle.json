@@ -1,0 +1,21 @@
+{
+  "name": "chicle",
+  "type": "astrotypes:font",
+  "title": "Chicle",
+  "description": "Chicle is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Chicle Variable",
+    "provider": "google",
+    "import": "Chicle",
+    "variable": "--font-chicle",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

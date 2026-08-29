@@ -1,0 +1,25 @@
+{
+  "name": "kaisei-opti",
+  "type": "astrotypes:font",
+  "title": "Kaisei Opti",
+  "description": "Kaisei Opti brings 3 weights from Regular to Bold of serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Kaisei Opti Variable",
+    "provider": "google",
+    "import": "Kaisei_Opti",
+    "variable": "--font-kaisei-opti",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-de-la-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite DE LA Guides",
+  "description": "Playwrite DE LA Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DE LA Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_DE_LA_Guides",
+    "variable": "--font-playwrite-de-la-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

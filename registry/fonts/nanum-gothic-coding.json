@@ -1,0 +1,22 @@
+{
+  "name": "nanum-gothic-coding",
+  "type": "astrotypes:font",
+  "title": "Nanum Gothic Coding",
+  "description": "Nanum Gothic Coding, a handwriting face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Nanum Gothic Coding Variable",
+    "provider": "google",
+    "import": "Nanum_Gothic_Coding",
+    "variable": "--font-nanum-gothic-coding",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

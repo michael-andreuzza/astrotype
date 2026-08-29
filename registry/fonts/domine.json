@@ -1,0 +1,24 @@
+{
+  "name": "domine",
+  "type": "astrotypes:font",
+  "title": "Domine",
+  "description": "A serif typeface on Google Fonts, Domine ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Domine Variable",
+    "provider": "google",
+    "import": "Domine",
+    "variable": "--font-domine",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

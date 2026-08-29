@@ -1,0 +1,22 @@
+{
+  "name": "konkhmer-sleokchher",
+  "type": "astrotypes:font",
+  "title": "Konkhmer Sleokchher",
+  "description": "A display typeface on Google Fonts, Konkhmer Sleokchher ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Konkhmer Sleokchher Variable",
+    "provider": "google",
+    "import": "Konkhmer_Sleokchher",
+    "variable": "--font-konkhmer-sleokchher",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

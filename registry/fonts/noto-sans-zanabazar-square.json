@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-zanabazar-square",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Zanabazar Square",
+  "description": "Noto Sans Zanabazar Square, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Zanabazar Square Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Zanabazar_Square",
+    "variable": "--font-noto-sans-zanabazar-square",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "zanabazar-square"
+    ]
+  }
+}

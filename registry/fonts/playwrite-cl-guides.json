@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-cl-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite CL Guides",
+  "description": "Playwrite CL Guides, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CL Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_CL_Guides",
+    "variable": "--font-playwrite-cl-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

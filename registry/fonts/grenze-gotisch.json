@@ -1,0 +1,30 @@
+{
+  "name": "grenze-gotisch",
+  "type": "astrotypes:font",
+  "title": "Grenze Gotisch",
+  "description": "Grenze Gotisch brings 9 weights from Thin to Black of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Grenze Gotisch Variable",
+    "provider": "google",
+    "import": "Grenze_Gotisch",
+    "variable": "--font-grenze-gotisch",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

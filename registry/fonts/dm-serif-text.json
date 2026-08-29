@@ -1,0 +1,21 @@
+{
+  "name": "dm-serif-text",
+  "type": "astrotypes:font",
+  "title": "DM Serif Text",
+  "description": "DM Serif Text is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "DM Serif Text Variable",
+    "provider": "google",
+    "import": "DM_Serif_Text",
+    "variable": "--font-dm-serif-text",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

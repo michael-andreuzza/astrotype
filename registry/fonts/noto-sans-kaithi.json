@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-kaithi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Kaithi",
+  "description": "Noto Sans Kaithi is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Kaithi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Kaithi",
+    "variable": "--font-noto-sans-kaithi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kaithi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

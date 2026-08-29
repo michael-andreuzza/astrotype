@@ -1,0 +1,21 @@
+{
+  "name": "original-surfer",
+  "type": "astrotypes:font",
+  "title": "Original Surfer",
+  "description": "Original Surfer is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Original Surfer Variable",
+    "provider": "google",
+    "import": "Original_Surfer",
+    "variable": "--font-original-surfer",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

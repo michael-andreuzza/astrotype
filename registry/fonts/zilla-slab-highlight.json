@@ -1,0 +1,22 @@
+{
+  "name": "zilla-slab-highlight",
+  "type": "astrotypes:font",
+  "title": "Zilla Slab Highlight",
+  "description": "A serif typeface on Google Fonts, Zilla Slab Highlight ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Zilla Slab Highlight Variable",
+    "provider": "google",
+    "import": "Zilla_Slab_Highlight",
+    "variable": "--font-zilla-slab-highlight",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

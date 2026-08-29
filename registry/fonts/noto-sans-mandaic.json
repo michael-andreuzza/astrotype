@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-mandaic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Mandaic",
+  "description": "Preview Noto Sans Mandaic, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Mandaic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Mandaic",
+    "variable": "--font-noto-sans-mandaic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "mandaic"
+    ]
+  }
+}

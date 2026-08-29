@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-au-qld-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU QLD Guides",
+  "description": "Preview Playwrite AU QLD Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU QLD Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_QLD_Guides",
+    "variable": "--font-playwrite-au-qld-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

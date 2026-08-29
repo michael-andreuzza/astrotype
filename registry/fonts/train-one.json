@@ -1,0 +1,23 @@
+{
+  "name": "train-one",
+  "type": "astrotypes:font",
+  "title": "Train One",
+  "description": "Train One, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Train One Variable",
+    "provider": "google",
+    "import": "Train_One",
+    "variable": "--font-train-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

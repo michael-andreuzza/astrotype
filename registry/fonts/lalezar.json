@@ -1,0 +1,23 @@
+{
+  "name": "lalezar",
+  "type": "astrotypes:font",
+  "title": "Lalezar",
+  "description": "Lalezar is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Lalezar Variable",
+    "provider": "google",
+    "import": "Lalezar",
+    "variable": "--font-lalezar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "fauna-one",
+  "type": "astrotypes:font",
+  "title": "Fauna One",
+  "description": "Preview Fauna One, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Fauna One Variable",
+    "provider": "google",
+    "import": "Fauna_One",
+    "variable": "--font-fauna-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

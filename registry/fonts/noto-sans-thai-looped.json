@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-thai-looped",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Thai Looped",
+  "description": "Noto Sans Thai Looped is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Thai Looped Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Thai_Looped",
+    "variable": "--font-noto-sans-thai-looped",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai"
+    ]
+  }
+}

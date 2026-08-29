@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-caucasian-albanian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Caucasian Albanian",
+  "description": "Preview Noto Sans Caucasian Albanian, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Caucasian Albanian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Caucasian_Albanian",
+    "variable": "--font-noto-sans-caucasian-albanian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "caucasian-albanian",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

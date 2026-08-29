@@ -1,0 +1,30 @@
+{
+  "name": "encode-sans-expanded",
+  "type": "astrotypes:font",
+  "title": "Encode Sans Expanded",
+  "description": "Preview Encode Sans Expanded, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Encode Sans Expanded Variable",
+    "provider": "google",
+    "import": "Encode_Sans_Expanded",
+    "variable": "--font-encode-sans-expanded",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

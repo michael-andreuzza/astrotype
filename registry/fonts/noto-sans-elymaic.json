@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-elymaic",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Elymaic",
+  "description": "Noto Sans Elymaic is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Elymaic Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Elymaic",
+    "variable": "--font-noto-sans-elymaic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "elymaic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

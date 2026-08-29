@@ -1,0 +1,21 @@
+{
+  "name": "black-and-white-picture",
+  "type": "astrotypes:font",
+  "title": "Black And White Picture",
+  "description": "Black And White Picture is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Black And White Picture Variable",
+    "provider": "google",
+    "import": "Black_And_White_Picture",
+    "variable": "--font-black-and-white-picture",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

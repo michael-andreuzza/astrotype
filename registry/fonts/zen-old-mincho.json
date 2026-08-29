@@ -1,0 +1,28 @@
+{
+  "name": "zen-old-mincho",
+  "type": "astrotypes:font",
+  "title": "Zen Old Mincho",
+  "description": "A serif typeface on Google Fonts, Zen Old Mincho ships 5 weights from Regular to Black. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Zen Old Mincho Variable",
+    "provider": "google",
+    "import": "Zen_Old_Mincho",
+    "variable": "--font-zen-old-mincho",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

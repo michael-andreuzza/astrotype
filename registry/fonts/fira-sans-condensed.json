@@ -1,0 +1,34 @@
+{
+  "name": "fira-sans-condensed",
+  "type": "astrotypes:font",
+  "title": "Fira Sans Condensed",
+  "description": "Fira Sans Condensed is a sans-serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Fira Sans Condensed Variable",
+    "provider": "google",
+    "import": "Fira_Sans_Condensed",
+    "variable": "--font-fira-sans-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

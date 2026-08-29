@@ -1,0 +1,24 @@
+{
+  "name": "hina-mincho",
+  "type": "astrotypes:font",
+  "title": "Hina Mincho",
+  "description": "Hina Mincho is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Hina Mincho Variable",
+    "provider": "google",
+    "import": "Hina_Mincho",
+    "variable": "--font-hina-mincho",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

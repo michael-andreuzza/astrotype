@@ -1,0 +1,23 @@
+{
+  "name": "yuji-boku",
+  "type": "astrotypes:font",
+  "title": "Yuji Boku",
+  "description": "Yuji Boku, a serif face from Google Fonts, ships a single Regular weight and Cyrillic support. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Yuji Boku Variable",
+    "provider": "google",
+    "import": "Yuji_Boku",
+    "variable": "--font-yuji-boku",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

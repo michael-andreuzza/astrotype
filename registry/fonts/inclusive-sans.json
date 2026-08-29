@@ -1,0 +1,26 @@
+{
+  "name": "inclusive-sans",
+  "type": "astrotypes:font",
+  "title": "Inclusive Sans",
+  "description": "Inclusive Sans is a sans-serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Inclusive Sans Variable",
+    "provider": "google",
+    "import": "Inclusive_Sans",
+    "variable": "--font-inclusive-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

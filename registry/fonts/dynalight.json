@@ -1,0 +1,21 @@
+{
+  "name": "dynalight",
+  "type": "astrotypes:font",
+  "title": "Dynalight",
+  "description": "Dynalight is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Dynalight Variable",
+    "provider": "google",
+    "import": "Dynalight",
+    "variable": "--font-dynalight",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

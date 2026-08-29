@@ -1,0 +1,21 @@
+{
+  "name": "croissant-one",
+  "type": "astrotypes:font",
+  "title": "Croissant One",
+  "description": "Croissant One, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Croissant One Variable",
+    "provider": "google",
+    "import": "Croissant_One",
+    "variable": "--font-croissant-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

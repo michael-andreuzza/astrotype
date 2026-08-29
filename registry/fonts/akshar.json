@@ -1,0 +1,26 @@
+{
+  "name": "akshar",
+  "type": "astrotypes:font",
+  "title": "Akshar",
+  "description": "Akshar is a sans-serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Akshar Variable",
+    "provider": "google",
+    "import": "Akshar",
+    "variable": "--font-akshar",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

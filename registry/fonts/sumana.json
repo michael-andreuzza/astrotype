@@ -1,0 +1,23 @@
+{
+  "name": "sumana",
+  "type": "astrotypes:font",
+  "title": "Sumana",
+  "description": "Sumana, a serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Sumana Variable",
+    "provider": "google",
+    "import": "Sumana",
+    "variable": "--font-sumana",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

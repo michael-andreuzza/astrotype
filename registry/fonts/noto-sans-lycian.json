@@ -1,0 +1,20 @@
+{
+  "name": "noto-sans-lycian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Lycian",
+  "description": "Noto Sans Lycian is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Lycian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Lycian",
+    "variable": "--font-noto-sans-lycian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "lycian"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "idiqlat",
+  "type": "astrotypes:font",
+  "title": "Idiqlat",
+  "description": "Preview Idiqlat, a serif font on Google Fonts with 3 weights from ExtraLight to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Idiqlat Variable",
+    "provider": "google",
+    "import": "Idiqlat",
+    "variable": "--font-idiqlat",
+    "weight": [
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "syriac"
+    ]
+  }
+}

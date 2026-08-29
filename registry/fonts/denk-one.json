@@ -1,0 +1,23 @@
+{
+  "name": "denk-one",
+  "type": "astrotypes:font",
+  "title": "Denk One",
+  "description": "Denk One brings a single Regular weight of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Denk One Variable",
+    "provider": "google",
+    "import": "Denk_One",
+    "variable": "--font-denk-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "iosevka-charon-mono",
+  "type": "astrotypes:font",
+  "title": "Iosevka Charon Mono",
+  "description": "Iosevka Charon Mono is a monospace typeface on Google Fonts with 4 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Iosevka Charon Mono Variable",
+    "provider": "google",
+    "import": "Iosevka_Charon_Mono",
+    "variable": "--font-iosevka-charon-mono",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "armenian",
+      "braille",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "symbols2",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "liu-jian-mao-cao",
+  "type": "astrotypes:font",
+  "title": "Liu Jian Mao Cao",
+  "description": "Liu Jian Mao Cao is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Liu Jian Mao Cao Variable",
+    "provider": "google",
+    "import": "Liu_Jian_Mao_Cao",
+    "variable": "--font-liu-jian-mao-cao",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

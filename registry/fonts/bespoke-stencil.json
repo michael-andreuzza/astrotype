@@ -1,0 +1,23 @@
+{
+  "name": "bespoke-stencil",
+  "type": "astrotypes:font",
+  "title": "Bespoke Stencil",
+  "description": "Bespoke Stencil on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bespoke Stencil",
+    "provider": "fontshare",
+    "slug": "bespoke-stencil",
+    "variable": "--font-bespoke-stencil",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

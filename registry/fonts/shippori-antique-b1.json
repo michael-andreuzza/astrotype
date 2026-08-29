@@ -1,0 +1,22 @@
+{
+  "name": "shippori-antique-b1",
+  "type": "astrotypes:font",
+  "title": "Shippori Antique B1",
+  "description": "Shippori Antique B1 is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Shippori Antique B1 Variable",
+    "provider": "google",
+    "import": "Shippori_Antique_B1",
+    "variable": "--font-shippori-antique-b1",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

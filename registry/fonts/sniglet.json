@@ -1,0 +1,22 @@
+{
+  "name": "sniglet",
+  "type": "astrotypes:font",
+  "title": "Sniglet",
+  "description": "Preview Sniglet, a display font on Google Fonts with 2 weights from Regular to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Sniglet Variable",
+    "provider": "google",
+    "import": "Sniglet",
+    "variable": "--font-sniglet",
+    "weight": [
+      "400",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

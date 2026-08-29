@@ -1,0 +1,22 @@
+{
+  "name": "tiro-kannada",
+  "type": "astrotypes:font",
+  "title": "Tiro Kannada",
+  "description": "Tiro Kannada is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Kannada Variable",
+    "provider": "google",
+    "import": "Tiro_Kannada",
+    "variable": "--font-tiro-kannada",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

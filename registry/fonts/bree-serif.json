@@ -1,0 +1,21 @@
+{
+  "name": "bree-serif",
+  "type": "astrotypes:font",
+  "title": "Bree Serif",
+  "description": "A serif typeface on Google Fonts, Bree Serif ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Bree Serif Variable",
+    "provider": "google",
+    "import": "Bree_Serif",
+    "variable": "--font-bree-serif",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

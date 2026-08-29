@@ -1,0 +1,26 @@
+{
+  "name": "crimson-pro-fontshare",
+  "type": "astrotypes:font",
+  "title": "Crimson Pro",
+  "description": "Crimson Pro on Fontshare.",
+  "category": "Serif",
+  "font": {
+    "family": "Crimson Pro",
+    "provider": "fontshare",
+    "slug": "crimson-pro",
+    "variable": "--font-crimson-pro-fontshare",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

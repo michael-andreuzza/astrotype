@@ -1,0 +1,22 @@
+{
+  "name": "grechen-fuemen",
+  "type": "astrotypes:font",
+  "title": "Grechen Fuemen",
+  "description": "Grechen Fuemen brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Grechen Fuemen Variable",
+    "provider": "google",
+    "import": "Grechen_Fuemen",
+    "variable": "--font-grechen-fuemen",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

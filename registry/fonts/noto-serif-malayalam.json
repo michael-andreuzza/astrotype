@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-malayalam",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Malayalam",
+  "description": "Preview Noto Serif Malayalam, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Malayalam Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Malayalam",
+    "variable": "--font-noto-serif-malayalam",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam"
+    ]
+  }
+}

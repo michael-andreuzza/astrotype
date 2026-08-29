@@ -1,0 +1,23 @@
+{
+  "name": "chonburi",
+  "type": "astrotypes:font",
+  "title": "Chonburi",
+  "description": "A display typeface on Google Fonts, Chonburi ships a single Regular weight and Thai and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Chonburi Variable",
+    "provider": "google",
+    "import": "Chonburi",
+    "variable": "--font-chonburi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

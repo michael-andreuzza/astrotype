@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-be-vlg-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite BE VLG Guides",
+  "description": "Playwrite BE VLG Guides, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite BE VLG Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_BE_VLG_Guides",
+    "variable": "--font-playwrite-be-vlg-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

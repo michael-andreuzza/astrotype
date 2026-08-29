@@ -1,0 +1,21 @@
+{
+  "name": "ruluko",
+  "type": "astrotypes:font",
+  "title": "Ruluko",
+  "description": "Preview Ruluko, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ruluko Variable",
+    "provider": "google",
+    "import": "Ruluko",
+    "variable": "--font-ruluko",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

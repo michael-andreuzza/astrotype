@@ -1,0 +1,26 @@
+{
+  "name": "sora-fontshare",
+  "type": "astrotypes:font",
+  "title": "Sora",
+  "description": "Sora on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sora",
+    "provider": "fontshare",
+    "slug": "sora",
+    "variable": "--font-sora-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

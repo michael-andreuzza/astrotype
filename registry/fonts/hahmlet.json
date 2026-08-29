@@ -1,0 +1,31 @@
+{
+  "name": "hahmlet",
+  "type": "astrotypes:font",
+  "title": "Hahmlet",
+  "description": "Hahmlet brings 9 weights from Thin to Black of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Hahmlet Variable",
+    "provider": "google",
+    "import": "Hahmlet",
+    "variable": "--font-hahmlet",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

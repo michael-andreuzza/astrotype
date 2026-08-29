@@ -1,0 +1,24 @@
+{
+  "name": "rubik-maze",
+  "type": "astrotypes:font",
+  "title": "Rubik Maze",
+  "description": "Rubik Maze, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Maze Variable",
+    "provider": "google",
+    "import": "Rubik_Maze",
+    "variable": "--font-rubik-maze",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

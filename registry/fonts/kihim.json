@@ -1,0 +1,19 @@
+{
+  "name": "kihim",
+  "type": "astrotypes:font",
+  "title": "Kihim",
+  "description": "Kihim on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Kihim",
+    "provider": "fontshare",
+    "slug": "kihim",
+    "variable": "--font-kihim",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

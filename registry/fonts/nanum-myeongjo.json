@@ -1,0 +1,23 @@
+{
+  "name": "nanum-myeongjo",
+  "type": "astrotypes:font",
+  "title": "Nanum Myeongjo",
+  "description": "A serif typeface on Google Fonts, Nanum Myeongjo ships 3 weights from Regular to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Nanum Myeongjo Variable",
+    "provider": "google",
+    "import": "Nanum_Myeongjo",
+    "variable": "--font-nanum-myeongjo",
+    "weight": [
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

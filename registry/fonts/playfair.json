@@ -1,0 +1,30 @@
+{
+  "name": "playfair",
+  "type": "astrotypes:font",
+  "title": "Playfair",
+  "description": "Preview Playfair, a serif font on Google Fonts with 7 weights from Light to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Playfair Variable",
+    "provider": "google",
+    "import": "Playfair",
+    "variable": "--font-playfair",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

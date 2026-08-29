@@ -1,0 +1,21 @@
+{
+  "name": "esteban",
+  "type": "astrotypes:font",
+  "title": "Esteban",
+  "description": "A serif typeface on Google Fonts, Esteban ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Esteban Variable",
+    "provider": "google",
+    "import": "Esteban",
+    "variable": "--font-esteban",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

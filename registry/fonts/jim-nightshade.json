@@ -1,0 +1,21 @@
+{
+  "name": "jim-nightshade",
+  "type": "astrotypes:font",
+  "title": "Jim Nightshade",
+  "description": "A handwriting typeface on Google Fonts, Jim Nightshade ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Jim Nightshade Variable",
+    "provider": "google",
+    "import": "Jim_Nightshade",
+    "variable": "--font-jim-nightshade",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

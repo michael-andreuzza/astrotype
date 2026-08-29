@@ -1,0 +1,24 @@
+{
+  "name": "edu-nsw-act-cursive",
+  "type": "astrotypes:font",
+  "title": "Edu NSW ACT Cursive",
+  "description": "Preview Edu NSW ACT Cursive, a handwriting font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu NSW ACT Cursive Variable",
+    "provider": "google",
+    "import": "Edu_NSW_ACT_Cursive",
+    "variable": "--font-edu-nsw-act-cursive",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

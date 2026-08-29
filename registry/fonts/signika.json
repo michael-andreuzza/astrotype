@@ -1,0 +1,26 @@
+{
+  "name": "signika",
+  "type": "astrotypes:font",
+  "title": "Signika",
+  "description": "A sans-serif typeface on Google Fonts, Signika ships 5 weights from Light to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Signika Variable",
+    "provider": "google",
+    "import": "Signika",
+    "variable": "--font-signika",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

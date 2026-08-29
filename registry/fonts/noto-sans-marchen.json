@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-marchen",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Marchen",
+  "description": "Noto Sans Marchen brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Marchen Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Marchen",
+    "variable": "--font-noto-sans-marchen",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "marchen"
+    ]
+  }
+}

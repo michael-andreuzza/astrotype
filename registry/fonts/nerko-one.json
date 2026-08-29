@@ -1,0 +1,21 @@
+{
+  "name": "nerko-one",
+  "type": "astrotypes:font",
+  "title": "Nerko One",
+  "description": "Preview Nerko One, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Nerko One Variable",
+    "provider": "google",
+    "import": "Nerko_One",
+    "variable": "--font-nerko-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

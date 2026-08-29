@@ -1,0 +1,25 @@
+{
+  "name": "familjen-grotesk",
+  "type": "astrotypes:font",
+  "title": "Familjen Grotesk",
+  "description": "Preview Familjen Grotesk, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Familjen Grotesk Variable",
+    "provider": "google",
+    "import": "Familjen_Grotesk",
+    "variable": "--font-familjen-grotesk",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

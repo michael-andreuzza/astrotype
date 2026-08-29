@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-nko-unjoined",
+  "type": "astrotypes:font",
+  "title": "Noto Sans NKo Unjoined",
+  "description": "Preview Noto Sans NKo Unjoined, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans NKo Unjoined Variable",
+    "provider": "google",
+    "import": "Noto_Sans_NKo_Unjoined",
+    "variable": "--font-noto-sans-nko-unjoined",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nko"
+    ]
+  }
+}

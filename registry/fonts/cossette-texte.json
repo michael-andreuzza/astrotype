@@ -1,0 +1,22 @@
+{
+  "name": "cossette-texte",
+  "type": "astrotypes:font",
+  "title": "Cossette Texte",
+  "description": "Cossette Texte, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cossette Texte Variable",
+    "provider": "google",
+    "import": "Cossette_Texte",
+    "variable": "--font-cossette-texte",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

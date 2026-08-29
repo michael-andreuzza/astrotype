@@ -1,0 +1,36 @@
+{
+  "name": "handjet",
+  "type": "astrotypes:font",
+  "title": "Handjet",
+  "description": "A display typeface on Google Fonts, Handjet ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Handjet Variable",
+    "provider": "google",
+    "import": "Handjet",
+    "variable": "--font-handjet",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

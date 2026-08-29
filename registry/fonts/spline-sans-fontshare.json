@@ -1,0 +1,23 @@
+{
+  "name": "spline-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Spline Sans",
+  "description": "Spline Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Spline Sans",
+    "provider": "fontshare",
+    "slug": "spline-sans",
+    "variable": "--font-spline-sans-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

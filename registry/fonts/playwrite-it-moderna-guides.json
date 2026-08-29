@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-it-moderna-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite IT Moderna Guides",
+  "description": "Preview Playwrite IT Moderna Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite IT Moderna Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_IT_Moderna_Guides",
+    "variable": "--font-playwrite-it-moderna-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

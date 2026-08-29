@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-mx",
+  "type": "astrotypes:font",
+  "title": "Playwrite MX",
+  "description": "Playwrite MX brings 4 weights from Thin to Regular of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite MX Variable",
+    "provider": "google",
+    "import": "Playwrite_MX",
+    "variable": "--font-playwrite-mx",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

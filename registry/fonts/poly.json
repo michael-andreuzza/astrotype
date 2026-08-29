@@ -1,0 +1,21 @@
+{
+  "name": "poly",
+  "type": "astrotypes:font",
+  "title": "Poly",
+  "description": "Preview Poly, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Poly Variable",
+    "provider": "google",
+    "import": "Poly",
+    "variable": "--font-poly",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

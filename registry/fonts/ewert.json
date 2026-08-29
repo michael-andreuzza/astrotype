@@ -1,0 +1,21 @@
+{
+  "name": "ewert",
+  "type": "astrotypes:font",
+  "title": "Ewert",
+  "description": "Ewert is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Ewert Variable",
+    "provider": "google",
+    "import": "Ewert",
+    "variable": "--font-ewert",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

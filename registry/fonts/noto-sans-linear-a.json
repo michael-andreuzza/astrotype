@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-linear-a",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Linear A",
+  "description": "Preview Noto Sans Linear A, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Linear A Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Linear_A",
+    "variable": "--font-noto-sans-linear-a",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "linear-a"
+    ]
+  }
+}

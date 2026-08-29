@@ -1,0 +1,24 @@
+{
+  "name": "rubik-distressed",
+  "type": "astrotypes:font",
+  "title": "Rubik Distressed",
+  "description": "Rubik Distressed is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Distressed Variable",
+    "provider": "google",
+    "import": "Rubik_Distressed",
+    "variable": "--font-rubik-distressed",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

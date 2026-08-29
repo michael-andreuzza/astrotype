@@ -1,0 +1,21 @@
+{
+  "name": "tauri",
+  "type": "astrotypes:font",
+  "title": "Tauri",
+  "description": "Tauri brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tauri Variable",
+    "provider": "google",
+    "import": "Tauri",
+    "variable": "--font-tauri",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

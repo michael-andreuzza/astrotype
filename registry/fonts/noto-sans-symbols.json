@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-symbols",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Symbols",
+  "description": "Noto Sans Symbols is a sans-serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Symbols Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Symbols",
+    "variable": "--font-noto-sans-symbols",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "symbols"
+    ]
+  }
+}

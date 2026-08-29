@@ -1,0 +1,22 @@
+{
+  "name": "oleo-script",
+  "type": "astrotypes:font",
+  "title": "Oleo Script",
+  "description": "Oleo Script, a display face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Oleo Script Variable",
+    "provider": "google",
+    "import": "Oleo_Script",
+    "variable": "--font-oleo-script",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

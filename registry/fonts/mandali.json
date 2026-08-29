@@ -1,0 +1,21 @@
+{
+  "name": "mandali",
+  "type": "astrotypes:font",
+  "title": "Mandali",
+  "description": "A sans-serif typeface on Google Fonts, Mandali ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mandali Variable",
+    "provider": "google",
+    "import": "Mandali",
+    "variable": "--font-mandali",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

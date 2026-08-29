@@ -1,0 +1,21 @@
+{
+  "name": "jersey-10-charted",
+  "type": "astrotypes:font",
+  "title": "Jersey 10 Charted",
+  "description": "A display typeface on Google Fonts, Jersey 10 Charted ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 10 Charted Variable",
+    "provider": "google",
+    "import": "Jersey_10_Charted",
+    "variable": "--font-jersey-10-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

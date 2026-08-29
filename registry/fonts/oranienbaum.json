@@ -1,0 +1,23 @@
+{
+  "name": "oranienbaum",
+  "type": "astrotypes:font",
+  "title": "Oranienbaum",
+  "description": "Oranienbaum, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Oranienbaum Variable",
+    "provider": "google",
+    "import": "Oranienbaum",
+    "variable": "--font-oranienbaum",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

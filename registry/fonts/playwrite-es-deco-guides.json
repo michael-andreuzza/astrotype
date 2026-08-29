@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-es-deco-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite ES Deco Guides",
+  "description": "Playwrite ES Deco Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ES Deco Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_ES_Deco_Guides",
+    "variable": "--font-playwrite-es-deco-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

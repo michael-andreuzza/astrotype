@@ -1,0 +1,27 @@
+{
+  "name": "radio-canada",
+  "type": "astrotypes:font",
+  "title": "Radio Canada",
+  "description": "A sans-serif typeface on Google Fonts, Radio Canada ships 5 weights from Light to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Radio Canada Variable",
+    "provider": "google",
+    "import": "Radio_Canada",
+    "variable": "--font-radio-canada",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "canadian-aboriginal",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

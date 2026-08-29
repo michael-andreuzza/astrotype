@@ -1,0 +1,22 @@
+{
+  "name": "alkalami",
+  "type": "astrotypes:font",
+  "title": "Alkalami",
+  "description": "A serif typeface on Google Fonts, Alkalami ships a single Regular weight and Arabic support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Alkalami Variable",
+    "provider": "google",
+    "import": "Alkalami",
+    "variable": "--font-alkalami",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

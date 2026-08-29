@@ -1,0 +1,21 @@
+{
+  "name": "stardos-stencil",
+  "type": "astrotypes:font",
+  "title": "Stardos Stencil",
+  "description": "Stardos Stencil is a display font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Stardos Stencil Variable",
+    "provider": "google",
+    "import": "Stardos_Stencil",
+    "variable": "--font-stardos-stencil",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

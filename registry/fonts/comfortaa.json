@@ -1,0 +1,29 @@
+{
+  "name": "comfortaa",
+  "type": "astrotypes:font",
+  "title": "Comfortaa",
+  "description": "A display typeface on Google Fonts, Comfortaa ships 5 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Comfortaa Variable",
+    "provider": "google",
+    "import": "Comfortaa",
+    "variable": "--font-comfortaa",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

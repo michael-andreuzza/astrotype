@@ -1,0 +1,23 @@
+{
+  "name": "edu-nsw-act-foundation",
+  "type": "astrotypes:font",
+  "title": "Edu NSW ACT Foundation",
+  "description": "Preview Edu NSW ACT Foundation, a handwriting font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu NSW ACT Foundation Variable",
+    "provider": "google",
+    "import": "Edu_NSW_ACT_Foundation",
+    "variable": "--font-edu-nsw-act-foundation",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

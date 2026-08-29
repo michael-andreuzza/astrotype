@@ -1,0 +1,32 @@
+{
+  "name": "noto-kufi-arabic",
+  "type": "astrotypes:font",
+  "title": "Noto Kufi Arabic",
+  "description": "Noto Kufi Arabic, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Kufi Arabic Variable",
+    "provider": "google",
+    "import": "Noto_Kufi_Arabic",
+    "variable": "--font-noto-kufi-arabic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

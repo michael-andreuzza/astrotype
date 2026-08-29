@@ -1,0 +1,29 @@
+{
+  "name": "datatype",
+  "type": "astrotypes:font",
+  "title": "Datatype",
+  "description": "A monospace typeface on Google Fonts, Datatype ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Monospace",
+  "font": {
+    "family": "Datatype Variable",
+    "provider": "google",
+    "import": "Datatype",
+    "variable": "--font-datatype",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

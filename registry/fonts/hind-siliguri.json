@@ -1,0 +1,26 @@
+{
+  "name": "hind-siliguri",
+  "type": "astrotypes:font",
+  "title": "Hind Siliguri",
+  "description": "Hind Siliguri is a sans-serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hind Siliguri Variable",
+    "provider": "google",
+    "import": "Hind_Siliguri",
+    "variable": "--font-hind-siliguri",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

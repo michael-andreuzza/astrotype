@@ -1,0 +1,21 @@
+{
+  "name": "sorts-mill-goudy",
+  "type": "astrotypes:font",
+  "title": "Sorts Mill Goudy",
+  "description": "Sorts Mill Goudy, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Sorts Mill Goudy Variable",
+    "provider": "google",
+    "import": "Sorts_Mill_Goudy",
+    "variable": "--font-sorts-mill-goudy",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-khudawadi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Khudawadi",
+  "description": "Noto Sans Khudawadi is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Khudawadi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Khudawadi",
+    "variable": "--font-noto-sans-khudawadi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khudawadi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

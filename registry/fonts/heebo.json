@@ -1,0 +1,32 @@
+{
+  "name": "heebo",
+  "type": "astrotypes:font",
+  "title": "Heebo",
+  "description": "Heebo is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Heebo Variable",
+    "provider": "google",
+    "import": "Heebo",
+    "variable": "--font-heebo",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

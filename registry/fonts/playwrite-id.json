@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-id",
+  "type": "astrotypes:font",
+  "title": "Playwrite ID",
+  "description": "Playwrite ID brings 4 weights from Thin to Regular of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ID Variable",
+    "provider": "google",
+    "import": "Playwrite_ID",
+    "variable": "--font-playwrite-id",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

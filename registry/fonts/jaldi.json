@@ -1,0 +1,23 @@
+{
+  "name": "jaldi",
+  "type": "astrotypes:font",
+  "title": "Jaldi",
+  "description": "Jaldi is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Jaldi Variable",
+    "provider": "google",
+    "import": "Jaldi",
+    "variable": "--font-jaldi",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "zain",
+  "type": "astrotypes:font",
+  "title": "Zain",
+  "description": "Preview Zain, a sans-serif font on Google Fonts with 6 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Zain Variable",
+    "provider": "google",
+    "import": "Zain",
+    "variable": "--font-zain",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "coiny",
+  "type": "astrotypes:font",
+  "title": "Coiny",
+  "description": "Coiny is a display typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Coiny Variable",
+    "provider": "google",
+    "import": "Coiny",
+    "variable": "--font-coiny",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil",
+      "vietnamese"
+    ]
+  }
+}

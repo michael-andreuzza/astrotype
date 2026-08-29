@@ -1,0 +1,25 @@
+{
+  "name": "chathura",
+  "type": "astrotypes:font",
+  "title": "Chathura",
+  "description": "Chathura is a sans-serif typeface on Google Fonts with 5 weights from Thin to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Chathura Variable",
+    "provider": "google",
+    "import": "Chathura",
+    "variable": "--font-chathura",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

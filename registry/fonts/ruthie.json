@@ -1,0 +1,22 @@
+{
+  "name": "ruthie",
+  "type": "astrotypes:font",
+  "title": "Ruthie",
+  "description": "Ruthie, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Ruthie Variable",
+    "provider": "google",
+    "import": "Ruthie",
+    "variable": "--font-ruthie",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

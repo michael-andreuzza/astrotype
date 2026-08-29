@@ -1,0 +1,30 @@
+{
+  "name": "encode-sans-condensed",
+  "type": "astrotypes:font",
+  "title": "Encode Sans Condensed",
+  "description": "Preview Encode Sans Condensed, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Encode Sans Condensed Variable",
+    "provider": "google",
+    "import": "Encode_Sans_Condensed",
+    "variable": "--font-encode-sans-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

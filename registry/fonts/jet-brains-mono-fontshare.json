@@ -1,0 +1,24 @@
+{
+  "name": "jet-brains-mono-fontshare",
+  "type": "astrotypes:font",
+  "title": "JetBrains Mono",
+  "description": "JetBrains Mono on Fontshare.",
+  "category": "Monospace",
+  "font": {
+    "family": "JetBrains Mono",
+    "provider": "fontshare",
+    "slug": "jet-brains-mono",
+    "variable": "--font-jet-brains-mono-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": ["latin"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-au-qld",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU QLD",
+  "description": "Playwrite AU QLD is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU QLD Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_QLD",
+    "variable": "--font-playwrite-au-qld",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "londrina-shadow",
+  "type": "astrotypes:font",
+  "title": "Londrina Shadow",
+  "description": "A display typeface on Google Fonts, Londrina Shadow ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Londrina Shadow Variable",
+    "provider": "google",
+    "import": "Londrina_Shadow",
+    "variable": "--font-londrina-shadow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

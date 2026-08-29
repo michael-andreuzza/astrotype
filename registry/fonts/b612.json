@@ -1,0 +1,21 @@
+{
+  "name": "b612",
+  "type": "astrotypes:font",
+  "title": "B612",
+  "description": "B612 is a sans-serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "B612 Variable",
+    "provider": "google",
+    "import": "B612",
+    "variable": "--font-b612",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "alegreya-sc",
+  "type": "astrotypes:font",
+  "title": "Alegreya SC",
+  "description": "Alegreya SC brings 5 weights from Regular to Black of serif character from Google Fonts, plus Cyrillic, Greek, and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Alegreya SC Variable",
+    "provider": "google",
+    "import": "Alegreya_SC",
+    "variable": "--font-alegreya-sc",
+    "weight": [
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

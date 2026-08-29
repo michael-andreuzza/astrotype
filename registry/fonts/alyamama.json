@@ -1,0 +1,29 @@
+{
+  "name": "alyamama",
+  "type": "astrotypes:font",
+  "title": "Alyamama",
+  "description": "Alyamama is a serif font from Google Fonts offering 7 weights from Light to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Alyamama Variable",
+    "provider": "google",
+    "import": "Alyamama",
+    "variable": "--font-alyamama",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

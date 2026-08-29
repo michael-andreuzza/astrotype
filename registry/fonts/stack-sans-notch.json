@@ -1,0 +1,26 @@
+{
+  "name": "stack-sans-notch",
+  "type": "astrotypes:font",
+  "title": "Stack Sans Notch",
+  "description": "Stack Sans Notch, a sans-serif face from Google Fonts, ships 6 weights from ExtraLight to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Stack Sans Notch Variable",
+    "provider": "google",
+    "import": "Stack_Sans_Notch",
+    "variable": "--font-stack-sans-notch",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

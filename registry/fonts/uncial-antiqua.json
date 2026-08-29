@@ -1,0 +1,21 @@
+{
+  "name": "uncial-antiqua",
+  "type": "astrotypes:font",
+  "title": "Uncial Antiqua",
+  "description": "A display typeface on Google Fonts, Uncial Antiqua ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Uncial Antiqua Variable",
+    "provider": "google",
+    "import": "Uncial_Antiqua",
+    "variable": "--font-uncial-antiqua",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

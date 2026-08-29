@@ -1,0 +1,21 @@
+{
+  "name": "hanalei-fill",
+  "type": "astrotypes:font",
+  "title": "Hanalei Fill",
+  "description": "Hanalei Fill is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Hanalei Fill Variable",
+    "provider": "google",
+    "import": "Hanalei_Fill",
+    "variable": "--font-hanalei-fill",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

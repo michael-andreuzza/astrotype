@@ -1,0 +1,25 @@
+{
+  "name": "ruwudu",
+  "type": "astrotypes:font",
+  "title": "Ruwudu",
+  "description": "A serif typeface on Google Fonts, Ruwudu ships 4 weights from Regular to Bold and Arabic support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Ruwudu Variable",
+    "provider": "google",
+    "import": "Ruwudu",
+    "variable": "--font-ruwudu",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

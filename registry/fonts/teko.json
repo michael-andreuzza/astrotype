@@ -1,0 +1,26 @@
+{
+  "name": "teko",
+  "type": "astrotypes:font",
+  "title": "Teko",
+  "description": "Teko brings 5 weights from Light to Bold of sans-serif character from Google Fonts, plus Devanagari support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Teko Variable",
+    "provider": "google",
+    "import": "Teko",
+    "variable": "--font-teko",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

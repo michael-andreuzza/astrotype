@@ -1,0 +1,21 @@
+{
+  "name": "la-belle-aurore",
+  "type": "astrotypes:font",
+  "title": "La Belle Aurore",
+  "description": "La Belle Aurore is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "La Belle Aurore Variable",
+    "provider": "google",
+    "import": "La_Belle_Aurore",
+    "variable": "--font-la-belle-aurore",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

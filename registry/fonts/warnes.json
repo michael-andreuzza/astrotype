@@ -1,0 +1,21 @@
+{
+  "name": "warnes",
+  "type": "astrotypes:font",
+  "title": "Warnes",
+  "description": "Preview Warnes, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Warnes Variable",
+    "provider": "google",
+    "import": "Warnes",
+    "variable": "--font-warnes",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

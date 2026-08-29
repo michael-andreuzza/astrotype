@@ -1,0 +1,21 @@
+{
+  "name": "swanky-and-moo-moo",
+  "type": "astrotypes:font",
+  "title": "Swanky and Moo Moo",
+  "description": "Swanky and Moo Moo is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Swanky and Moo Moo Variable",
+    "provider": "google",
+    "import": "Swanky_and_Moo_Moo",
+    "variable": "--font-swanky-and-moo-moo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

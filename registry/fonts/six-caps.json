@@ -1,0 +1,21 @@
+{
+  "name": "six-caps",
+  "type": "astrotypes:font",
+  "title": "Six Caps",
+  "description": "A sans-serif typeface on Google Fonts, Six Caps ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Six Caps Variable",
+    "provider": "google",
+    "import": "Six_Caps",
+    "variable": "--font-six-caps",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

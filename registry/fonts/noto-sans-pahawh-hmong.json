@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-pahawh-hmong",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Pahawh Hmong",
+  "description": "Preview Noto Sans Pahawh Hmong, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Pahawh Hmong Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Pahawh_Hmong",
+    "variable": "--font-noto-sans-pahawh-hmong",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "pahawh-hmong"
+    ]
+  }
+}

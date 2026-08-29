@@ -1,0 +1,21 @@
+{
+  "name": "chela-one",
+  "type": "astrotypes:font",
+  "title": "Chela One",
+  "description": "Preview Chela One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Chela One Variable",
+    "provider": "google",
+    "import": "Chela_One",
+    "variable": "--font-chela-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

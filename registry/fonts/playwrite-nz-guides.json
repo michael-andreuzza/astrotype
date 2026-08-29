@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-nz-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite NZ Guides",
+  "description": "Playwrite NZ Guides is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NZ Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_NZ_Guides",
+    "variable": "--font-playwrite-nz-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

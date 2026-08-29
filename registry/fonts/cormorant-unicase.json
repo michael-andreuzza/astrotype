@@ -1,0 +1,28 @@
+{
+  "name": "cormorant-unicase",
+  "type": "astrotypes:font",
+  "title": "Cormorant Unicase",
+  "description": "Cormorant Unicase is a serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Cormorant Unicase Variable",
+    "provider": "google",
+    "import": "Cormorant_Unicase",
+    "variable": "--font-cormorant-unicase",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

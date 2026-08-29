@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-au-tas-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU TAS Guides",
+  "description": "Playwrite AU TAS Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU TAS Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_TAS_Guides",
+    "variable": "--font-playwrite-au-tas-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "crushed",
+  "type": "astrotypes:font",
+  "title": "Crushed",
+  "description": "Crushed is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Crushed Variable",
+    "provider": "google",
+    "import": "Crushed",
+    "variable": "--font-crushed",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

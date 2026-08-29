@@ -1,0 +1,21 @@
+{
+  "name": "trochut",
+  "type": "astrotypes:font",
+  "title": "Trochut",
+  "description": "Trochut, a display face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Trochut Variable",
+    "provider": "google",
+    "import": "Trochut",
+    "variable": "--font-trochut",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

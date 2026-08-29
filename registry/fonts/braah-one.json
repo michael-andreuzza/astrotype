@@ -1,0 +1,23 @@
+{
+  "name": "braah-one",
+  "type": "astrotypes:font",
+  "title": "Braah One",
+  "description": "Braah One brings a single Regular weight of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Braah One Variable",
+    "provider": "google",
+    "import": "Braah_One",
+    "variable": "--font-braah-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

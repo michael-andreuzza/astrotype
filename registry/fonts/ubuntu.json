@@ -1,0 +1,28 @@
+{
+  "name": "ubuntu",
+  "type": "astrotypes:font",
+  "title": "Ubuntu",
+  "description": "Ubuntu, a sans-serif face from Google Fonts, ships 4 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ubuntu Variable",
+    "provider": "google",
+    "import": "Ubuntu",
+    "variable": "--font-ubuntu",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

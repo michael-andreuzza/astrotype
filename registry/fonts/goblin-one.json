@@ -1,0 +1,20 @@
+{
+  "name": "goblin-one",
+  "type": "astrotypes:font",
+  "title": "Goblin One",
+  "description": "A display typeface on Google Fonts, Goblin One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Goblin One Variable",
+    "provider": "google",
+    "import": "Goblin_One",
+    "variable": "--font-goblin-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

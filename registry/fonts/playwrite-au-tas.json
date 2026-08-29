@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-au-tas",
+  "type": "astrotypes:font",
+  "title": "Playwrite AU TAS",
+  "description": "Playwrite AU TAS, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AU TAS Variable",
+    "provider": "google",
+    "import": "Playwrite_AU_TAS",
+    "variable": "--font-playwrite-au-tas",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

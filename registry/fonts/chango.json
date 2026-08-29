@@ -1,0 +1,21 @@
+{
+  "name": "chango",
+  "type": "astrotypes:font",
+  "title": "Chango",
+  "description": "A display typeface on Google Fonts, Chango ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Chango Variable",
+    "provider": "google",
+    "import": "Chango",
+    "variable": "--font-chango",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

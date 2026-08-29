@@ -1,0 +1,67 @@
+{
+  "id": "5f6a1792-2f2b-4716-ac89-c745c84e9e77",
+  "name": "magnet",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Magnet - roboto + dm-sans",
+  "description": "Auto-generated stack using Roboto, DM Sans, and JetBrains Mono.",
+  "category": "serif",
+  "fonts": {
+    "heading": "roboto",
+    "body": "dm-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-roboto)",
+    "--font-body": "var(--font-dm-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-roboto)",
+      "--font-body": "var(--font-dm-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "sophisticated",
+      "expressive",
+      "elegant"
+    ],
+    "useCase": [
+      "blog",
+      "magazine",
+      "content"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

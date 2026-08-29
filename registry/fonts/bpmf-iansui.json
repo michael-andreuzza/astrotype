@@ -1,0 +1,22 @@
+{
+  "name": "bpmf-iansui",
+  "type": "astrotypes:font",
+  "title": "Bpmf Iansui",
+  "description": "Bpmf Iansui is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Bpmf Iansui Variable",
+    "provider": "google",
+    "import": "Bpmf_Iansui",
+    "variable": "--font-bpmf-iansui",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

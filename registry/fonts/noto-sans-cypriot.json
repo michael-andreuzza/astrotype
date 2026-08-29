@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-cypriot",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Cypriot",
+  "description": "Noto Sans Cypriot, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Cypriot Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Cypriot",
+    "variable": "--font-noto-sans-cypriot",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cypriot",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

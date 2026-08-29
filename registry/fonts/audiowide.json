@@ -1,0 +1,21 @@
+{
+  "name": "audiowide",
+  "type": "astrotypes:font",
+  "title": "Audiowide",
+  "description": "Audiowide is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Audiowide Variable",
+    "provider": "google",
+    "import": "Audiowide",
+    "variable": "--font-audiowide",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

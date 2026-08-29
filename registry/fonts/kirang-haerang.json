@@ -1,0 +1,21 @@
+{
+  "name": "kirang-haerang",
+  "type": "astrotypes:font",
+  "title": "Kirang Haerang",
+  "description": "Kirang Haerang is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Kirang Haerang Variable",
+    "provider": "google",
+    "import": "Kirang_Haerang",
+    "variable": "--font-kirang-haerang",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

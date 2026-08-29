@@ -1,0 +1,23 @@
+{
+  "name": "recia",
+  "type": "astrotypes:font",
+  "title": "Recia",
+  "description": "Recia on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Recia",
+    "provider": "fontshare",
+    "slug": "recia",
+    "variable": "--font-recia",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

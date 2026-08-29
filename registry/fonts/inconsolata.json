@@ -1,0 +1,29 @@
+{
+  "name": "inconsolata",
+  "type": "astrotypes:font",
+  "title": "Inconsolata",
+  "description": "Inconsolata is a monospace font from Google Fonts offering 8 weights from ExtraLight to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Monospace",
+  "font": {
+    "family": "Inconsolata Variable",
+    "provider": "google",
+    "import": "Inconsolata",
+    "variable": "--font-inconsolata",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

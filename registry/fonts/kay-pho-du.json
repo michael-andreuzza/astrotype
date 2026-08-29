@@ -1,0 +1,25 @@
+{
+  "name": "kay-pho-du",
+  "type": "astrotypes:font",
+  "title": "Kay Pho Du",
+  "description": "Kay Pho Du brings 4 weights from Regular to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Kay Pho Du Variable",
+    "provider": "google",
+    "import": "Kay_Pho_Du",
+    "variable": "--font-kay-pho-du",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "kayah-li",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

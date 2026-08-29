@@ -1,0 +1,27 @@
+{
+  "name": "libertinus-math",
+  "type": "astrotypes:font",
+  "title": "Libertinus Math",
+  "description": "Libertinus Math is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Libertinus Math Variable",
+    "provider": "google",
+    "import": "Libertinus_Math",
+    "variable": "--font-libertinus-math",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "vietnamese"
+    ]
+  }
+}

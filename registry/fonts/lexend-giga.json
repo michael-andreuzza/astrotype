@@ -1,0 +1,30 @@
+{
+  "name": "lexend-giga",
+  "type": "astrotypes:font",
+  "title": "Lexend Giga",
+  "description": "Lexend Giga, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Lexend Giga Variable",
+    "provider": "google",
+    "import": "Lexend_Giga",
+    "variable": "--font-lexend-giga",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

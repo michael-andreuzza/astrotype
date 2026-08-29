@@ -1,0 +1,21 @@
+{
+  "name": "preahvihear",
+  "type": "astrotypes:font",
+  "title": "Preahvihear",
+  "description": "Preahvihear is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Preahvihear Variable",
+    "provider": "google",
+    "import": "Preahvihear",
+    "variable": "--font-preahvihear",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

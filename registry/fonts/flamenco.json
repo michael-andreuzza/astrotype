@@ -1,0 +1,21 @@
+{
+  "name": "flamenco",
+  "type": "astrotypes:font",
+  "title": "Flamenco",
+  "description": "Flamenco is a display font from Google Fonts offering 2 weights from Light to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Flamenco Variable",
+    "provider": "google",
+    "import": "Flamenco",
+    "variable": "--font-flamenco",
+    "weight": [
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

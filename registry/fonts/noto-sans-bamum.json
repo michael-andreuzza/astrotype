@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-bamum",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Bamum",
+  "description": "Noto Sans Bamum is a sans-serif font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Bamum Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Bamum",
+    "variable": "--font-noto-sans-bamum",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "bamum",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

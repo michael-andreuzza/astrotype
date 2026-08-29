@@ -1,0 +1,21 @@
+{
+  "name": "sarina",
+  "type": "astrotypes:font",
+  "title": "Sarina",
+  "description": "Preview Sarina, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Sarina Variable",
+    "provider": "google",
+    "import": "Sarina",
+    "variable": "--font-sarina",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

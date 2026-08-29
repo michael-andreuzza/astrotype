@@ -1,0 +1,66 @@
+{
+  "id": "fa02077d-30e4-403f-83ca-733fa08cd7c9",
+  "name": "chisel",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Chisel - figtree + overpass",
+  "description": "Calm, clear, and highly legible in critical flows.",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "figtree",
+    "body": "overpass"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-figtree)",
+    "--font-body": "var(--font-overpass)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-figtree)",
+      "--font-body": "var(--font-overpass)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "calm",
+      "clear"
+    ],
+    "useCase": [
+      "healthcare",
+      "wellness",
+      "medical"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

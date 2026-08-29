@@ -1,0 +1,22 @@
+{
+  "name": "prosto-one",
+  "type": "astrotypes:font",
+  "title": "Prosto One",
+  "description": "Prosto One is a display typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Prosto One Variable",
+    "provider": "google",
+    "import": "Prosto_One",
+    "variable": "--font-prosto-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

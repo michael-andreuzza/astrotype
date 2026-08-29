@@ -1,0 +1,26 @@
+{
+  "name": "laila",
+  "type": "astrotypes:font",
+  "title": "Laila",
+  "description": "Laila is a serif font from Google Fonts offering 5 weights from Light to Bold and Devanagari support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Laila Variable",
+    "provider": "google",
+    "import": "Laila",
+    "variable": "--font-laila",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

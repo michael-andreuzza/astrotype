@@ -1,0 +1,21 @@
+{
+  "name": "arvo",
+  "type": "astrotypes:font",
+  "title": "Arvo",
+  "description": "Preview Arvo, a serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Arvo Variable",
+    "provider": "google",
+    "import": "Arvo",
+    "variable": "--font-arvo",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

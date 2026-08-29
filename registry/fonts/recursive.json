@@ -1,0 +1,30 @@
+{
+  "name": "recursive",
+  "type": "astrotypes:font",
+  "title": "Recursive",
+  "description": "A sans-serif typeface on Google Fonts, Recursive ships 8 weights from Light to 1000 and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Recursive Variable",
+    "provider": "google",
+    "import": "Recursive",
+    "variable": "--font-recursive",
+    "weight": [
+      "1000",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

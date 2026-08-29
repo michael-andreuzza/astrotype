@@ -1,0 +1,28 @@
+{
+  "name": "savate",
+  "type": "astrotypes:font",
+  "title": "Savate",
+  "description": "Preview Savate, a sans-serif font on Google Fonts with 8 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Savate Variable",
+    "provider": "google",
+    "import": "Savate",
+    "variable": "--font-savate",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

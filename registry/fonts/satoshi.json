@@ -1,0 +1,23 @@
+{
+  "name": "satoshi",
+  "type": "astrotypes:font",
+  "title": "Satoshi",
+  "description": "Satoshi on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Satoshi",
+    "provider": "fontshare",
+    "slug": "satoshi",
+    "variable": "--font-satoshi",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "karla-tamil-inclined",
+  "type": "astrotypes:font",
+  "title": "Karla Tamil Inclined",
+  "description": "A sans-serif typeface on Google Fonts, Karla Tamil Inclined ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Karla Tamil Inclined Variable",
+    "provider": "google",
+    "import": "Karla_Tamil_Inclined",
+    "variable": "--font-karla-tamil-inclined",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "tamil"
+    ]
+  }
+}

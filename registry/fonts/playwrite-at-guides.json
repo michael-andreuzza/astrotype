@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-at-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite AT Guides",
+  "description": "Playwrite AT Guides brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite AT Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_AT_Guides",
+    "variable": "--font-playwrite-at-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

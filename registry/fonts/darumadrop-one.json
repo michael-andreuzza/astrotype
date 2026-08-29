@@ -1,0 +1,22 @@
+{
+  "name": "darumadrop-one",
+  "type": "astrotypes:font",
+  "title": "Darumadrop One",
+  "description": "A display typeface on Google Fonts, Darumadrop One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Darumadrop One Variable",
+    "provider": "google",
+    "import": "Darumadrop_One",
+    "variable": "--font-darumadrop-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "mingzat",
+  "type": "astrotypes:font",
+  "title": "Mingzat",
+  "description": "A sans-serif typeface on Google Fonts, Mingzat ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mingzat Variable",
+    "provider": "google",
+    "import": "Mingzat",
+    "variable": "--font-mingzat",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "lepcha"
+    ]
+  }
+}

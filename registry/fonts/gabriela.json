@@ -1,0 +1,23 @@
+{
+  "name": "gabriela",
+  "type": "astrotypes:font",
+  "title": "Gabriela",
+  "description": "Gabriela is a serif font from Google Fonts offering a single Regular weight and Cyrillic support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Gabriela Variable",
+    "provider": "google",
+    "import": "Gabriela",
+    "variable": "--font-gabriela",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-es-deco",
+  "type": "astrotypes:font",
+  "title": "Playwrite ES Deco",
+  "description": "Playwrite ES Deco is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite ES Deco Variable",
+    "provider": "google",
+    "import": "Playwrite_ES_Deco",
+    "variable": "--font-playwrite-es-deco",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

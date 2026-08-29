@@ -1,0 +1,21 @@
+{
+  "name": "array",
+  "type": "astrotypes:font",
+  "title": "Array",
+  "description": "Array on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Array",
+    "provider": "fontshare",
+    "slug": "array",
+    "variable": "--font-array",
+    "weight": [
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

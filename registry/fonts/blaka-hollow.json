@@ -1,0 +1,22 @@
+{
+  "name": "blaka-hollow",
+  "type": "astrotypes:font",
+  "title": "Blaka Hollow",
+  "description": "Blaka Hollow brings a single Regular weight of display character from Google Fonts, plus Arabic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Blaka Hollow Variable",
+    "provider": "google",
+    "import": "Blaka_Hollow",
+    "variable": "--font-blaka-hollow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

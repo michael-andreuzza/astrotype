@@ -1,0 +1,22 @@
+{
+  "name": "my-soul",
+  "type": "astrotypes:font",
+  "title": "My Soul",
+  "description": "A handwriting typeface on Google Fonts, My Soul ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "My Soul Variable",
+    "provider": "google",
+    "import": "My_Soul",
+    "variable": "--font-my-soul",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

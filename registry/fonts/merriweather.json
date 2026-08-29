@@ -1,0 +1,30 @@
+{
+  "name": "merriweather",
+  "type": "astrotypes:font",
+  "title": "Merriweather",
+  "description": "Merriweather brings 7 weights from Light to Black of serif character from Google Fonts, plus Cyrillic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Merriweather Variable",
+    "provider": "google",
+    "import": "Merriweather",
+    "variable": "--font-merriweather",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

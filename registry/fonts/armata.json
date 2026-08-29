@@ -1,0 +1,21 @@
+{
+  "name": "armata",
+  "type": "astrotypes:font",
+  "title": "Armata",
+  "description": "A sans-serif typeface on Google Fonts, Armata ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Armata Variable",
+    "provider": "google",
+    "import": "Armata",
+    "variable": "--font-armata",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

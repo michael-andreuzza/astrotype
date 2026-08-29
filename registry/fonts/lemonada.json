@@ -1,0 +1,27 @@
+{
+  "name": "lemonada",
+  "type": "astrotypes:font",
+  "title": "Lemonada",
+  "description": "Lemonada brings 5 weights from Light to Bold of display character from Google Fonts, plus Arabic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Lemonada Variable",
+    "provider": "google",
+    "import": "Lemonada",
+    "variable": "--font-lemonada",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

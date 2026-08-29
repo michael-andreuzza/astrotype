@@ -1,0 +1,23 @@
+{
+  "name": "fruktur",
+  "type": "astrotypes:font",
+  "title": "Fruktur",
+  "description": "Fruktur brings a single Regular weight of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Fruktur Variable",
+    "provider": "google",
+    "import": "Fruktur",
+    "variable": "--font-fruktur",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "tiny5",
+  "type": "astrotypes:font",
+  "title": "Tiny5",
+  "description": "Tiny5, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tiny5 Variable",
+    "provider": "google",
+    "import": "Tiny5",
+    "variable": "--font-tiny5",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

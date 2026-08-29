@@ -1,0 +1,23 @@
+{
+  "name": "pragati-narrow",
+  "type": "astrotypes:font",
+  "title": "Pragati Narrow",
+  "description": "Preview Pragati Narrow, a sans-serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pragati Narrow Variable",
+    "provider": "google",
+    "import": "Pragati_Narrow",
+    "variable": "--font-pragati-narrow",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

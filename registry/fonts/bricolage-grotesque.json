@@ -1,0 +1,28 @@
+{
+  "name": "bricolage-grotesque",
+  "type": "astrotypes:font",
+  "title": "Bricolage Grotesque",
+  "description": "Bricolage Grotesque is a sans-serif typeface on Google Fonts with 7 weights from ExtraLight to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bricolage Grotesque Variable",
+    "provider": "google",
+    "import": "Bricolage_Grotesque",
+    "variable": "--font-bricolage-grotesque",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "do-hyeon",
+  "type": "astrotypes:font",
+  "title": "Do Hyeon",
+  "description": "Do Hyeon is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Do Hyeon Variable",
+    "provider": "google",
+    "import": "Do_Hyeon",
+    "variable": "--font-do-hyeon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-inscriptional-parthian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Inscriptional Parthian",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Inscriptional Parthian ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Inscriptional Parthian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Inscriptional_Parthian",
+    "variable": "--font-noto-sans-inscriptional-parthian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "inscriptional-parthian",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

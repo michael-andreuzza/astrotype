@@ -1,0 +1,22 @@
+{
+  "name": "freeman",
+  "type": "astrotypes:font",
+  "title": "Freeman",
+  "description": "Preview Freeman, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Freeman Variable",
+    "provider": "google",
+    "import": "Freeman",
+    "variable": "--font-freeman",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

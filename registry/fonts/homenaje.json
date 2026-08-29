@@ -1,0 +1,20 @@
+{
+  "name": "homenaje",
+  "type": "astrotypes:font",
+  "title": "Homenaje",
+  "description": "Homenaje, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Homenaje Variable",
+    "provider": "google",
+    "import": "Homenaje",
+    "variable": "--font-homenaje",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

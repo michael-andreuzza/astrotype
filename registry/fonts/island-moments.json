@@ -1,0 +1,22 @@
+{
+  "name": "island-moments",
+  "type": "astrotypes:font",
+  "title": "Island Moments",
+  "description": "Island Moments brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Island Moments Variable",
+    "provider": "google",
+    "import": "Island_Moments",
+    "variable": "--font-island-moments",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

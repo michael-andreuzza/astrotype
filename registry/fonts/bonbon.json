@@ -1,0 +1,20 @@
+{
+  "name": "bonbon",
+  "type": "astrotypes:font",
+  "title": "Bonbon",
+  "description": "Preview Bonbon, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Bonbon Variable",
+    "provider": "google",
+    "import": "Bonbon",
+    "variable": "--font-bonbon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

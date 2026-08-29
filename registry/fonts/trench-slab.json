@@ -1,0 +1,23 @@
+{
+  "name": "trench-slab",
+  "type": "astrotypes:font",
+  "title": "Trench Slab",
+  "description": "Trench Slab on Fontshare (Indian Type Foundry).",
+  "category": "Slab",
+  "font": {
+    "family": "Trench Slab",
+    "provider": "fontshare",
+    "slug": "trench-slab",
+    "variable": "--font-trench-slab",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

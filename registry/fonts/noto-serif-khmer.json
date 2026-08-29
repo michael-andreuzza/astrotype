@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-khmer",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Khmer",
+  "description": "Preview Noto Serif Khmer, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Khmer Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Khmer",
+    "variable": "--font-noto-serif-khmer",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

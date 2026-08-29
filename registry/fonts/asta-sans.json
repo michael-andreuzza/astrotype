@@ -1,0 +1,26 @@
+{
+  "name": "asta-sans",
+  "type": "astrotypes:font",
+  "title": "Asta Sans",
+  "description": "Asta Sans brings 6 weights from Light to ExtraBold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Asta Sans Variable",
+    "provider": "google",
+    "import": "Asta_Sans",
+    "variable": "--font-asta-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

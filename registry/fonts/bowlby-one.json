@@ -1,0 +1,20 @@
+{
+  "name": "bowlby-one",
+  "type": "astrotypes:font",
+  "title": "Bowlby One",
+  "description": "Bowlby One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Bowlby One Variable",
+    "provider": "google",
+    "import": "Bowlby_One",
+    "variable": "--font-bowlby-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

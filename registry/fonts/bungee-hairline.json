@@ -1,0 +1,22 @@
+{
+  "name": "bungee-hairline",
+  "type": "astrotypes:font",
+  "title": "Bungee Hairline",
+  "description": "Bungee Hairline is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Bungee Hairline Variable",
+    "provider": "google",
+    "import": "Bungee_Hairline",
+    "variable": "--font-bungee-hairline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

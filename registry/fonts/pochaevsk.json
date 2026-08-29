@@ -1,0 +1,22 @@
+{
+  "name": "pochaevsk",
+  "type": "astrotypes:font",
+  "title": "Pochaevsk",
+  "description": "Preview Pochaevsk, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Pochaevsk Variable",
+    "provider": "google",
+    "import": "Pochaevsk",
+    "variable": "--font-pochaevsk",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin"
+    ]
+  }
+}

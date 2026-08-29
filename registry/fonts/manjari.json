@@ -1,0 +1,24 @@
+{
+  "name": "manjari",
+  "type": "astrotypes:font",
+  "title": "Manjari",
+  "description": "A sans-serif typeface on Google Fonts, Manjari ships 3 weights from Thin to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Manjari Variable",
+    "provider": "google",
+    "import": "Manjari",
+    "variable": "--font-manjari",
+    "weight": [
+      "100",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam"
+    ]
+  }
+}

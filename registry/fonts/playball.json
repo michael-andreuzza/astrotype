@@ -1,0 +1,22 @@
+{
+  "name": "playball",
+  "type": "astrotypes:font",
+  "title": "Playball",
+  "description": "Playball, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Playball Variable",
+    "provider": "google",
+    "import": "Playball",
+    "variable": "--font-playball",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

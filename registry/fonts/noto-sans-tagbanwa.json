@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-tagbanwa",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tagbanwa",
+  "description": "Noto Sans Tagbanwa is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tagbanwa Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tagbanwa",
+    "variable": "--font-noto-sans-tagbanwa",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tagbanwa"
+    ]
+  }
+}

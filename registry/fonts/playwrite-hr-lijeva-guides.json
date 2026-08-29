@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-hr-lijeva-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite HR Lijeva Guides",
+  "description": "Preview Playwrite HR Lijeva Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite HR Lijeva Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_HR_Lijeva_Guides",
+    "variable": "--font-playwrite-hr-lijeva-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

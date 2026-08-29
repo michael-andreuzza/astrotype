@@ -1,0 +1,23 @@
+{
+  "name": "overlock",
+  "type": "astrotypes:font",
+  "title": "Overlock",
+  "description": "Overlock, a display face from Google Fonts, ships 3 weights from Regular to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Overlock Variable",
+    "provider": "google",
+    "import": "Overlock",
+    "variable": "--font-overlock",
+    "weight": [
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

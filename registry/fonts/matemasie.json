@@ -1,0 +1,21 @@
+{
+  "name": "matemasie",
+  "type": "astrotypes:font",
+  "title": "Matemasie",
+  "description": "A sans-serif typeface on Google Fonts, Matemasie ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Matemasie Variable",
+    "provider": "google",
+    "import": "Matemasie",
+    "variable": "--font-matemasie",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

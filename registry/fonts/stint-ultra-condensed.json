@@ -1,0 +1,21 @@
+{
+  "name": "stint-ultra-condensed",
+  "type": "astrotypes:font",
+  "title": "Stint Ultra Condensed",
+  "description": "Stint Ultra Condensed is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Stint Ultra Condensed Variable",
+    "provider": "google",
+    "import": "Stint_Ultra_Condensed",
+    "variable": "--font-stint-ultra-condensed",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

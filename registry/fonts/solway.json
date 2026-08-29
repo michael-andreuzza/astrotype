@@ -1,0 +1,24 @@
+{
+  "name": "solway",
+  "type": "astrotypes:font",
+  "title": "Solway",
+  "description": "Solway is a serif font from Google Fonts offering 5 weights from Light to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Solway Variable",
+    "provider": "google",
+    "import": "Solway",
+    "variable": "--font-solway",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

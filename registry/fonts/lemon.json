@@ -1,0 +1,21 @@
+{
+  "name": "lemon",
+  "type": "astrotypes:font",
+  "title": "Lemon",
+  "description": "Lemon is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Lemon Variable",
+    "provider": "google",
+    "import": "Lemon",
+    "variable": "--font-lemon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

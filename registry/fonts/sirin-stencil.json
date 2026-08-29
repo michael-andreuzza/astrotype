@@ -1,0 +1,20 @@
+{
+  "name": "sirin-stencil",
+  "type": "astrotypes:font",
+  "title": "Sirin Stencil",
+  "description": "A display typeface on Google Fonts, Sirin Stencil ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Sirin Stencil Variable",
+    "provider": "google",
+    "import": "Sirin_Stencil",
+    "variable": "--font-sirin-stencil",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "bowlby-one-sc",
+  "type": "astrotypes:font",
+  "title": "Bowlby One SC",
+  "description": "Bowlby One SC brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bowlby One SC Variable",
+    "provider": "google",
+    "import": "Bowlby_One_SC",
+    "variable": "--font-bowlby-one-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "jersey-15-charted",
+  "type": "astrotypes:font",
+  "title": "Jersey 15 Charted",
+  "description": "Jersey 15 Charted is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 15 Charted Variable",
+    "provider": "google",
+    "import": "Jersey_15_Charted",
+    "variable": "--font-jersey-15-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

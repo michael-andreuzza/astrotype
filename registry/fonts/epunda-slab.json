@@ -1,0 +1,27 @@
+{
+  "name": "epunda-slab",
+  "type": "astrotypes:font",
+  "title": "Epunda Slab",
+  "description": "Preview Epunda Slab, a serif font on Google Fonts with 7 weights from Light to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Epunda Slab Variable",
+    "provider": "google",
+    "import": "Epunda_Slab",
+    "variable": "--font-epunda-slab",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

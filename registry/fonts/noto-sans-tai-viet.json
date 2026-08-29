@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-tai-viet",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tai Viet",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Tai Viet ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tai Viet Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tai_Viet",
+    "variable": "--font-noto-sans-tai-viet",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tai-viet"
+    ]
+  }
+}

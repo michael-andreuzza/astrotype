@@ -1,0 +1,30 @@
+{
+  "name": "ibm-plex-serif",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Serif",
+  "description": "A serif typeface on Google Fonts, IBM Plex Serif ships 7 weights from Thin to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "IBM Plex Serif Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Serif",
+    "variable": "--font-ibm-plex-serif",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

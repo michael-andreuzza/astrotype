@@ -1,0 +1,22 @@
+{
+  "name": "blaka-ink",
+  "type": "astrotypes:font",
+  "title": "Blaka Ink",
+  "description": "Blaka Ink is a display typeface on Google Fonts with a single Regular weight and Arabic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Blaka Ink Variable",
+    "provider": "google",
+    "import": "Blaka_Ink",
+    "variable": "--font-blaka-ink",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

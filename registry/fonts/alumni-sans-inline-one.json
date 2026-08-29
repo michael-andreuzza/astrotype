@@ -1,0 +1,22 @@
+{
+  "name": "alumni-sans-inline-one",
+  "type": "astrotypes:font",
+  "title": "Alumni Sans Inline One",
+  "description": "Alumni Sans Inline One is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Alumni Sans Inline One Variable",
+    "provider": "google",
+    "import": "Alumni_Sans_Inline_One",
+    "variable": "--font-alumni-sans-inline-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

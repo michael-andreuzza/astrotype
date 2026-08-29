@@ -1,0 +1,21 @@
+{
+  "name": "average-sans",
+  "type": "astrotypes:font",
+  "title": "Average Sans",
+  "description": "Average Sans brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Average Sans Variable",
+    "provider": "google",
+    "import": "Average_Sans",
+    "variable": "--font-average-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

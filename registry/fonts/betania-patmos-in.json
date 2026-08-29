@@ -1,0 +1,21 @@
+{
+  "name": "betania-patmos-in",
+  "type": "astrotypes:font",
+  "title": "Betania Patmos In",
+  "description": "Betania Patmos In is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Betania Patmos In Variable",
+    "provider": "google",
+    "import": "Betania_Patmos_In",
+    "variable": "--font-betania-patmos-in",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

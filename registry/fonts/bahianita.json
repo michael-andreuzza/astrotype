@@ -1,0 +1,22 @@
+{
+  "name": "bahianita",
+  "type": "astrotypes:font",
+  "title": "Bahianita",
+  "description": "Bahianita, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Bahianita Variable",
+    "provider": "google",
+    "import": "Bahianita",
+    "variable": "--font-bahianita",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

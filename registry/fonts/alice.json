@@ -1,0 +1,23 @@
+{
+  "name": "alice",
+  "type": "astrotypes:font",
+  "title": "Alice",
+  "description": "Alice is a serif typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Alice Variable",
+    "provider": "google",
+    "import": "Alice",
+    "variable": "--font-alice",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

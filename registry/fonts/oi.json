@@ -1,0 +1,27 @@
+{
+  "name": "oi",
+  "type": "astrotypes:font",
+  "title": "Oi",
+  "description": "Oi is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Oi Variable",
+    "provider": "google",
+    "import": "Oi",
+    "variable": "--font-oi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "tamil",
+      "vietnamese"
+    ]
+  }
+}

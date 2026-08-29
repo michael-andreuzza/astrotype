@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-vithkuqi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Vithkuqi",
+  "description": "Noto Sans Vithkuqi is a sans-serif typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Vithkuqi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Vithkuqi",
+    "variable": "--font-noto-sans-vithkuqi",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vithkuqi"
+    ]
+  }
+}

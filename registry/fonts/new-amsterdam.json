@@ -1,0 +1,21 @@
+{
+  "name": "new-amsterdam",
+  "type": "astrotypes:font",
+  "title": "New Amsterdam",
+  "description": "New Amsterdam brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "New Amsterdam Variable",
+    "provider": "google",
+    "import": "New_Amsterdam",
+    "variable": "--font-new-amsterdam",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

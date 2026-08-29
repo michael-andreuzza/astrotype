@@ -1,0 +1,34 @@
+{
+  "name": "inter",
+  "type": "astrotypes:font",
+  "title": "Inter",
+  "description": "Inter is a sans-serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Inter Variable",
+    "provider": "google",
+    "import": "Inter",
+    "variable": "--font-inter",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

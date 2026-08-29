@@ -1,0 +1,22 @@
+{
+  "name": "hurricane",
+  "type": "astrotypes:font",
+  "title": "Hurricane",
+  "description": "Hurricane, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Hurricane Variable",
+    "provider": "google",
+    "import": "Hurricane",
+    "variable": "--font-hurricane",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

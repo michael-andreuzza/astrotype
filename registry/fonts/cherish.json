@@ -1,0 +1,22 @@
+{
+  "name": "cherish",
+  "type": "astrotypes:font",
+  "title": "Cherish",
+  "description": "A handwriting typeface on Google Fonts, Cherish ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Cherish Variable",
+    "provider": "google",
+    "import": "Cherish",
+    "variable": "--font-cherish",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

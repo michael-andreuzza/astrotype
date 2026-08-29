@@ -1,0 +1,23 @@
+{
+  "name": "sulphur-point",
+  "type": "astrotypes:font",
+  "title": "Sulphur Point",
+  "description": "A sans-serif typeface on Google Fonts, Sulphur Point ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sulphur Point Variable",
+    "provider": "google",
+    "import": "Sulphur_Point",
+    "variable": "--font-sulphur-point",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "monomakh",
+  "type": "astrotypes:font",
+  "title": "Monomakh",
+  "description": "Preview Monomakh, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Monomakh Variable",
+    "provider": "google",
+    "import": "Monomakh",
+    "variable": "--font-monomakh",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

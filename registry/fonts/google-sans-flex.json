@@ -1,0 +1,39 @@
+{
+  "name": "google-sans-flex",
+  "type": "astrotypes:font",
+  "title": "Google Sans Flex",
+  "description": "Google Sans Flex is a sans-serif font from Google Fonts offering 11 weights from 1 to 1000. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Google Sans Flex Variable",
+    "provider": "google",
+    "import": "Google_Sans_Flex",
+    "variable": "--font-google-sans-flex",
+    "weight": [
+      "1",
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "canadian-aboriginal",
+      "cherokee",
+      "latin",
+      "latin-ext",
+      "math",
+      "nushu",
+      "symbols",
+      "syriac",
+      "tifinagh",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "david-libre",
+  "type": "astrotypes:font",
+  "title": "David Libre",
+  "description": "David Libre is a serif font from Google Fonts offering 3 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "David Libre Variable",
+    "provider": "google",
+    "import": "David_Libre",
+    "variable": "--font-david-libre",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

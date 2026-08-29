@@ -1,0 +1,22 @@
+{
+  "name": "bpmf-zihi-kai-std",
+  "type": "astrotypes:font",
+  "title": "Bpmf Zihi Kai Std",
+  "description": "A sans-serif typeface on Google Fonts, Bpmf Zihi Kai Std ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bpmf Zihi Kai Std Variable",
+    "provider": "google",
+    "import": "Bpmf_Zihi_Kai_Std",
+    "variable": "--font-bpmf-zihi-kai-std",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

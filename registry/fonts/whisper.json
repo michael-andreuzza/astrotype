@@ -1,0 +1,22 @@
+{
+  "name": "whisper",
+  "type": "astrotypes:font",
+  "title": "Whisper",
+  "description": "A handwriting typeface on Google Fonts, Whisper ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Whisper Variable",
+    "provider": "google",
+    "import": "Whisper",
+    "variable": "--font-whisper",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

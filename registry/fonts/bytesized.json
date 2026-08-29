@@ -1,0 +1,21 @@
+{
+  "name": "bytesized",
+  "type": "astrotypes:font",
+  "title": "Bytesized",
+  "description": "Bytesized, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Bytesized Variable",
+    "provider": "google",
+    "import": "Bytesized",
+    "variable": "--font-bytesized",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

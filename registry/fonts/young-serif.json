@@ -1,0 +1,21 @@
+{
+  "name": "young-serif",
+  "type": "astrotypes:font",
+  "title": "Young Serif",
+  "description": "Preview Young Serif, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Young Serif Variable",
+    "provider": "google",
+    "import": "Young_Serif",
+    "variable": "--font-young-serif",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

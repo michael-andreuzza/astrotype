@@ -1,0 +1,22 @@
+{
+  "name": "alef",
+  "type": "astrotypes:font",
+  "title": "Alef",
+  "description": "Alef is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold and Hebrew support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alef Variable",
+    "provider": "google",
+    "import": "Alef",
+    "variable": "--font-alef",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "im-fell-double-pica",
+  "type": "astrotypes:font",
+  "title": "IM Fell Double Pica",
+  "description": "A serif typeface on Google Fonts, IM Fell Double Pica ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "IM Fell Double Pica Variable",
+    "provider": "google",
+    "import": "IM_Fell_Double_Pica",
+    "variable": "--font-im-fell-double-pica",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

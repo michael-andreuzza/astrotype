@@ -1,0 +1,26 @@
+{
+  "name": "anaheim",
+  "type": "astrotypes:font",
+  "title": "Anaheim",
+  "description": "Anaheim brings 5 weights from Regular to ExtraBold of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anaheim Variable",
+    "provider": "google",
+    "import": "Anaheim",
+    "variable": "--font-anaheim",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "micro-5",
+  "type": "astrotypes:font",
+  "title": "Micro 5",
+  "description": "A display typeface on Google Fonts, Micro 5 ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Micro 5 Variable",
+    "provider": "google",
+    "import": "Micro_5",
+    "variable": "--font-micro-5",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

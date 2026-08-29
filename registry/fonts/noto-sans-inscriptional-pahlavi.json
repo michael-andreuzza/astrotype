@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-inscriptional-pahlavi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Inscriptional Pahlavi",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Inscriptional Pahlavi ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Inscriptional Pahlavi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Inscriptional_Pahlavi",
+    "variable": "--font-noto-sans-inscriptional-pahlavi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "inscriptional-pahlavi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "truculenta",
+  "type": "astrotypes:font",
+  "title": "Truculenta",
+  "description": "Truculenta brings 9 weights from Thin to Black of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Truculenta Variable",
+    "provider": "google",
+    "import": "Truculenta",
+    "variable": "--font-truculenta",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

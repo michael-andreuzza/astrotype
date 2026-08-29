@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-makasar",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Makasar",
+  "description": "Noto Serif Makasar, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Makasar Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Makasar",
+    "variable": "--font-noto-serif-makasar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "makasar"
+    ]
+  }
+}

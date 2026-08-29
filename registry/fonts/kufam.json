@@ -1,0 +1,28 @@
+{
+  "name": "kufam",
+  "type": "astrotypes:font",
+  "title": "Kufam",
+  "description": "A sans-serif typeface on Google Fonts, Kufam ships 6 weights from Regular to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kufam Variable",
+    "provider": "google",
+    "import": "Kufam",
+    "variable": "--font-kufam",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

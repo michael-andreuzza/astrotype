@@ -1,0 +1,19 @@
+{
+  "name": "rx-100",
+  "type": "astrotypes:font",
+  "title": "RX100",
+  "description": "RX100 on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "RX100",
+    "provider": "fontshare",
+    "slug": "rx-100",
+    "variable": "--font-rx-100",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

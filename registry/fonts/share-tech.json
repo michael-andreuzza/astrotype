@@ -1,0 +1,20 @@
+{
+  "name": "share-tech",
+  "type": "astrotypes:font",
+  "title": "Share Tech",
+  "description": "Preview Share Tech, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Share Tech Variable",
+    "provider": "google",
+    "import": "Share_Tech",
+    "variable": "--font-share-tech",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

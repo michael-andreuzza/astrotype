@@ -1,0 +1,21 @@
+{
+  "name": "cantata-one",
+  "type": "astrotypes:font",
+  "title": "Cantata One",
+  "description": "Cantata One, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Cantata One Variable",
+    "provider": "google",
+    "import": "Cantata_One",
+    "variable": "--font-cantata-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

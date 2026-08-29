@@ -1,0 +1,20 @@
+{
+  "name": "cherry-cream-soda",
+  "type": "astrotypes:font",
+  "title": "Cherry Cream Soda",
+  "description": "Preview Cherry Cream Soda, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Cherry Cream Soda Variable",
+    "provider": "google",
+    "import": "Cherry_Cream_Soda",
+    "variable": "--font-cherry-cream-soda",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

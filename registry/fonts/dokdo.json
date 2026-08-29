@@ -1,0 +1,21 @@
+{
+  "name": "dokdo",
+  "type": "astrotypes:font",
+  "title": "Dokdo",
+  "description": "Dokdo, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Dokdo Variable",
+    "provider": "google",
+    "import": "Dokdo",
+    "variable": "--font-dokdo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

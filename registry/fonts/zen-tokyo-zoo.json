@@ -1,0 +1,21 @@
+{
+  "name": "zen-tokyo-zoo",
+  "type": "astrotypes:font",
+  "title": "Zen Tokyo Zoo",
+  "description": "Zen Tokyo Zoo, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Zen Tokyo Zoo Variable",
+    "provider": "google",
+    "import": "Zen_Tokyo_Zoo",
+    "variable": "--font-zen-tokyo-zoo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

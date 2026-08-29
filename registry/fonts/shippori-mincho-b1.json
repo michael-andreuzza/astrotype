@@ -1,0 +1,26 @@
+{
+  "name": "shippori-mincho-b1",
+  "type": "astrotypes:font",
+  "title": "Shippori Mincho B1",
+  "description": "Shippori Mincho B1 is a serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Shippori Mincho B1 Variable",
+    "provider": "google",
+    "import": "Shippori_Mincho_B1",
+    "variable": "--font-shippori-mincho-b1",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

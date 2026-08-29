@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-hebrew",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Hebrew",
+  "description": "Preview Noto Serif Hebrew, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Hebrew Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Hebrew",
+    "variable": "--font-noto-serif-hebrew",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "asap-fontshare",
+  "type": "astrotypes:font",
+  "title": "Asap",
+  "description": "Asap on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Asap",
+    "provider": "fontshare",
+    "slug": "asap",
+    "variable": "--font-asap-fontshare",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

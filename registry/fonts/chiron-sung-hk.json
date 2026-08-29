@@ -1,0 +1,34 @@
+{
+  "name": "chiron-sung-hk",
+  "type": "astrotypes:font",
+  "title": "Chiron Sung HK",
+  "description": "Chiron Sung HK brings 8 weights from ExtraLight to Black of serif character from Google Fonts, plus Cyrillic, Greek, and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Chiron Sung HK Variable",
+    "provider": "google",
+    "import": "Chiron_Sung_HK",
+    "variable": "--font-chiron-sung-hk",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-hongkong",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ]
+  }
+}

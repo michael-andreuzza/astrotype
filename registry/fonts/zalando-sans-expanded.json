@@ -1,0 +1,28 @@
+{
+  "name": "zalando-sans-expanded",
+  "type": "astrotypes:font",
+  "title": "Zalando Sans Expanded",
+  "description": "Zalando Sans Expanded brings 8 weights from ExtraLight to Black of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Zalando Sans Expanded Variable",
+    "provider": "google",
+    "import": "Zalando_Sans_Expanded",
+    "variable": "--font-zalando-sans-expanded",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

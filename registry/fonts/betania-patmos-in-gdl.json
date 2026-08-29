@@ -1,0 +1,21 @@
+{
+  "name": "betania-patmos-in-gdl",
+  "type": "astrotypes:font",
+  "title": "Betania Patmos In GDL",
+  "description": "Betania Patmos In GDL brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Betania Patmos In GDL Variable",
+    "provider": "google",
+    "import": "Betania_Patmos_In_GDL",
+    "variable": "--font-betania-patmos-in-gdl",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

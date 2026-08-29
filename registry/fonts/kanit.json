@@ -1,0 +1,31 @@
+{
+  "name": "kanit",
+  "type": "astrotypes:font",
+  "title": "Kanit",
+  "description": "Kanit, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kanit Variable",
+    "provider": "google",
+    "import": "Kanit",
+    "variable": "--font-kanit",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

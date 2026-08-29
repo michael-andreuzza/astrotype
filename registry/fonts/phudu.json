@@ -1,0 +1,29 @@
+{
+  "name": "phudu",
+  "type": "astrotypes:font",
+  "title": "Phudu",
+  "description": "A display typeface on Google Fonts, Phudu ships 7 weights from Light to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Phudu Variable",
+    "provider": "google",
+    "import": "Phudu",
+    "variable": "--font-phudu",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

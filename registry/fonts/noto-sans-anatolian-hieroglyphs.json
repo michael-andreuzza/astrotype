@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-anatolian-hieroglyphs",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Anatolian Hieroglyphs",
+  "description": "Noto Sans Anatolian Hieroglyphs, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Anatolian Hieroglyphs Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Anatolian_Hieroglyphs",
+    "variable": "--font-noto-sans-anatolian-hieroglyphs",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "anatolian-hieroglyphs",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

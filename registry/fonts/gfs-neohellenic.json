@@ -1,0 +1,24 @@
+{
+  "name": "gfs-neohellenic",
+  "type": "astrotypes:font",
+  "title": "GFS Neohellenic",
+  "description": "GFS Neohellenic, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "GFS Neohellenic Variable",
+    "provider": "google",
+    "import": "GFS_Neohellenic",
+    "variable": "--font-gfs-neohellenic",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "greek-ext",
+      "latin",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "afacad",
+  "type": "astrotypes:font",
+  "title": "Afacad",
+  "description": "Afacad is a sans-serif typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Afacad Variable",
+    "provider": "google",
+    "import": "Afacad",
+    "variable": "--font-afacad",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

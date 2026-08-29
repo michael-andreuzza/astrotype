@@ -1,0 +1,22 @@
+{
+  "name": "luxurious-roman",
+  "type": "astrotypes:font",
+  "title": "Luxurious Roman",
+  "description": "Preview Luxurious Roman, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Luxurious Roman Variable",
+    "provider": "google",
+    "import": "Luxurious_Roman",
+    "variable": "--font-luxurious-roman",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

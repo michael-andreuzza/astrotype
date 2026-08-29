@@ -1,0 +1,21 @@
+{
+  "name": "lily-script-one",
+  "type": "astrotypes:font",
+  "title": "Lily Script One",
+  "description": "Lily Script One is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Lily Script One Variable",
+    "provider": "google",
+    "import": "Lily_Script_One",
+    "variable": "--font-lily-script-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

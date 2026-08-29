@@ -1,0 +1,28 @@
+{
+  "name": "merriweather-sans",
+  "type": "astrotypes:font",
+  "title": "Merriweather Sans",
+  "description": "Merriweather Sans is a sans-serif font from Google Fonts offering 6 weights from Light to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Merriweather Sans Variable",
+    "provider": "google",
+    "import": "Merriweather_Sans",
+    "variable": "--font-merriweather-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

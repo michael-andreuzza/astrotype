@@ -1,0 +1,22 @@
+{
+  "name": "liter",
+  "type": "astrotypes:font",
+  "title": "Liter",
+  "description": "A sans-serif typeface on Google Fonts, Liter ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Liter Variable",
+    "provider": "google",
+    "import": "Liter",
+    "variable": "--font-liter",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

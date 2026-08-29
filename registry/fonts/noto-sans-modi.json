@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-modi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Modi",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Modi ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Modi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Modi",
+    "variable": "--font-noto-sans-modi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "modi"
+    ]
+  }
+}

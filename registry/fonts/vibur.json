@@ -1,0 +1,20 @@
+{
+  "name": "vibur",
+  "type": "astrotypes:font",
+  "title": "Vibur",
+  "description": "Vibur is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Vibur Variable",
+    "provider": "google",
+    "import": "Vibur",
+    "variable": "--font-vibur",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "borel",
+  "type": "astrotypes:font",
+  "title": "Borel",
+  "description": "A handwriting typeface on Google Fonts, Borel ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Borel Variable",
+    "provider": "google",
+    "import": "Borel",
+    "variable": "--font-borel",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

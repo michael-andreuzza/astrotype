@@ -1,0 +1,22 @@
+{
+  "name": "road-rage",
+  "type": "astrotypes:font",
+  "title": "Road Rage",
+  "description": "Road Rage is a display typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Road Rage Variable",
+    "provider": "google",
+    "import": "Road_Rage",
+    "variable": "--font-road-rage",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

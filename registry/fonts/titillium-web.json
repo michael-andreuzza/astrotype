@@ -1,0 +1,26 @@
+{
+  "name": "titillium-web",
+  "type": "astrotypes:font",
+  "title": "Titillium Web",
+  "description": "Preview Titillium Web, a sans-serif font on Google Fonts with 6 weights from ExtraLight to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Titillium Web Variable",
+    "provider": "google",
+    "import": "Titillium_Web",
+    "variable": "--font-titillium-web",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

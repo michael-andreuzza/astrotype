@@ -1,0 +1,21 @@
+{
+  "name": "jersey-15",
+  "type": "astrotypes:font",
+  "title": "Jersey 15",
+  "description": "Jersey 15 brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 15 Variable",
+    "provider": "google",
+    "import": "Jersey_15",
+    "variable": "--font-jersey-15",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

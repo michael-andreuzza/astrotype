@@ -1,0 +1,68 @@
+{
+  "id": "6fa645c0-8573-4d39-aad3-ef33b93ef1e7",
+  "name": "sequoia",
+  "aliases": [
+    "sienna",
+    "pilcrow-rounded-hind-fontshare"
+  ],
+  "type": "astrotypes:pairing",
+  "title": "Pilcrow Rounded + Hind - pilcrow-rounded + hind-fontshare",
+  "description": "Official pairing from Fontshare Pairs — Pilcrow Rounded with Hind. https://www.fontshare.com/pairs",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "pilcrow-rounded",
+    "body": "hind-fontshare"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-pilcrow-rounded)",
+    "--font-body": "var(--font-hind-fontshare)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-pilcrow-rounded)",
+      "--font-body": "var(--font-hind-fontshare)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "source": "fontshare-pairs",
+    "mood": [
+      "clean"
+    ],
+    "useCase": [
+      "web",
+      "branding"
+    ],
+    "preview": "BACTERIA GENERATE ELECTRICITY FROM METHANE"
+  }
+}

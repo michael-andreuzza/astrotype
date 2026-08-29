@@ -1,0 +1,25 @@
+{
+  "name": "mirza",
+  "type": "astrotypes:font",
+  "title": "Mirza",
+  "description": "Mirza, a serif face from Google Fonts, ships 4 weights from Regular to Bold and Arabic support. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Mirza Variable",
+    "provider": "google",
+    "import": "Mirza",
+    "variable": "--font-mirza",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

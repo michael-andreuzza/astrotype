@@ -1,0 +1,21 @@
+{
+  "name": "ropa-sans",
+  "type": "astrotypes:font",
+  "title": "Ropa Sans",
+  "description": "Preview Ropa Sans, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ropa Sans Variable",
+    "provider": "google",
+    "import": "Ropa_Sans",
+    "variable": "--font-ropa-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

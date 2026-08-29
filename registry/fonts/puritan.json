@@ -1,0 +1,21 @@
+{
+  "name": "puritan",
+  "type": "astrotypes:font",
+  "title": "Puritan",
+  "description": "Puritan brings 2 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Puritan Variable",
+    "provider": "google",
+    "import": "Puritan",
+    "variable": "--font-puritan",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

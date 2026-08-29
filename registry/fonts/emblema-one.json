@@ -1,0 +1,21 @@
+{
+  "name": "emblema-one",
+  "type": "astrotypes:font",
+  "title": "Emblema One",
+  "description": "Emblema One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Emblema One Variable",
+    "provider": "google",
+    "import": "Emblema_One",
+    "variable": "--font-emblema-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

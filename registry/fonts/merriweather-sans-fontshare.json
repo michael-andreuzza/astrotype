@@ -1,0 +1,24 @@
+{
+  "name": "merriweather-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Merriweather Sans",
+  "description": "Merriweather Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Merriweather Sans",
+    "provider": "fontshare",
+    "slug": "merriweather-sans",
+    "variable": "--font-merriweather-sans-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

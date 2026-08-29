@@ -1,0 +1,30 @@
+{
+  "name": "anybody",
+  "type": "astrotypes:font",
+  "title": "Anybody",
+  "description": "A display typeface on Google Fonts, Anybody ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Anybody Variable",
+    "provider": "google",
+    "import": "Anybody",
+    "variable": "--font-anybody",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

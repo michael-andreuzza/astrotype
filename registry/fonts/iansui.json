@@ -1,0 +1,23 @@
+{
+  "name": "iansui",
+  "type": "astrotypes:font",
+  "title": "Iansui",
+  "description": "Iansui brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Iansui Variable",
+    "provider": "google",
+    "import": "Iansui",
+    "variable": "--font-iansui",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "latin",
+      "latin-ext",
+      "symbols2"
+    ]
+  }
+}

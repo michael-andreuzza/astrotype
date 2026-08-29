@@ -1,0 +1,21 @@
+{
+  "name": "ceviche-one",
+  "type": "astrotypes:font",
+  "title": "Ceviche One",
+  "description": "Ceviche One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Ceviche One Variable",
+    "provider": "google",
+    "import": "Ceviche_One",
+    "variable": "--font-ceviche-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

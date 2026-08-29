@@ -1,0 +1,23 @@
+{
+  "name": "alike-angular",
+  "type": "astrotypes:font",
+  "title": "Alike Angular",
+  "description": "Alike Angular is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Alike Angular Variable",
+    "provider": "google",
+    "import": "Alike_Angular",
+    "variable": "--font-alike-angular",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

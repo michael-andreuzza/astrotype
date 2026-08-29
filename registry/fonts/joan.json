@@ -1,0 +1,21 @@
+{
+  "name": "joan",
+  "type": "astrotypes:font",
+  "title": "Joan",
+  "description": "A serif typeface on Google Fonts, Joan ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Joan Variable",
+    "provider": "google",
+    "import": "Joan",
+    "variable": "--font-joan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

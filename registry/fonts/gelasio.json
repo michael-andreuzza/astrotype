@@ -1,0 +1,25 @@
+{
+  "name": "gelasio",
+  "type": "astrotypes:font",
+  "title": "Gelasio",
+  "description": "Preview Gelasio, a serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Gelasio Variable",
+    "provider": "google",
+    "import": "Gelasio",
+    "variable": "--font-gelasio",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

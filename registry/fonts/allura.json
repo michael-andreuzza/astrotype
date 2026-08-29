@@ -1,0 +1,22 @@
+{
+  "name": "allura",
+  "type": "astrotypes:font",
+  "title": "Allura",
+  "description": "Allura is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Allura Variable",
+    "provider": "google",
+    "import": "Allura",
+    "variable": "--font-allura",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "martel-sans",
+  "type": "astrotypes:font",
+  "title": "Martel Sans",
+  "description": "Martel Sans, a sans-serif face from Google Fonts, ships 7 weights from ExtraLight to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Martel Sans Variable",
+    "provider": "google",
+    "import": "Martel_Sans",
+    "variable": "--font-martel-sans",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "rock-3d",
+  "type": "astrotypes:font",
+  "title": "Rock 3D",
+  "description": "Rock 3D brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rock 3D Variable",
+    "provider": "google",
+    "import": "Rock_3D",
+    "variable": "--font-rock-3d",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin"
+    ]
+  }
+}

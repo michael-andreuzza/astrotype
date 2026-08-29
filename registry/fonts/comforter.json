@@ -1,0 +1,23 @@
+{
+  "name": "comforter",
+  "type": "astrotypes:font",
+  "title": "Comforter",
+  "description": "Comforter, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Comforter Variable",
+    "provider": "google",
+    "import": "Comforter",
+    "variable": "--font-comforter",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

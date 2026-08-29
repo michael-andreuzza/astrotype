@@ -1,0 +1,29 @@
+{
+  "name": "lisu-bosa",
+  "type": "astrotypes:font",
+  "title": "Lisu Bosa",
+  "description": "Lisu Bosa is a serif font from Google Fonts offering 8 weights from ExtraLight to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Lisu Bosa Variable",
+    "provider": "google",
+    "import": "Lisu_Bosa",
+    "variable": "--font-lisu-bosa",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "lisu"
+    ]
+  }
+}

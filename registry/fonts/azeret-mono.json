@@ -1,0 +1,29 @@
+{
+  "name": "azeret-mono",
+  "type": "astrotypes:font",
+  "title": "Azeret Mono",
+  "description": "Azeret Mono is a monospace font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Monospace",
+  "font": {
+    "family": "Azeret Mono Variable",
+    "provider": "google",
+    "import": "Azeret_Mono",
+    "variable": "--font-azeret-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

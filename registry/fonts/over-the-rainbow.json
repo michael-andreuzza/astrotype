@@ -1,0 +1,21 @@
+{
+  "name": "over-the-rainbow",
+  "type": "astrotypes:font",
+  "title": "Over the Rainbow",
+  "description": "Over the Rainbow brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Over the Rainbow Variable",
+    "provider": "google",
+    "import": "Over_the_Rainbow",
+    "variable": "--font-over-the-rainbow",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

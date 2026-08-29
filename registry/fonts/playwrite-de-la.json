@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-de-la",
+  "type": "astrotypes:font",
+  "title": "Playwrite DE LA",
+  "description": "Playwrite DE LA, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DE LA Variable",
+    "provider": "google",
+    "import": "Playwrite_DE_LA",
+    "variable": "--font-playwrite-de-la",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

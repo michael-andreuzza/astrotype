@@ -1,0 +1,22 @@
+{
+  "name": "league-gothic",
+  "type": "astrotypes:font",
+  "title": "League Gothic",
+  "description": "A sans-serif typeface on Google Fonts, League Gothic ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "League Gothic Variable",
+    "provider": "google",
+    "import": "League_Gothic",
+    "variable": "--font-league-gothic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

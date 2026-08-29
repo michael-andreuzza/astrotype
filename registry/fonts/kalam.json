@@ -1,0 +1,24 @@
+{
+  "name": "kalam",
+  "type": "astrotypes:font",
+  "title": "Kalam",
+  "description": "Preview Kalam, a handwriting font on Google Fonts with 3 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Kalam Variable",
+    "provider": "google",
+    "import": "Kalam",
+    "variable": "--font-kalam",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

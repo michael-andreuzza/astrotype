@@ -1,0 +1,21 @@
+{
+  "name": "doppio-one",
+  "type": "astrotypes:font",
+  "title": "Doppio One",
+  "description": "A sans-serif typeface on Google Fonts, Doppio One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Doppio One Variable",
+    "provider": "google",
+    "import": "Doppio_One",
+    "variable": "--font-doppio-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

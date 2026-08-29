@@ -1,0 +1,21 @@
+{
+  "name": "ponnala",
+  "type": "astrotypes:font",
+  "title": "Ponnala",
+  "description": "Ponnala is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Ponnala Variable",
+    "provider": "google",
+    "import": "Ponnala",
+    "variable": "--font-ponnala",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

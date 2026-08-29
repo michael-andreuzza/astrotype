@@ -1,0 +1,23 @@
+{
+  "name": "edu-vic-wa-nt-beginner",
+  "type": "astrotypes:font",
+  "title": "Edu VIC WA NT Beginner",
+  "description": "A handwriting typeface on Google Fonts, Edu VIC WA NT Beginner ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu VIC WA NT Beginner Variable",
+    "provider": "google",
+    "import": "Edu_VIC_WA_NT_Beginner",
+    "variable": "--font-edu-vic-wa-nt-beginner",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

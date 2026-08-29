@@ -1,0 +1,23 @@
+{
+  "name": "maname",
+  "type": "astrotypes:font",
+  "title": "Maname",
+  "description": "Maname is a serif font from Google Fonts offering a single Regular weight and Vietnamese support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Maname Variable",
+    "provider": "google",
+    "import": "Maname",
+    "variable": "--font-maname",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sinhala",
+      "vietnamese"
+    ]
+  }
+}

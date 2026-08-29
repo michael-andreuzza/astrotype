@@ -1,0 +1,21 @@
+{
+  "name": "ultra",
+  "type": "astrotypes:font",
+  "title": "Ultra",
+  "description": "Ultra is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Ultra Variable",
+    "provider": "google",
+    "import": "Ultra",
+    "variable": "--font-ultra",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

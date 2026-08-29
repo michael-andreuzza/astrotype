@@ -1,0 +1,28 @@
+{
+  "name": "fira-mono",
+  "type": "astrotypes:font",
+  "title": "Fira Mono",
+  "description": "Preview Fira Mono, a monospace font on Google Fonts with 3 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Fira Mono Variable",
+    "provider": "google",
+    "import": "Fira_Mono",
+    "variable": "--font-fira-mono",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "symbols2"
+    ]
+  }
+}

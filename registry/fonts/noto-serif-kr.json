@@ -1,0 +1,31 @@
+{
+  "name": "noto-serif-kr",
+  "type": "astrotypes:font",
+  "title": "Noto Serif KR",
+  "description": "Noto Serif KR is a serif typeface on Google Fonts with 8 weights from ExtraLight to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif KR Variable",
+    "provider": "google",
+    "import": "Noto_Serif_KR",
+    "variable": "--font-noto-serif-kr",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "korean",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

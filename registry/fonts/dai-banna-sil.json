@@ -1,0 +1,26 @@
+{
+  "name": "dai-banna-sil",
+  "type": "astrotypes:font",
+  "title": "Dai Banna SIL",
+  "description": "Preview Dai Banna SIL, a serif font on Google Fonts with 5 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Dai Banna SIL Variable",
+    "provider": "google",
+    "import": "Dai_Banna_SIL",
+    "variable": "--font-dai-banna-sil",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "new-tai-lue"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-vn",
+  "type": "astrotypes:font",
+  "title": "Playwrite VN",
+  "description": "Preview Playwrite VN, a handwriting font on Google Fonts with 4 weights from Thin to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite VN Variable",
+    "provider": "google",
+    "import": "Playwrite_VN",
+    "variable": "--font-playwrite-vn",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

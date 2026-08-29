@@ -1,0 +1,26 @@
+{
+  "name": "mozilla-text",
+  "type": "astrotypes:font",
+  "title": "Mozilla Text",
+  "description": "A sans-serif typeface on Google Fonts, Mozilla Text ships 6 weights from ExtraLight to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mozilla Text Variable",
+    "provider": "google",
+    "import": "Mozilla_Text",
+    "variable": "--font-mozilla-text",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

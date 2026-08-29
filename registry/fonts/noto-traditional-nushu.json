@@ -1,0 +1,26 @@
+{
+  "name": "noto-traditional-nushu",
+  "type": "astrotypes:font",
+  "title": "Noto Traditional Nushu",
+  "description": "Noto Traditional Nushu is a sans-serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Traditional Nushu Variable",
+    "provider": "google",
+    "import": "Noto_Traditional_Nushu",
+    "variable": "--font-noto-traditional-nushu",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nushu"
+    ]
+  }
+}

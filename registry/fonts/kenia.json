@@ -1,0 +1,20 @@
+{
+  "name": "kenia",
+  "type": "astrotypes:font",
+  "title": "Kenia",
+  "description": "A display typeface on Google Fonts, Kenia ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Kenia Variable",
+    "provider": "google",
+    "import": "Kenia",
+    "variable": "--font-kenia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

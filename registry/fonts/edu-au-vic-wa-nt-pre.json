@@ -1,0 +1,24 @@
+{
+  "name": "edu-au-vic-wa-nt-pre",
+  "type": "astrotypes:font",
+  "title": "Edu AU VIC WA NT Pre",
+  "description": "A handwriting typeface on Google Fonts, Edu AU VIC WA NT Pre ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu AU VIC WA NT Pre Variable",
+    "provider": "google",
+    "import": "Edu_AU_VIC_WA_NT_Pre",
+    "variable": "--font-edu-au-vic-wa-nt-pre",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

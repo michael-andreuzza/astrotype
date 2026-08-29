@@ -1,0 +1,27 @@
+{
+  "name": "alkatra",
+  "type": "astrotypes:font",
+  "title": "Alkatra",
+  "description": "Preview Alkatra, a display font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Alkatra Variable",
+    "provider": "google",
+    "import": "Alkatra",
+    "variable": "--font-alkatra",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "devanagari",
+      "latin",
+      "latin-ext",
+      "oriya"
+    ]
+  }
+}

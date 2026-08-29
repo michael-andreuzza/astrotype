@@ -1,0 +1,23 @@
+{
+  "name": "birthstone-bounce",
+  "type": "astrotypes:font",
+  "title": "Birthstone Bounce",
+  "description": "Birthstone Bounce, a handwriting face from Google Fonts, ships 2 weights from Regular to Medium. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Birthstone Bounce Variable",
+    "provider": "google",
+    "import": "Birthstone_Bounce",
+    "variable": "--font-birthstone-bounce",
+    "weight": [
+      "400",
+      "500"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "annapurna-sil",
+  "type": "astrotypes:font",
+  "title": "Annapurna SIL",
+  "description": "Annapurna SIL is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Annapurna SIL Variable",
+    "provider": "google",
+    "import": "Annapurna_SIL",
+    "variable": "--font-annapurna-sil",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

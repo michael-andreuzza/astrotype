@@ -1,0 +1,31 @@
+{
+  "name": "kumbh-sans",
+  "type": "astrotypes:font",
+  "title": "Kumbh Sans",
+  "description": "Kumbh Sans, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kumbh Sans Variable",
+    "provider": "google",
+    "import": "Kumbh_Sans",
+    "variable": "--font-kumbh-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

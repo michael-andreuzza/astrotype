@@ -1,0 +1,23 @@
+{
+  "name": "life-savers",
+  "type": "astrotypes:font",
+  "title": "Life Savers",
+  "description": "Life Savers is a display font from Google Fonts offering 3 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Life Savers Variable",
+    "provider": "google",
+    "import": "Life_Savers",
+    "variable": "--font-life-savers",
+    "weight": [
+      "400",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

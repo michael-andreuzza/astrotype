@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-cz",
+  "type": "astrotypes:font",
+  "title": "Playwrite CZ",
+  "description": "Playwrite CZ, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CZ Variable",
+    "provider": "google",
+    "import": "Playwrite_CZ",
+    "variable": "--font-playwrite-cz",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "agdasima",
+  "type": "astrotypes:font",
+  "title": "Agdasima",
+  "description": "Agdasima brings 2 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Agdasima Variable",
+    "provider": "google",
+    "import": "Agdasima",
+    "variable": "--font-agdasima",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

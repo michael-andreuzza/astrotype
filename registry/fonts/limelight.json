@@ -1,0 +1,21 @@
+{
+  "name": "limelight",
+  "type": "astrotypes:font",
+  "title": "Limelight",
+  "description": "Limelight brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Limelight Variable",
+    "provider": "google",
+    "import": "Limelight",
+    "variable": "--font-limelight",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

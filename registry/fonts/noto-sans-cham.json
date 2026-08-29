@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-cham",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Cham",
+  "description": "Preview Noto Sans Cham, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Cham Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Cham",
+    "variable": "--font-noto-sans-cham",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cham",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

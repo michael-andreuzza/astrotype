@@ -1,0 +1,23 @@
+{
+  "name": "chokokutai",
+  "type": "astrotypes:font",
+  "title": "Chokokutai",
+  "description": "A display typeface on Google Fonts, Chokokutai ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Chokokutai Variable",
+    "provider": "google",
+    "import": "Chokokutai",
+    "variable": "--font-chokokutai",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

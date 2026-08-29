@@ -1,0 +1,26 @@
+{
+  "name": "play",
+  "type": "astrotypes:font",
+  "title": "Play",
+  "description": "Play is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Play Variable",
+    "provider": "google",
+    "import": "Play",
+    "variable": "--font-play",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

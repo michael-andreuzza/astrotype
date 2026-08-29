@@ -1,0 +1,22 @@
+{
+  "name": "secular-one",
+  "type": "astrotypes:font",
+  "title": "Secular One",
+  "description": "Secular One is a sans-serif typeface on Google Fonts with a single Regular weight and Hebrew support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Secular One Variable",
+    "provider": "google",
+    "import": "Secular_One",
+    "variable": "--font-secular-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

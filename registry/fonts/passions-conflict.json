@@ -1,0 +1,22 @@
+{
+  "name": "passions-conflict",
+  "type": "astrotypes:font",
+  "title": "Passions Conflict",
+  "description": "Passions Conflict brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Passions Conflict Variable",
+    "provider": "google",
+    "import": "Passions_Conflict",
+    "variable": "--font-passions-conflict",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

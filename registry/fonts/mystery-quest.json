@@ -1,0 +1,21 @@
+{
+  "name": "mystery-quest",
+  "type": "astrotypes:font",
+  "title": "Mystery Quest",
+  "description": "Mystery Quest is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Mystery Quest Variable",
+    "provider": "google",
+    "import": "Mystery_Quest",
+    "variable": "--font-mystery-quest",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

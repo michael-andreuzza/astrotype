@@ -1,0 +1,19 @@
+{
+  "name": "stardom",
+  "type": "astrotypes:font",
+  "title": "Stardom",
+  "description": "Stardom on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Stardom",
+    "provider": "fontshare",
+    "slug": "stardom",
+    "variable": "--font-stardom",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

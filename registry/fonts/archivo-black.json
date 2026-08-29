@@ -1,0 +1,21 @@
+{
+  "name": "archivo-black",
+  "type": "astrotypes:font",
+  "title": "Archivo Black",
+  "description": "A sans-serif typeface on Google Fonts, Archivo Black ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Archivo Black Variable",
+    "provider": "google",
+    "import": "Archivo_Black",
+    "variable": "--font-archivo-black",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

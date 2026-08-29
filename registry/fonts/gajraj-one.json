@@ -1,0 +1,22 @@
+{
+  "name": "gajraj-one",
+  "type": "astrotypes:font",
+  "title": "Gajraj One",
+  "description": "Preview Gajraj One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Gajraj One Variable",
+    "provider": "google",
+    "import": "Gajraj_One",
+    "variable": "--font-gajraj-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

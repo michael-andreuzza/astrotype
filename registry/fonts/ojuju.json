@@ -1,0 +1,30 @@
+{
+  "name": "ojuju",
+  "type": "astrotypes:font",
+  "title": "Ojuju",
+  "description": "Ojuju is a sans-serif font from Google Fonts offering 7 weights from ExtraLight to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ojuju Variable",
+    "provider": "google",
+    "import": "Ojuju",
+    "variable": "--font-ojuju",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

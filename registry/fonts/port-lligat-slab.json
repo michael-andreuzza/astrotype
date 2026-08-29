@@ -1,0 +1,20 @@
+{
+  "name": "port-lligat-slab",
+  "type": "astrotypes:font",
+  "title": "Port Lligat Slab",
+  "description": "A serif typeface on Google Fonts, Port Lligat Slab ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Port Lligat Slab Variable",
+    "provider": "google",
+    "import": "Port_Lligat_Slab",
+    "variable": "--font-port-lligat-slab",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

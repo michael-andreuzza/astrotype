@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-myanmar",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Myanmar",
+  "description": "Preview Noto Sans Myanmar, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Myanmar Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Myanmar",
+    "variable": "--font-noto-sans-myanmar",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "myanmar"
+    ]
+  }
+}

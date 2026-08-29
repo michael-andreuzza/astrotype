@@ -1,0 +1,21 @@
+{
+  "name": "just-another-hand",
+  "type": "astrotypes:font",
+  "title": "Just Another Hand",
+  "description": "Just Another Hand is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Just Another Hand Variable",
+    "provider": "google",
+    "import": "Just_Another_Hand",
+    "variable": "--font-just-another-hand",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

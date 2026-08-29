@@ -1,0 +1,27 @@
+{
+  "name": "tuffy",
+  "type": "astrotypes:font",
+  "title": "Tuffy",
+  "description": "Tuffy is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tuffy Variable",
+    "provider": "google",
+    "import": "Tuffy",
+    "variable": "--font-tuffy",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "phoenician"
+    ]
+  }
+}

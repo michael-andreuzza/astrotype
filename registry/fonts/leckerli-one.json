@@ -1,0 +1,20 @@
+{
+  "name": "leckerli-one",
+  "type": "astrotypes:font",
+  "title": "Leckerli One",
+  "description": "Leckerli One is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Leckerli One Variable",
+    "provider": "google",
+    "import": "Leckerli_One",
+    "variable": "--font-leckerli-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

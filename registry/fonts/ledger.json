@@ -1,0 +1,22 @@
+{
+  "name": "ledger",
+  "type": "astrotypes:font",
+  "title": "Ledger",
+  "description": "Ledger, a serif face from Google Fonts, ships a single Regular weight and Cyrillic support. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Ledger Variable",
+    "provider": "google",
+    "import": "Ledger",
+    "variable": "--font-ledger",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

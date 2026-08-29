@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-ottoman-siyaq",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Ottoman Siyaq",
+  "description": "Noto Serif Ottoman Siyaq brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Ottoman Siyaq Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Ottoman_Siyaq",
+    "variable": "--font-noto-serif-ottoman-siyaq",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "ottoman-siyaq-numbers"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-hatran",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Hatran",
+  "description": "Noto Sans Hatran, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Hatran Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Hatran",
+    "variable": "--font-noto-sans-hatran",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hatran",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

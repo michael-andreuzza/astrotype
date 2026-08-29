@@ -1,0 +1,19 @@
+{
+  "name": "aktura",
+  "type": "astrotypes:font",
+  "title": "Aktura",
+  "description": "Aktura on Fontshare (Indian Type Foundry).",
+  "category": "Serif,  Blackletter, Display",
+  "font": {
+    "family": "Aktura",
+    "provider": "fontshare",
+    "slug": "aktura",
+    "variable": "--font-aktura",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

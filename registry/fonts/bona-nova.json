@@ -1,0 +1,27 @@
+{
+  "name": "bona-nova",
+  "type": "astrotypes:font",
+  "title": "Bona Nova",
+  "description": "Bona Nova, a serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Bona Nova Variable",
+    "provider": "google",
+    "import": "Bona_Nova",
+    "variable": "--font-bona-nova",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

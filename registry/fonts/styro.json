@@ -1,0 +1,26 @@
+{
+  "name": "styro",
+  "type": "astrotypes:font",
+  "title": "Styro",
+  "description": "Styro on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Styro",
+    "provider": "fontshare",
+    "slug": "styro",
+    "variable": "--font-styro",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

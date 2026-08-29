@@ -1,0 +1,25 @@
+{
+  "name": "dynapuff",
+  "type": "astrotypes:font",
+  "title": "DynaPuff",
+  "description": "DynaPuff brings 4 weights from Regular to Bold of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "DynaPuff Variable",
+    "provider": "google",
+    "import": "DynaPuff",
+    "variable": "--font-dynapuff",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

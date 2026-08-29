@@ -1,0 +1,22 @@
+{
+  "name": "allan",
+  "type": "astrotypes:font",
+  "title": "Allan",
+  "description": "A display typeface on Google Fonts, Allan ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Allan Variable",
+    "provider": "google",
+    "import": "Allan",
+    "variable": "--font-allan",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

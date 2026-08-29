@@ -1,0 +1,20 @@
+{
+  "name": "port-lligat-sans",
+  "type": "astrotypes:font",
+  "title": "Port Lligat Sans",
+  "description": "Port Lligat Sans brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Port Lligat Sans Variable",
+    "provider": "google",
+    "import": "Port_Lligat_Sans",
+    "variable": "--font-port-lligat-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

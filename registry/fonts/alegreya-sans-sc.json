@@ -1,0 +1,32 @@
+{
+  "name": "alegreya-sans-sc",
+  "type": "astrotypes:font",
+  "title": "Alegreya Sans SC",
+  "description": "Alegreya Sans SC, a sans-serif face from Google Fonts, ships 7 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Alegreya Sans SC Variable",
+    "provider": "google",
+    "import": "Alegreya_Sans_SC",
+    "variable": "--font-alegreya-sans-sc",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

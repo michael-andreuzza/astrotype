@@ -1,0 +1,22 @@
+{
+  "name": "twinkle-star",
+  "type": "astrotypes:font",
+  "title": "Twinkle Star",
+  "description": "Twinkle Star, a handwriting face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Twinkle Star Variable",
+    "provider": "google",
+    "import": "Twinkle_Star",
+    "variable": "--font-twinkle-star",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

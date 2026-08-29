@@ -1,0 +1,21 @@
+{
+  "name": "aladin",
+  "type": "astrotypes:font",
+  "title": "Aladin",
+  "description": "Aladin is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Aladin Variable",
+    "provider": "google",
+    "import": "Aladin",
+    "variable": "--font-aladin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

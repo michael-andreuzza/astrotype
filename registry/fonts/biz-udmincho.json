@@ -1,0 +1,25 @@
+{
+  "name": "biz-udmincho",
+  "type": "astrotypes:font",
+  "title": "BIZ UDMincho",
+  "description": "BIZ UDMincho is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "BIZ UDMincho Variable",
+    "provider": "google",
+    "import": "BIZ_UDMincho",
+    "variable": "--font-biz-udmincho",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "greek-ext",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

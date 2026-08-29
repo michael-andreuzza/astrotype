@@ -1,0 +1,37 @@
+{
+  "name": "ysabeau-infant",
+  "type": "astrotypes:font",
+  "title": "Ysabeau Infant",
+  "description": "Ysabeau Infant is a sans-serif font from Google Fonts offering 11 weights from 1 to 1000. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ysabeau Infant Variable",
+    "provider": "google",
+    "import": "Ysabeau_Infant",
+    "variable": "--font-ysabeau-infant",
+    "weight": [
+      "1",
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "finlandica",
+  "type": "astrotypes:font",
+  "title": "Finlandica",
+  "description": "Finlandica brings 4 weights from Regular to Bold of sans-serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Finlandica Variable",
+    "provider": "google",
+    "import": "Finlandica",
+    "variable": "--font-finlandica",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

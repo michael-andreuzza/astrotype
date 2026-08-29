@@ -1,0 +1,28 @@
+{
+  "name": "lateef",
+  "type": "astrotypes:font",
+  "title": "Lateef",
+  "description": "Lateef brings 7 weights from ExtraLight to ExtraBold of serif character from Google Fonts, plus Arabic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Lateef Variable",
+    "provider": "google",
+    "import": "Lateef",
+    "variable": "--font-lateef",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "sarala",
+  "type": "astrotypes:font",
+  "title": "Sarala",
+  "description": "Sarala is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sarala Variable",
+    "provider": "google",
+    "import": "Sarala",
+    "variable": "--font-sarala",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

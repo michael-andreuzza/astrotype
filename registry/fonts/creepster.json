@@ -1,0 +1,20 @@
+{
+  "name": "creepster",
+  "type": "astrotypes:font",
+  "title": "Creepster",
+  "description": "Creepster is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Creepster Variable",
+    "provider": "google",
+    "import": "Creepster",
+    "variable": "--font-creepster",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

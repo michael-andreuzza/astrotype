@@ -1,0 +1,21 @@
+{
+  "name": "jersey-20",
+  "type": "astrotypes:font",
+  "title": "Jersey 20",
+  "description": "Jersey 20, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 20 Variable",
+    "provider": "google",
+    "import": "Jersey_20",
+    "variable": "--font-jersey-20",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

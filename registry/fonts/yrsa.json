@@ -1,0 +1,26 @@
+{
+  "name": "yrsa",
+  "type": "astrotypes:font",
+  "title": "Yrsa",
+  "description": "Yrsa brings 5 weights from Light to Bold of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Yrsa Variable",
+    "provider": "google",
+    "import": "Yrsa",
+    "variable": "--font-yrsa",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

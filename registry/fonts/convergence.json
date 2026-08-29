@@ -1,0 +1,21 @@
+{
+  "name": "convergence",
+  "type": "astrotypes:font",
+  "title": "Convergence",
+  "description": "Convergence brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Convergence Variable",
+    "provider": "google",
+    "import": "Convergence",
+    "variable": "--font-convergence",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

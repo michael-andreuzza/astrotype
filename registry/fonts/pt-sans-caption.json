@@ -1,0 +1,24 @@
+{
+  "name": "pt-sans-caption",
+  "type": "astrotypes:font",
+  "title": "PT Sans Caption",
+  "description": "PT Sans Caption, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "PT Sans Caption Variable",
+    "provider": "google",
+    "import": "PT_Sans_Caption",
+    "variable": "--font-pt-sans-caption",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

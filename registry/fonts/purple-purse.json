@@ -1,0 +1,21 @@
+{
+  "name": "purple-purse",
+  "type": "astrotypes:font",
+  "title": "Purple Purse",
+  "description": "Purple Purse is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Purple Purse Variable",
+    "provider": "google",
+    "import": "Purple_Purse",
+    "variable": "--font-purple-purse",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

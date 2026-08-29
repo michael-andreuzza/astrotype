@@ -1,0 +1,33 @@
+{
+  "name": "source-sans-3",
+  "type": "astrotypes:font",
+  "title": "Source Sans 3",
+  "description": "Source Sans 3 is a sans-serif font from Google Fonts offering 8 weights from ExtraLight to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Source Sans 3 Variable",
+    "provider": "google",
+    "import": "Source_Sans_3",
+    "variable": "--font-source-sans-3",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

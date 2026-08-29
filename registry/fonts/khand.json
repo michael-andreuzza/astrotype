@@ -1,0 +1,26 @@
+{
+  "name": "khand",
+  "type": "astrotypes:font",
+  "title": "Khand",
+  "description": "Preview Khand, a sans-serif font on Google Fonts with 5 weights from Light to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Khand Variable",
+    "provider": "google",
+    "import": "Khand",
+    "variable": "--font-khand",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

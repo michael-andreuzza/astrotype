@@ -1,0 +1,30 @@
+{
+  "name": "suse",
+  "type": "astrotypes:font",
+  "title": "SUSE",
+  "description": "A sans-serif typeface on Google Fonts, SUSE ships 9 weights from Thin to Black and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "SUSE Variable",
+    "provider": "google",
+    "import": "SUSE",
+    "variable": "--font-suse",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

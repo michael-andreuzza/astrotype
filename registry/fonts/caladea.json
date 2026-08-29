@@ -1,0 +1,22 @@
+{
+  "name": "caladea",
+  "type": "astrotypes:font",
+  "title": "Caladea",
+  "description": "Caladea brings 2 weights from Regular to Bold of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Caladea Variable",
+    "provider": "google",
+    "import": "Caladea",
+    "variable": "--font-caladea",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

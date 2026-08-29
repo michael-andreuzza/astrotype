@@ -1,0 +1,23 @@
+{
+  "name": "black-ops-one",
+  "type": "astrotypes:font",
+  "title": "Black Ops One",
+  "description": "Black Ops One, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Black Ops One Variable",
+    "provider": "google",
+    "import": "Black_Ops_One",
+    "variable": "--font-black-ops-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

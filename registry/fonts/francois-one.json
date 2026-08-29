@@ -1,0 +1,22 @@
+{
+  "name": "francois-one",
+  "type": "astrotypes:font",
+  "title": "Francois One",
+  "description": "Preview Francois One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Francois One Variable",
+    "provider": "google",
+    "import": "Francois_One",
+    "variable": "--font-francois-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

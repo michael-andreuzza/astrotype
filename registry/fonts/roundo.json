@@ -1,0 +1,24 @@
+{
+  "name": "roundo",
+  "type": "astrotypes:font",
+  "title": "Roundo",
+  "description": "Roundo on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Roundo",
+    "provider": "fontshare",
+    "slug": "roundo",
+    "variable": "--font-roundo",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

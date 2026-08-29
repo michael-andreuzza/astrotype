@@ -1,0 +1,25 @@
+{
+  "name": "playfair-display-sc",
+  "type": "astrotypes:font",
+  "title": "Playfair Display SC",
+  "description": "Preview Playfair Display SC, a serif font on Google Fonts with 3 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Playfair Display SC Variable",
+    "provider": "google",
+    "import": "Playfair_Display_SC",
+    "variable": "--font-playfair-display-sc",
+    "weight": [
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

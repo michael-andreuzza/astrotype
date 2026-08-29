@@ -1,0 +1,25 @@
+{
+  "name": "old-standard-tt",
+  "type": "astrotypes:font",
+  "title": "Old Standard TT",
+  "description": "Preview Old Standard TT, a serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Old Standard TT Variable",
+    "provider": "google",
+    "import": "Old_Standard_TT",
+    "variable": "--font-old-standard-tt",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

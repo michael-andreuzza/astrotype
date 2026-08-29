@@ -1,0 +1,21 @@
+{
+  "name": "monoton",
+  "type": "astrotypes:font",
+  "title": "Monoton",
+  "description": "Preview Monoton, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Monoton Variable",
+    "provider": "google",
+    "import": "Monoton",
+    "variable": "--font-monoton",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

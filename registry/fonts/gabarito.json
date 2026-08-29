@@ -1,0 +1,26 @@
+{
+  "name": "gabarito",
+  "type": "astrotypes:font",
+  "title": "Gabarito",
+  "description": "Gabarito is a display font from Google Fonts offering 6 weights from Regular to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Gabarito Variable",
+    "provider": "google",
+    "import": "Gabarito",
+    "variable": "--font-gabarito",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

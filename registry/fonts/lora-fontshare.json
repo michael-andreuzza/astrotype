@@ -1,0 +1,22 @@
+{
+  "name": "lora-fontshare",
+  "type": "astrotypes:font",
+  "title": "Lora",
+  "description": "Lora on Fontshare.",
+  "category": "Serif",
+  "font": {
+    "family": "Lora",
+    "provider": "fontshare",
+    "slug": "lora",
+    "variable": "--font-lora-fontshare",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

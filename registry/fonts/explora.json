@@ -1,0 +1,23 @@
+{
+  "name": "explora",
+  "type": "astrotypes:font",
+  "title": "Explora",
+  "description": "Explora brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Explora Variable",
+    "provider": "google",
+    "import": "Explora",
+    "variable": "--font-explora",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cherokee",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

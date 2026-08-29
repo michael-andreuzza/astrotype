@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-dk-loopet",
+  "type": "astrotypes:font",
+  "title": "Playwrite DK Loopet",
+  "description": "Playwrite DK Loopet, a handwriting face from Google Fonts, ships 4 weights from Thin to Regular. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DK Loopet Variable",
+    "provider": "google",
+    "import": "Playwrite_DK_Loopet",
+    "variable": "--font-playwrite-dk-loopet",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

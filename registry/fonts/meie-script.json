@@ -1,0 +1,21 @@
+{
+  "name": "meie-script",
+  "type": "astrotypes:font",
+  "title": "Meie Script",
+  "description": "A handwriting typeface on Google Fonts, Meie Script ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Meie Script Variable",
+    "provider": "google",
+    "import": "Meie_Script",
+    "variable": "--font-meie-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

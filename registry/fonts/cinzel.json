@@ -1,0 +1,26 @@
+{
+  "name": "cinzel",
+  "type": "astrotypes:font",
+  "title": "Cinzel",
+  "description": "Cinzel, a serif face from Google Fonts, ships 6 weights from Regular to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Cinzel Variable",
+    "provider": "google",
+    "import": "Cinzel",
+    "variable": "--font-cinzel",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

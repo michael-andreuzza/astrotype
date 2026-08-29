@@ -1,0 +1,28 @@
+{
+  "name": "koho",
+  "type": "astrotypes:font",
+  "title": "KoHo",
+  "description": "KoHo, a sans-serif face from Google Fonts, ships 6 weights from ExtraLight to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "KoHo Variable",
+    "provider": "google",
+    "import": "KoHo",
+    "variable": "--font-koho",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

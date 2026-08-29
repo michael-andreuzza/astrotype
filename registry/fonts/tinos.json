@@ -1,0 +1,28 @@
+{
+  "name": "tinos",
+  "type": "astrotypes:font",
+  "title": "Tinos",
+  "description": "Tinos is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Tinos Variable",
+    "provider": "google",
+    "import": "Tinos",
+    "variable": "--font-tinos",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "asul",
+  "type": "astrotypes:font",
+  "title": "Asul",
+  "description": "Asul is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Asul Variable",
+    "provider": "google",
+    "import": "Asul",
+    "variable": "--font-asul",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "libre-barcode-ean13-text",
+  "type": "astrotypes:font",
+  "title": "Libre Barcode EAN13 Text",
+  "description": "Libre Barcode EAN13 Text is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Libre Barcode EAN13 Text Variable",
+    "provider": "google",
+    "import": "Libre_Barcode_EAN13_Text",
+    "variable": "--font-libre-barcode-ean13-text",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

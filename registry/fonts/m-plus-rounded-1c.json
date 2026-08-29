@@ -1,0 +1,34 @@
+{
+  "name": "m-plus-rounded-1c",
+  "type": "astrotypes:font",
+  "title": "M PLUS Rounded 1c",
+  "description": "M PLUS Rounded 1c, a sans-serif face from Google Fonts, ships 7 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "M PLUS Rounded 1c Variable",
+    "provider": "google",
+    "import": "M_PLUS_Rounded_1c",
+    "variable": "--font-m-plus-rounded-1c",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

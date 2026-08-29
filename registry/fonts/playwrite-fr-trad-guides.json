@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-fr-trad-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite FR Trad Guides",
+  "description": "Preview Playwrite FR Trad Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite FR Trad Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_FR_Trad_Guides",
+    "variable": "--font-playwrite-fr-trad-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

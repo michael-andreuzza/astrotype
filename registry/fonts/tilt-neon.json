@@ -1,0 +1,22 @@
+{
+  "name": "tilt-neon",
+  "type": "astrotypes:font",
+  "title": "Tilt Neon",
+  "description": "Tilt Neon is a display typeface on Google Fonts with a single Regular weight and Vietnamese support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Tilt Neon Variable",
+    "provider": "google",
+    "import": "Tilt_Neon",
+    "variable": "--font-tilt-neon",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

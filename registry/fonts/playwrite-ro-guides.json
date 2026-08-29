@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-ro-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite RO Guides",
+  "description": "Playwrite RO Guides is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite RO Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_RO_Guides",
+    "variable": "--font-playwrite-ro-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

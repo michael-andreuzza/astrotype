@@ -1,0 +1,37 @@
+{
+  "name": "ysabeau",
+  "type": "astrotypes:font",
+  "title": "Ysabeau",
+  "description": "Ysabeau is a sans-serif typeface on Google Fonts with 11 weights from 1 to 1000. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ysabeau Variable",
+    "provider": "google",
+    "import": "Ysabeau",
+    "variable": "--font-ysabeau",
+    "weight": [
+      "1",
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "fascinate",
+  "type": "astrotypes:font",
+  "title": "Fascinate",
+  "description": "Fascinate is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Fascinate Variable",
+    "provider": "google",
+    "import": "Fascinate",
+    "variable": "--font-fascinate",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

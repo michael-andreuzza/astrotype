@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-chakma",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Chakma",
+  "description": "Preview Noto Sans Chakma, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Chakma Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Chakma",
+    "variable": "--font-noto-sans-chakma",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chakma",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

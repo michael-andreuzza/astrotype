@@ -1,0 +1,29 @@
+{
+  "name": "mada",
+  "type": "astrotypes:font",
+  "title": "Mada",
+  "description": "Mada, a sans-serif face from Google Fonts, ships 8 weights from ExtraLight to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mada Variable",
+    "provider": "google",
+    "import": "Mada",
+    "variable": "--font-mada",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

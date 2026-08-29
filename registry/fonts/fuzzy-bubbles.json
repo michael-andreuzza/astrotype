@@ -1,0 +1,23 @@
+{
+  "name": "fuzzy-bubbles",
+  "type": "astrotypes:font",
+  "title": "Fuzzy Bubbles",
+  "description": "Fuzzy Bubbles is a handwriting typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Fuzzy Bubbles Variable",
+    "provider": "google",
+    "import": "Fuzzy_Bubbles",
+    "variable": "--font-fuzzy-bubbles",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

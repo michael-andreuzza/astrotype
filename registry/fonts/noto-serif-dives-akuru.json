@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-dives-akuru",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Dives Akuru",
+  "description": "Noto Serif Dives Akuru brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Dives Akuru Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Dives_Akuru",
+    "variable": "--font-noto-serif-dives-akuru",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "dives-akuru",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

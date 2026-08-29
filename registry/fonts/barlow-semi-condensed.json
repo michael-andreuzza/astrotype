@@ -1,0 +1,30 @@
+{
+  "name": "barlow-semi-condensed",
+  "type": "astrotypes:font",
+  "title": "Barlow Semi Condensed",
+  "description": "Preview Barlow Semi Condensed, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Barlow Semi Condensed Variable",
+    "provider": "google",
+    "import": "Barlow_Semi_Condensed",
+    "variable": "--font-barlow-semi-condensed",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

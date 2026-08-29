@@ -1,0 +1,32 @@
+{
+  "name": "noto-sans-tc",
+  "type": "astrotypes:font",
+  "title": "Noto Sans TC",
+  "description": "Preview Noto Sans TC, a sans-serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans TC Variable",
+    "provider": "google",
+    "import": "Noto_Sans_TC",
+    "variable": "--font-noto-sans-tc",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

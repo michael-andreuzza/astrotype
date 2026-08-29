@@ -1,0 +1,24 @@
+{
+  "name": "rowdies",
+  "type": "astrotypes:font",
+  "title": "Rowdies",
+  "description": "Rowdies brings 3 weights from Light to Bold of display character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Rowdies Variable",
+    "provider": "google",
+    "import": "Rowdies",
+    "variable": "--font-rowdies",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

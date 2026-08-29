@@ -1,0 +1,29 @@
+{
+  "name": "bitcount-grid-single",
+  "type": "astrotypes:font",
+  "title": "Bitcount Grid Single",
+  "description": "Preview Bitcount Grid Single, a display font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Bitcount Grid Single Variable",
+    "provider": "google",
+    "import": "Bitcount_Grid_Single",
+    "variable": "--font-bitcount-grid-single",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

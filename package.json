@@ -1,0 +1,41 @@
+{
+  "name": "astrotype",
+  "description": "Astro-first font registry and CLI for installing pairings or single fonts.",
+  "type": "module",
+  "version": "0.6.0",
+  "private": false,
+  "keywords": [
+    "astro",
+    "typography",
+    "fonts",
+    "font-pairing",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michael-andreuzza/astrotype.git"
+  },
+  "homepage": "https://astrotypes.com",
+  "bugs": {
+    "url": "https://github.com/michael-andreuzza/astrotype/issues"
+  },
+  "files": [
+    "bin/",
+    "cli/",
+    "integration/",
+    "registry/",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./integration": "./integration/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "astrotypes": "./bin/astrotypes.mjs"
+  }
+}

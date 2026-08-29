@@ -1,0 +1,23 @@
+{
+  "name": "space-grotesk-fontshare",
+  "type": "astrotypes:font",
+  "title": "Space Grotesk",
+  "description": "Space Grotesk on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Space Grotesk",
+    "provider": "fontshare",
+    "slug": "space-grotesk",
+    "variable": "--font-space-grotesk-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

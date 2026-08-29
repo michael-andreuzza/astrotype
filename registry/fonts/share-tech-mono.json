@@ -1,0 +1,20 @@
+{
+  "name": "share-tech-mono",
+  "type": "astrotypes:font",
+  "title": "Share Tech Mono",
+  "description": "A monospace typeface on Google Fonts, Share Tech Mono ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Monospace",
+  "font": {
+    "family": "Share Tech Mono Variable",
+    "provider": "google",
+    "import": "Share_Tech_Mono",
+    "variable": "--font-share-tech-mono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

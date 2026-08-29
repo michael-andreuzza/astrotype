@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-sk",
+  "type": "astrotypes:font",
+  "title": "Playwrite SK",
+  "description": "Preview Playwrite SK, a handwriting font on Google Fonts with 4 weights from Thin to Regular. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite SK Variable",
+    "provider": "google",
+    "import": "Playwrite_SK",
+    "variable": "--font-playwrite-sk",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

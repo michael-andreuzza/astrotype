@@ -1,0 +1,25 @@
+{
+  "name": "suwannaphum",
+  "type": "astrotypes:font",
+  "title": "Suwannaphum",
+  "description": "Suwannaphum is a serif font from Google Fonts offering 5 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Suwannaphum Variable",
+    "provider": "google",
+    "import": "Suwannaphum",
+    "variable": "--font-suwannaphum",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

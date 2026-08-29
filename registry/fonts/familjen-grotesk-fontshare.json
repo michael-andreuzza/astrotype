@@ -1,0 +1,22 @@
+{
+  "name": "familjen-grotesk-fontshare",
+  "type": "astrotypes:font",
+  "title": "Familjen Grotesk",
+  "description": "Familjen Grotesk on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Familjen Grotesk",
+    "provider": "fontshare",
+    "slug": "familjen-grotesk",
+    "variable": "--font-familjen-grotesk-fontshare",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

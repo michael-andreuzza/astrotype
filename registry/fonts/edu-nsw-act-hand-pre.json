@@ -1,0 +1,24 @@
+{
+  "name": "edu-nsw-act-hand-pre",
+  "type": "astrotypes:font",
+  "title": "Edu NSW ACT Hand Pre",
+  "description": "Preview Edu NSW ACT Hand Pre, a handwriting font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Edu NSW ACT Hand Pre Variable",
+    "provider": "google",
+    "import": "Edu_NSW_ACT_Hand_Pre",
+    "variable": "--font-edu-nsw-act-hand-pre",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

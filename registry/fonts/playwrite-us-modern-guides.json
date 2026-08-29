@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-us-modern-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite US Modern Guides",
+  "description": "Preview Playwrite US Modern Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite US Modern Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_US_Modern_Guides",
+    "variable": "--font-playwrite-us-modern-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

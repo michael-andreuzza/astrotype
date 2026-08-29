@@ -1,0 +1,20 @@
+{
+  "name": "geo",
+  "type": "astrotypes:font",
+  "title": "Geo",
+  "description": "Geo brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Geo Variable",
+    "provider": "google",
+    "import": "Geo",
+    "variable": "--font-geo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

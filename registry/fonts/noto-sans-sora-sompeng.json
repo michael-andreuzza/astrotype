@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-sora-sompeng",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Sora Sompeng",
+  "description": "Preview Noto Sans Sora Sompeng, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Sora Sompeng Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Sora_Sompeng",
+    "variable": "--font-noto-sans-sora-sompeng",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sora-sompeng"
+    ]
+  }
+}

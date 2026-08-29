@@ -1,0 +1,21 @@
+{
+  "name": "ravi-prakash",
+  "type": "astrotypes:font",
+  "title": "Ravi Prakash",
+  "description": "Ravi Prakash is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Ravi Prakash Variable",
+    "provider": "google",
+    "import": "Ravi_Prakash",
+    "variable": "--font-ravi-prakash",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

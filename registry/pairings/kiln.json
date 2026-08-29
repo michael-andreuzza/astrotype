@@ -1,0 +1,68 @@
+{
+  "id": "d22236ef-e945-40d7-bd6e-98f4cc7fe83a",
+  "name": "kiln",
+  "aliases": [
+    "rhodium",
+    "bespoke-stencil-supreme"
+  ],
+  "type": "astrotypes:pairing",
+  "title": "Bespoke Stencil + Supreme - bespoke-stencil + supreme",
+  "description": "Official pairing from Fontshare Pairs — Bespoke Stencil with Supreme. https://www.fontshare.com/pairs",
+  "category": "sans-serif",
+  "fonts": {
+    "heading": "bespoke-stencil",
+    "body": "supreme"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-bespoke-stencil)",
+    "--font-body": "var(--font-supreme)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-bespoke-stencil)",
+      "--font-body": "var(--font-supreme)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "source": "fontshare-pairs",
+    "mood": [
+      "clean"
+    ],
+    "useCase": [
+      "web",
+      "branding"
+    ],
+    "preview": "Barring injury, Root will go miles past my record"
+  }
+}

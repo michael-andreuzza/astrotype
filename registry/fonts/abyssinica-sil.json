@@ -1,0 +1,22 @@
+{
+  "name": "abyssinica-sil",
+  "type": "astrotypes:font",
+  "title": "Abyssinica SIL",
+  "description": "Abyssinica SIL brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Abyssinica SIL Variable",
+    "provider": "google",
+    "import": "Abyssinica_SIL",
+    "variable": "--font-abyssinica-sil",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "ethiopic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

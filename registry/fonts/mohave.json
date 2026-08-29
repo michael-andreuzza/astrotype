@@ -1,0 +1,25 @@
+{
+  "name": "mohave",
+  "type": "astrotypes:font",
+  "title": "Mohave",
+  "description": "Mohave is a sans-serif typeface on Google Fonts with 5 weights from Light to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mohave Variable",
+    "provider": "google",
+    "import": "Mohave",
+    "variable": "--font-mohave",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "roboto-serif",
+  "type": "astrotypes:font",
+  "title": "Roboto Serif",
+  "description": "Roboto Serif, a serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Roboto Serif Variable",
+    "provider": "google",
+    "import": "Roboto_Serif",
+    "variable": "--font-roboto-serif",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

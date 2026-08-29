@@ -1,0 +1,25 @@
+{
+  "name": "didact-gothic",
+  "type": "astrotypes:font",
+  "title": "Didact Gothic",
+  "description": "Preview Didact Gothic, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Didact Gothic Variable",
+    "provider": "google",
+    "import": "Didact_Gothic",
+    "variable": "--font-didact-gothic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

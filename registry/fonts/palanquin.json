@@ -1,0 +1,28 @@
+{
+  "name": "palanquin",
+  "type": "astrotypes:font",
+  "title": "Palanquin",
+  "description": "Palanquin is a sans-serif font from Google Fonts offering 7 weights from Thin to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Palanquin Variable",
+    "provider": "google",
+    "import": "Palanquin",
+    "variable": "--font-palanquin",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

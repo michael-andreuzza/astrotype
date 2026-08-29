@@ -1,0 +1,29 @@
+{
+  "name": "anek-tamil",
+  "type": "astrotypes:font",
+  "title": "Anek Tamil",
+  "description": "Anek Tamil, a sans-serif face from Google Fonts, ships 8 weights from Thin to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Tamil Variable",
+    "provider": "google",
+    "import": "Anek_Tamil",
+    "variable": "--font-anek-tamil",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil"
+    ]
+  }
+}

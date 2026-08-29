@@ -1,0 +1,67 @@
+{
+  "id": "5e4a9f61-08a3-4fed-882c-67d05e2094d6",
+  "name": "vault",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Vault - martian-mono + work-sans",
+  "description": "Martian Mono reads like code without shouting; Work Sans balances the pairing for UI copy.",
+  "category": "mono",
+  "fonts": {
+    "heading": "martian-mono",
+    "body": "work-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-martian-mono)",
+    "--font-body": "var(--font-work-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-martian-mono)",
+      "--font-body": "var(--font-work-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "technical",
+      "minimal",
+      "precise"
+    ],
+    "useCase": [
+      "developer marketing",
+      "docs",
+      "portfolio"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

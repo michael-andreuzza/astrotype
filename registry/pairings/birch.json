@@ -1,0 +1,66 @@
+{
+  "id": "d9eee4ce-75c1-41f9-8993-45997a32122b",
+  "name": "birch",
+  "aliases": [],
+  "type": "astrotypes:pairing",
+  "title": "Birch - anton + work-sans",
+  "description": "Bold display-first pairing for impact.",
+  "category": "display",
+  "fonts": {
+    "heading": "anton",
+    "body": "work-sans"
+  },
+  "tokens": {
+    "--font-heading": "var(--font-anton)",
+    "--font-body": "var(--font-work-sans)"
+  },
+  "typography": {
+    "h1": {
+      "font-size": "2.25rem",
+      "line-height": "1.2",
+      "letter-spacing": "-0.02em",
+      "font-weight": "700"
+    },
+    "h2": {
+      "font-size": "1.875rem",
+      "line-height": "1.25",
+      "letter-spacing": "-0.015em",
+      "font-weight": "600"
+    },
+    "h3": {
+      "font-size": "1.5rem",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "font-weight": "600"
+    },
+    "body": {
+      "font-size": "1rem",
+      "line-height": "1.65",
+      "font-weight": "400"
+    }
+  },
+  "css": {
+    ":root": {
+      "--font-heading": "var(--font-anton)",
+      "--font-body": "var(--font-work-sans)"
+    },
+    "h1, h2, h3, h4, h5, h6": {
+      "font-family": "var(--font-heading)"
+    },
+    "body, p": {
+      "font-family": "var(--font-body)"
+    }
+  },
+  "meta": {
+    "mood": [
+      "bold",
+      "impactful"
+    ],
+    "useCase": [
+      "news",
+      "sports",
+      "media"
+    ],
+    "preview": "The quick brown fox jumps over the lazy dog."
+  }
+}

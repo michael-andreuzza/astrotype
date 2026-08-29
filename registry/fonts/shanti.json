@@ -1,0 +1,21 @@
+{
+  "name": "shanti",
+  "type": "astrotypes:font",
+  "title": "Shanti",
+  "description": "Shanti is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Shanti Variable",
+    "provider": "google",
+    "import": "Shanti",
+    "variable": "--font-shanti",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

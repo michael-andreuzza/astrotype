@@ -1,0 +1,21 @@
+{
+  "name": "basic",
+  "type": "astrotypes:font",
+  "title": "Basic",
+  "description": "A sans-serif typeface on Google Fonts, Basic ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Basic Variable",
+    "provider": "google",
+    "import": "Basic",
+    "variable": "--font-basic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

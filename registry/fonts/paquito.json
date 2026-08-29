@@ -1,0 +1,21 @@
+{
+  "name": "paquito",
+  "type": "astrotypes:font",
+  "title": "Paquito",
+  "description": "Paquito on Fontshare (Indian Type Foundry).",
+  "category": "Serif, Slab",
+  "font": {
+    "family": "Paquito",
+    "provider": "fontshare",
+    "slug": "paquito",
+    "variable": "--font-paquito",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

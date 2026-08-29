@@ -1,0 +1,20 @@
+{
+  "name": "delius-swash-caps",
+  "type": "astrotypes:font",
+  "title": "Delius Swash Caps",
+  "description": "Delius Swash Caps brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Delius Swash Caps Variable",
+    "provider": "google",
+    "import": "Delius_Swash_Caps",
+    "variable": "--font-delius-swash-caps",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

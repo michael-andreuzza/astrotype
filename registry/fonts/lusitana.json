@@ -1,0 +1,21 @@
+{
+  "name": "lusitana",
+  "type": "astrotypes:font",
+  "title": "Lusitana",
+  "description": "Lusitana is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Lusitana Variable",
+    "provider": "google",
+    "import": "Lusitana",
+    "variable": "--font-lusitana",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

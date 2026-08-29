@@ -1,0 +1,21 @@
+{
+  "name": "radley",
+  "type": "astrotypes:font",
+  "title": "Radley",
+  "description": "Radley is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Radley Variable",
+    "provider": "google",
+    "import": "Radley",
+    "variable": "--font-radley",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

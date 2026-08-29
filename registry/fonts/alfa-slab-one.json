@@ -1,0 +1,22 @@
+{
+  "name": "alfa-slab-one",
+  "type": "astrotypes:font",
+  "title": "Alfa Slab One",
+  "description": "Preview Alfa Slab One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Alfa Slab One Variable",
+    "provider": "google",
+    "import": "Alfa_Slab_One",
+    "variable": "--font-alfa-slab-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

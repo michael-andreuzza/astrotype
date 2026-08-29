@@ -1,0 +1,22 @@
+{
+  "name": "kadwa",
+  "type": "astrotypes:font",
+  "title": "Kadwa",
+  "description": "A serif typeface on Google Fonts, Kadwa ships 2 weights from Regular to Bold and Devanagari support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Kadwa Variable",
+    "provider": "google",
+    "import": "Kadwa",
+    "variable": "--font-kadwa",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin"
+    ]
+  }
+}

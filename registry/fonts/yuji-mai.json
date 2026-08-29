@@ -1,0 +1,23 @@
+{
+  "name": "yuji-mai",
+  "type": "astrotypes:font",
+  "title": "Yuji Mai",
+  "description": "Yuji Mai is a serif font from Google Fonts offering a single Regular weight and Cyrillic support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Yuji Mai Variable",
+    "provider": "google",
+    "import": "Yuji_Mai",
+    "variable": "--font-yuji-mai",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "yuji-syuku",
+  "type": "astrotypes:font",
+  "title": "Yuji Syuku",
+  "description": "Yuji Syuku is a serif font from Google Fonts offering a single Regular weight and Cyrillic support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Yuji Syuku Variable",
+    "provider": "google",
+    "import": "Yuji_Syuku",
+    "variable": "--font-yuji-syuku",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

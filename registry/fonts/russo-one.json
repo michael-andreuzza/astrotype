@@ -1,0 +1,22 @@
+{
+  "name": "russo-one",
+  "type": "astrotypes:font",
+  "title": "Russo One",
+  "description": "Russo One brings a single Regular weight of sans-serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Russo One Variable",
+    "provider": "google",
+    "import": "Russo_One",
+    "variable": "--font-russo-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

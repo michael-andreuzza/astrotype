@@ -1,0 +1,22 @@
+{
+  "name": "birthstone",
+  "type": "astrotypes:font",
+  "title": "Birthstone",
+  "description": "Birthstone is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Birthstone Variable",
+    "provider": "google",
+    "import": "Birthstone",
+    "variable": "--font-birthstone",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

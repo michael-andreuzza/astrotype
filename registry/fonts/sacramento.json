@@ -1,0 +1,21 @@
+{
+  "name": "sacramento",
+  "type": "astrotypes:font",
+  "title": "Sacramento",
+  "description": "Sacramento brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sacramento Variable",
+    "provider": "google",
+    "import": "Sacramento",
+    "variable": "--font-sacramento",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

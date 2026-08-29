@@ -1,0 +1,21 @@
+{
+  "name": "gamja-flower",
+  "type": "astrotypes:font",
+  "title": "Gamja Flower",
+  "description": "A handwriting typeface on Google Fonts, Gamja Flower ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gamja Flower Variable",
+    "provider": "google",
+    "import": "Gamja_Flower",
+    "variable": "--font-gamja-flower",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

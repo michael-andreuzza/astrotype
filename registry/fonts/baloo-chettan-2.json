@@ -1,0 +1,27 @@
+{
+  "name": "baloo-chettan-2",
+  "type": "astrotypes:font",
+  "title": "Baloo Chettan 2",
+  "description": "Preview Baloo Chettan 2, a display font on Google Fonts with 5 weights from Regular to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Baloo Chettan 2 Variable",
+    "provider": "google",
+    "import": "Baloo_Chettan_2",
+    "variable": "--font-baloo-chettan-2",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam",
+      "vietnamese"
+    ]
+  }
+}

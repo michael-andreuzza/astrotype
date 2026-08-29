@@ -1,0 +1,31 @@
+{
+  "name": "unbounded",
+  "type": "astrotypes:font",
+  "title": "Unbounded",
+  "description": "Unbounded is a sans-serif typeface on Google Fonts with 8 weights from ExtraLight to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Unbounded Variable",
+    "provider": "google",
+    "import": "Unbounded",
+    "variable": "--font-unbounded",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-ro",
+  "type": "astrotypes:font",
+  "title": "Playwrite RO",
+  "description": "Playwrite RO is a handwriting font from Google Fonts offering 4 weights from Thin to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite RO Variable",
+    "provider": "google",
+    "import": "Playwrite_RO",
+    "variable": "--font-playwrite-ro",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

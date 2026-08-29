@@ -1,0 +1,22 @@
+{
+  "name": "elsie-swash-caps",
+  "type": "astrotypes:font",
+  "title": "Elsie Swash Caps",
+  "description": "Elsie Swash Caps, a display face from Google Fonts, ships 2 weights from Regular to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Elsie Swash Caps Variable",
+    "provider": "google",
+    "import": "Elsie_Swash_Caps",
+    "variable": "--font-elsie-swash-caps",
+    "weight": [
+      "400",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "averia-gruesa-libre",
+  "type": "astrotypes:font",
+  "title": "Averia Gruesa Libre",
+  "description": "Averia Gruesa Libre, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Averia Gruesa Libre Variable",
+    "provider": "google",
+    "import": "Averia_Gruesa_Libre",
+    "variable": "--font-averia-gruesa-libre",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

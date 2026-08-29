@@ -1,0 +1,21 @@
+{
+  "name": "hi-melody",
+  "type": "astrotypes:font",
+  "title": "Hi Melody",
+  "description": "A handwriting typeface on Google Fonts, Hi Melody ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Hi Melody Variable",
+    "provider": "google",
+    "import": "Hi_Melody",
+    "variable": "--font-hi-melody",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin"
+    ]
+  }
+}

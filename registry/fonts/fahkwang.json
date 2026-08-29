@@ -1,0 +1,28 @@
+{
+  "name": "fahkwang",
+  "type": "astrotypes:font",
+  "title": "Fahkwang",
+  "description": "Fahkwang brings 6 weights from ExtraLight to Bold of sans-serif character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Fahkwang Variable",
+    "provider": "google",
+    "import": "Fahkwang",
+    "variable": "--font-fahkwang",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

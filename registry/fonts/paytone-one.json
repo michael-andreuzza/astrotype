@@ -1,0 +1,22 @@
+{
+  "name": "paytone-one",
+  "type": "astrotypes:font",
+  "title": "Paytone One",
+  "description": "Paytone One, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Paytone One Variable",
+    "provider": "google",
+    "import": "Paytone_One",
+    "variable": "--font-paytone-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

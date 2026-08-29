@@ -1,0 +1,22 @@
+{
+  "name": "magra",
+  "type": "astrotypes:font",
+  "title": "Magra",
+  "description": "A sans-serif typeface on Google Fonts, Magra ships 2 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Magra Variable",
+    "provider": "google",
+    "import": "Magra",
+    "variable": "--font-magra",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

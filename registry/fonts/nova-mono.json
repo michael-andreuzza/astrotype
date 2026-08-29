@@ -1,0 +1,22 @@
+{
+  "name": "nova-mono",
+  "type": "astrotypes:font",
+  "title": "Nova Mono",
+  "description": "A monospace typeface on Google Fonts, Nova Mono ships a single Regular weight and Greek support. One astrotype command wires it into your Astro project.",
+  "category": "Monospace",
+  "font": {
+    "family": "Nova Mono Variable",
+    "provider": "google",
+    "import": "Nova_Mono",
+    "variable": "--font-nova-mono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "greek",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

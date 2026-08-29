@@ -1,0 +1,24 @@
+{
+  "name": "rubik-80s-fade",
+  "type": "astrotypes:font",
+  "title": "Rubik 80s Fade",
+  "description": "Preview Rubik 80s Fade, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik 80s Fade Variable",
+    "provider": "google",
+    "import": "Rubik_80s_Fade",
+    "variable": "--font-rubik-80s-fade",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

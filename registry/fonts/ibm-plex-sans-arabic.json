@@ -1,0 +1,29 @@
+{
+  "name": "ibm-plex-sans-arabic",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Sans Arabic",
+  "description": "IBM Plex Sans Arabic is a sans-serif font from Google Fonts offering 7 weights from Thin to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "IBM Plex Sans Arabic Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Sans_Arabic",
+    "variable": "--font-ibm-plex-sans-arabic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

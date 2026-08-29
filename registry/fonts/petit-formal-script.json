@@ -1,0 +1,21 @@
+{
+  "name": "petit-formal-script",
+  "type": "astrotypes:font",
+  "title": "Petit Formal Script",
+  "description": "A handwriting typeface on Google Fonts, Petit Formal Script ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Petit Formal Script Variable",
+    "provider": "google",
+    "import": "Petit_Formal_Script",
+    "variable": "--font-petit-formal-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

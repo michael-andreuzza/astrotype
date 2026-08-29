@@ -1,0 +1,22 @@
+{
+  "name": "gurajada",
+  "type": "astrotypes:font",
+  "title": "Gurajada",
+  "description": "Gurajada, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gurajada Variable",
+    "provider": "google",
+    "import": "Gurajada",
+    "variable": "--font-gurajada",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

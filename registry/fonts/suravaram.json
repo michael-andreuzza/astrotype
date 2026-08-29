@@ -1,0 +1,21 @@
+{
+  "name": "suravaram",
+  "type": "astrotypes:font",
+  "title": "Suravaram",
+  "description": "Suravaram is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Suravaram Variable",
+    "provider": "google",
+    "import": "Suravaram",
+    "variable": "--font-suravaram",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

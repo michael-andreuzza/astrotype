@@ -1,0 +1,21 @@
+{
+  "name": "englebert",
+  "type": "astrotypes:font",
+  "title": "Englebert",
+  "description": "Preview Englebert, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Englebert Variable",
+    "provider": "google",
+    "import": "Englebert",
+    "variable": "--font-englebert",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

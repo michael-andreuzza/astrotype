@@ -1,0 +1,23 @@
+{
+  "name": "rampart-one",
+  "type": "astrotypes:font",
+  "title": "Rampart One",
+  "description": "Preview Rampart One, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Rampart One Variable",
+    "provider": "google",
+    "import": "Rampart_One",
+    "variable": "--font-rampart-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "akronim",
+  "type": "astrotypes:font",
+  "title": "Akronim",
+  "description": "Akronim brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Akronim Variable",
+    "provider": "google",
+    "import": "Akronim",
+    "variable": "--font-akronim",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

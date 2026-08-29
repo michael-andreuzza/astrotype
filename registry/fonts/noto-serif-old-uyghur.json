@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-old-uyghur",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Old Uyghur",
+  "description": "Noto Serif Old Uyghur, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Old Uyghur Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Old_Uyghur",
+    "variable": "--font-noto-serif-old-uyghur",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-uyghur"
+    ]
+  }
+}

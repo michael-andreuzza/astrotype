@@ -1,0 +1,21 @@
+{
+  "name": "luckiest-guy",
+  "type": "astrotypes:font",
+  "title": "Luckiest Guy",
+  "description": "Preview Luckiest Guy, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Luckiest Guy Variable",
+    "provider": "google",
+    "import": "Luckiest_Guy",
+    "variable": "--font-luckiest-guy",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

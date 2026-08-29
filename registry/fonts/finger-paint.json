@@ -1,0 +1,20 @@
+{
+  "name": "finger-paint",
+  "type": "astrotypes:font",
+  "title": "Finger Paint",
+  "description": "Preview Finger Paint, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Finger Paint Variable",
+    "provider": "google",
+    "import": "Finger_Paint",
+    "variable": "--font-finger-paint",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

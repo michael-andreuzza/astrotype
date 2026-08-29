@@ -1,0 +1,29 @@
+{
+  "name": "ibm-plex-sans-devanagari",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Sans Devanagari",
+  "description": "IBM Plex Sans Devanagari, a sans-serif face from Google Fonts, ships 7 weights from Thin to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "IBM Plex Sans Devanagari Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Sans_Devanagari",
+    "variable": "--font-ibm-plex-sans-devanagari",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

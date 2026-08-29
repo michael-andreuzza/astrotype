@@ -1,0 +1,25 @@
+{
+  "name": "archivo-narrow",
+  "type": "astrotypes:font",
+  "title": "Archivo Narrow",
+  "description": "Archivo Narrow is a sans-serif typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Archivo Narrow Variable",
+    "provider": "google",
+    "import": "Archivo_Narrow",
+    "variable": "--font-archivo-narrow",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

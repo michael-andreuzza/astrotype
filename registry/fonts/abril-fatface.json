@@ -1,0 +1,21 @@
+{
+  "name": "abril-fatface",
+  "type": "astrotypes:font",
+  "title": "Abril Fatface",
+  "description": "Abril Fatface, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Abril Fatface Variable",
+    "provider": "google",
+    "import": "Abril_Fatface",
+    "variable": "--font-abril-fatface",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

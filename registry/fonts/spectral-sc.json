@@ -1,0 +1,30 @@
+{
+  "name": "spectral-sc",
+  "type": "astrotypes:font",
+  "title": "Spectral SC",
+  "description": "Spectral SC is a serif font from Google Fonts offering 7 weights from ExtraLight to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Spectral SC Variable",
+    "provider": "google",
+    "import": "Spectral_SC",
+    "variable": "--font-spectral-sc",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

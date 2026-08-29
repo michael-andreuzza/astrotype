@@ -1,0 +1,34 @@
+{
+  "name": "inter-tight",
+  "type": "astrotypes:font",
+  "title": "Inter Tight",
+  "description": "Inter Tight is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Inter Tight Variable",
+    "provider": "google",
+    "import": "Inter_Tight",
+    "variable": "--font-inter-tight",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

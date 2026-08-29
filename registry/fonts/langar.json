@@ -1,0 +1,22 @@
+{
+  "name": "langar",
+  "type": "astrotypes:font",
+  "title": "Langar",
+  "description": "Langar is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Langar Variable",
+    "provider": "google",
+    "import": "Langar",
+    "variable": "--font-langar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

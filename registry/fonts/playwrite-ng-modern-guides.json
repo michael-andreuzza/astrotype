@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-ng-modern-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite NG Modern Guides",
+  "description": "Playwrite NG Modern Guides is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NG Modern Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_NG_Modern_Guides",
+    "variable": "--font-playwrite-ng-modern-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

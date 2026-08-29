@@ -1,0 +1,21 @@
+{
+  "name": "holtwood-one-sc",
+  "type": "astrotypes:font",
+  "title": "Holtwood One SC",
+  "description": "Holtwood One SC is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Holtwood One SC Variable",
+    "provider": "google",
+    "import": "Holtwood_One_SC",
+    "variable": "--font-holtwood-one-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "noticia-text",
+  "type": "astrotypes:font",
+  "title": "Noticia Text",
+  "description": "Noticia Text brings 2 weights from Regular to Bold of serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noticia Text Variable",
+    "provider": "google",
+    "import": "Noticia_Text",
+    "variable": "--font-noticia-text",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

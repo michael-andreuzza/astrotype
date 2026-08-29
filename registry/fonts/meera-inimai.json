@@ -1,0 +1,21 @@
+{
+  "name": "meera-inimai",
+  "type": "astrotypes:font",
+  "title": "Meera Inimai",
+  "description": "A sans-serif typeface on Google Fonts, Meera Inimai ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Meera Inimai Variable",
+    "provider": "google",
+    "import": "Meera_Inimai",
+    "variable": "--font-meera-inimai",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "tamil"
+    ]
+  }
+}

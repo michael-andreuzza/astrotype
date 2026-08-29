@@ -1,0 +1,22 @@
+{
+  "name": "rocknroll-one",
+  "type": "astrotypes:font",
+  "title": "RocknRoll One",
+  "description": "RocknRoll One brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "RocknRoll One Variable",
+    "provider": "google",
+    "import": "RocknRoll_One",
+    "variable": "--font-rocknroll-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

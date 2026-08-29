@@ -1,0 +1,23 @@
+{
+  "name": "reem-kufi-ink",
+  "type": "astrotypes:font",
+  "title": "Reem Kufi Ink",
+  "description": "Preview Reem Kufi Ink, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Reem Kufi Ink Variable",
+    "provider": "google",
+    "import": "Reem_Kufi_Ink",
+    "variable": "--font-reem-kufi-ink",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "gloock",
+  "type": "astrotypes:font",
+  "title": "Gloock",
+  "description": "Gloock, a serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Gloock Variable",
+    "provider": "google",
+    "import": "Gloock",
+    "variable": "--font-gloock",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

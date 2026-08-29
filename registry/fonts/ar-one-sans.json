@@ -1,0 +1,25 @@
+{
+  "name": "ar-one-sans",
+  "type": "astrotypes:font",
+  "title": "AR One Sans",
+  "description": "Preview AR One Sans, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "AR One Sans Variable",
+    "provider": "google",
+    "import": "AR_One_Sans",
+    "variable": "--font-ar-one-sans",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

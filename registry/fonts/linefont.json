@@ -1,0 +1,28 @@
+{
+  "name": "linefont",
+  "type": "astrotypes:font",
+  "title": "Linefont",
+  "description": "Linefont is a display font from Google Fonts offering 10 weights from Thin to 1000. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Linefont Variable",
+    "provider": "google",
+    "import": "Linefont",
+    "variable": "--font-linefont",
+    "weight": [
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "delius-unicase",
+  "type": "astrotypes:font",
+  "title": "Delius Unicase",
+  "description": "Delius Unicase brings 2 weights from Regular to Bold of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Delius Unicase Variable",
+    "provider": "google",
+    "import": "Delius_Unicase",
+    "variable": "--font-delius-unicase",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "ibm-plex-sans",
+  "type": "astrotypes:font",
+  "title": "IBM Plex Sans",
+  "description": "A sans-serif typeface on Google Fonts, IBM Plex Sans ships 7 weights from Thin to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "IBM Plex Sans Variable",
+    "provider": "google",
+    "import": "IBM_Plex_Sans",
+    "variable": "--font-ibm-plex-sans",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

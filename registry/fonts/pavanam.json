@@ -1,0 +1,22 @@
+{
+  "name": "pavanam",
+  "type": "astrotypes:font",
+  "title": "Pavanam",
+  "description": "A sans-serif typeface on Google Fonts, Pavanam ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pavanam Variable",
+    "provider": "google",
+    "import": "Pavanam",
+    "variable": "--font-pavanam",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil"
+    ]
+  }
+}

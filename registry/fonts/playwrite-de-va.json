@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-de-va",
+  "type": "astrotypes:font",
+  "title": "Playwrite DE VA",
+  "description": "Playwrite DE VA brings 4 weights from Thin to Regular of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DE VA Variable",
+    "provider": "google",
+    "import": "Playwrite_DE_VA",
+    "variable": "--font-playwrite-de-va",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

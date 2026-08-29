@@ -1,0 +1,21 @@
+{
+  "name": "cantora-one",
+  "type": "astrotypes:font",
+  "title": "Cantora One",
+  "description": "Cantora One, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cantora One Variable",
+    "provider": "google",
+    "import": "Cantora_One",
+    "variable": "--font-cantora-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

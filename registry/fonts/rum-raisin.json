@@ -1,0 +1,21 @@
+{
+  "name": "rum-raisin",
+  "type": "astrotypes:font",
+  "title": "Rum Raisin",
+  "description": "Rum Raisin, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Rum Raisin Variable",
+    "provider": "google",
+    "import": "Rum_Raisin",
+    "variable": "--font-rum-raisin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "boska",
+  "type": "astrotypes:font",
+  "title": "Boska",
+  "description": "Boska on Fontshare (Indian Type Foundry).",
+  "category": "Serif, Display",
+  "font": {
+    "family": "Boska",
+    "provider": "fontshare",
+    "slug": "boska",
+    "variable": "--font-boska",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

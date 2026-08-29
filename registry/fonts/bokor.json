@@ -1,0 +1,21 @@
+{
+  "name": "bokor",
+  "type": "astrotypes:font",
+  "title": "Bokor",
+  "description": "Bokor, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Bokor Variable",
+    "provider": "google",
+    "import": "Bokor",
+    "variable": "--font-bokor",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

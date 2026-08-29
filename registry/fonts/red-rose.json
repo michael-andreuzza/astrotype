@@ -1,0 +1,26 @@
+{
+  "name": "red-rose",
+  "type": "astrotypes:font",
+  "title": "Red Rose",
+  "description": "Red Rose is a display font from Google Fonts offering 5 weights from Light to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Red Rose Variable",
+    "provider": "google",
+    "import": "Red_Rose",
+    "variable": "--font-red-rose",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

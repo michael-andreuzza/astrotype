@@ -1,0 +1,20 @@
+{
+  "name": "odibee-sans",
+  "type": "astrotypes:font",
+  "title": "Odibee Sans",
+  "description": "A display typeface on Google Fonts, Odibee Sans ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Odibee Sans Variable",
+    "provider": "google",
+    "import": "Odibee_Sans",
+    "variable": "--font-odibee-sans",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sail",
+  "type": "astrotypes:font",
+  "title": "Sail",
+  "description": "Sail is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Sail Variable",
+    "provider": "google",
+    "import": "Sail",
+    "variable": "--font-sail",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

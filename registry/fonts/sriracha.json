@@ -1,0 +1,23 @@
+{
+  "name": "sriracha",
+  "type": "astrotypes:font",
+  "title": "Sriracha",
+  "description": "Sriracha brings a single Regular weight of handwriting character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Sriracha Variable",
+    "provider": "google",
+    "import": "Sriracha",
+    "variable": "--font-sriracha",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "stoke",
+  "type": "astrotypes:font",
+  "title": "Stoke",
+  "description": "A serif typeface on Google Fonts, Stoke ships 2 weights from Light to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Stoke Variable",
+    "provider": "google",
+    "import": "Stoke",
+    "variable": "--font-stoke",
+    "weight": [
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

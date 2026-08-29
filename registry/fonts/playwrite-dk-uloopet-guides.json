@@ -1,0 +1,19 @@
+{
+  "name": "playwrite-dk-uloopet-guides",
+  "type": "astrotypes:font",
+  "title": "Playwrite DK Uloopet Guides",
+  "description": "Preview Playwrite DK Uloopet Guides, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DK Uloopet Guides Variable",
+    "provider": "google",
+    "import": "Playwrite_DK_Uloopet_Guides",
+    "variable": "--font-playwrite-dk-uloopet-guides",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

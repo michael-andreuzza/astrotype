@@ -1,0 +1,21 @@
+{
+  "name": "redacted",
+  "type": "astrotypes:font",
+  "title": "Redacted",
+  "description": "Preview Redacted, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Redacted Variable",
+    "provider": "google",
+    "import": "Redacted",
+    "variable": "--font-redacted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

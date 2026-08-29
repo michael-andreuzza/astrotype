@@ -1,0 +1,24 @@
+{
+  "name": "yomogi",
+  "type": "astrotypes:font",
+  "title": "Yomogi",
+  "description": "A handwriting typeface on Google Fonts, Yomogi ships a single Regular weight and Cyrillic and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Yomogi Variable",
+    "provider": "google",
+    "import": "Yomogi",
+    "variable": "--font-yomogi",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "geist-mono",
+  "type": "astrotypes:font",
+  "title": "Geist Mono",
+  "description": "A monospace typeface on npm, Geist Mono ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "monospace",
+  "font": {
+    "family": "Geist Mono",
+    "provider": "npm",
+    "import": "Geist_Mono",
+    "variable": "--font-geist-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext"
+    ],
+    "npmPackage": "geist"
+  }
+}

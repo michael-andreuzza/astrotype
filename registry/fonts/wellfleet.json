@@ -1,0 +1,21 @@
+{
+  "name": "wellfleet",
+  "type": "astrotypes:font",
+  "title": "Wellfleet",
+  "description": "Wellfleet is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Wellfleet Variable",
+    "provider": "google",
+    "import": "Wellfleet",
+    "variable": "--font-wellfleet",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

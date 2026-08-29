@@ -1,0 +1,24 @@
+{
+  "name": "balsamiq-sans",
+  "type": "astrotypes:font",
+  "title": "Balsamiq Sans",
+  "description": "A display typeface on Google Fonts, Balsamiq Sans ships 2 weights from Regular to Bold and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Balsamiq Sans Variable",
+    "provider": "google",
+    "import": "Balsamiq_Sans",
+    "variable": "--font-balsamiq-sans",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

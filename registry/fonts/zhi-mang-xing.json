@@ -1,0 +1,21 @@
+{
+  "name": "zhi-mang-xing",
+  "type": "astrotypes:font",
+  "title": "Zhi Mang Xing",
+  "description": "Zhi Mang Xing is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Zhi Mang Xing Variable",
+    "provider": "google",
+    "import": "Zhi_Mang_Xing",
+    "variable": "--font-zhi-mang-xing",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

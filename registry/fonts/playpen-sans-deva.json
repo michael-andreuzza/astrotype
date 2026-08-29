@@ -1,0 +1,30 @@
+{
+  "name": "playpen-sans-deva",
+  "type": "astrotypes:font",
+  "title": "Playpen Sans Deva",
+  "description": "Playpen Sans Deva is a handwriting typeface on Google Fonts with 8 weights from Thin to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playpen Sans Deva Variable",
+    "provider": "google",
+    "import": "Playpen_Sans_Deva",
+    "variable": "--font-playpen-sans-deva",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "emoji",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "miltonian-tattoo",
+  "type": "astrotypes:font",
+  "title": "Miltonian Tattoo",
+  "description": "Miltonian Tattoo, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Miltonian Tattoo Variable",
+    "provider": "google",
+    "import": "Miltonian_Tattoo",
+    "variable": "--font-miltonian-tattoo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

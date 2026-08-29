@@ -1,0 +1,23 @@
+{
+  "name": "quicksand-fontshare",
+  "type": "astrotypes:font",
+  "title": "Quicksand",
+  "description": "Quicksand on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Quicksand",
+    "provider": "fontshare",
+    "slug": "quicksand",
+    "variable": "--font-quicksand-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

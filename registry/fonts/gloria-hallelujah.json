@@ -1,0 +1,21 @@
+{
+  "name": "gloria-hallelujah",
+  "type": "astrotypes:font",
+  "title": "Gloria Hallelujah",
+  "description": "Gloria Hallelujah is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Gloria Hallelujah Variable",
+    "provider": "google",
+    "import": "Gloria_Hallelujah",
+    "variable": "--font-gloria-hallelujah",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

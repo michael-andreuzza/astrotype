@@ -1,0 +1,21 @@
+{
+  "name": "linden-hill",
+  "type": "astrotypes:font",
+  "title": "Linden Hill",
+  "description": "A serif typeface on Google Fonts, Linden Hill ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Linden Hill Variable",
+    "provider": "google",
+    "import": "Linden_Hill",
+    "variable": "--font-linden-hill",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

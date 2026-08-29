@@ -1,0 +1,20 @@
+{
+  "name": "caesar-dressing",
+  "type": "astrotypes:font",
+  "title": "Caesar Dressing",
+  "description": "Caesar Dressing is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Caesar Dressing Variable",
+    "provider": "google",
+    "import": "Caesar_Dressing",
+    "variable": "--font-caesar-dressing",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

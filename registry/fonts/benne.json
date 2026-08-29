@@ -1,0 +1,22 @@
+{
+  "name": "benne",
+  "type": "astrotypes:font",
+  "title": "Benne",
+  "description": "A serif typeface on Google Fonts, Benne ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Benne Variable",
+    "provider": "google",
+    "import": "Benne",
+    "variable": "--font-benne",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

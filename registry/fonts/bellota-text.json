@@ -1,0 +1,25 @@
+{
+  "name": "bellota-text",
+  "type": "astrotypes:font",
+  "title": "Bellota Text",
+  "description": "Bellota Text brings 3 weights from Light to Bold of display character from Google Fonts, plus Cyrillic and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Bellota Text Variable",
+    "provider": "google",
+    "import": "Bellota_Text",
+    "variable": "--font-bellota-text",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

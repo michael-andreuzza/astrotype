@@ -1,0 +1,25 @@
+{
+  "name": "red-hat-text",
+  "type": "astrotypes:font",
+  "title": "Red Hat Text",
+  "description": "Red Hat Text brings 5 weights from Light to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Red Hat Text Variable",
+    "provider": "google",
+    "import": "Red_Hat_Text",
+    "variable": "--font-red-hat-text",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

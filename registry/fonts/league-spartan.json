@@ -1,0 +1,30 @@
+{
+  "name": "league-spartan",
+  "type": "astrotypes:font",
+  "title": "League Spartan",
+  "description": "League Spartan, a sans-serif face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "League Spartan Variable",
+    "provider": "google",
+    "import": "League_Spartan",
+    "variable": "--font-league-spartan",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

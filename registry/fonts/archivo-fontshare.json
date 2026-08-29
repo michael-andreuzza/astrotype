@@ -1,0 +1,27 @@
+{
+  "name": "archivo-fontshare",
+  "type": "astrotypes:font",
+  "title": "Archivo",
+  "description": "Archivo on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Archivo",
+    "provider": "fontshare",
+    "slug": "archivo",
+    "variable": "--font-archivo-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "abhaya-libre",
+  "type": "astrotypes:font",
+  "title": "Abhaya Libre",
+  "description": "Abhaya Libre, a serif face from Google Fonts, ships 5 weights from Regular to ExtraBold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Abhaya Libre Variable",
+    "provider": "google",
+    "import": "Abhaya_Libre",
+    "variable": "--font-abhaya-libre",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sinhala"
+    ]
+  }
+}

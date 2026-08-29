@@ -1,0 +1,22 @@
+{
+  "name": "marck-script",
+  "type": "astrotypes:font",
+  "title": "Marck Script",
+  "description": "Marck Script is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Marck Script Variable",
+    "provider": "google",
+    "import": "Marck_Script",
+    "variable": "--font-marck-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

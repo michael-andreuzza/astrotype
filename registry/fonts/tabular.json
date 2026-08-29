@@ -1,0 +1,23 @@
+{
+  "name": "tabular",
+  "type": "astrotypes:font",
+  "title": "Tabular",
+  "description": "Tabular on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Tabular",
+    "provider": "fontshare",
+    "slug": "tabular",
+    "variable": "--font-tabular",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

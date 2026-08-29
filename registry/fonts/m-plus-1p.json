@@ -1,0 +1,34 @@
+{
+  "name": "m-plus-1p",
+  "type": "astrotypes:font",
+  "title": "M PLUS 1p",
+  "description": "Preview M PLUS 1p, a sans-serif font on Google Fonts with 7 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "M PLUS 1p Variable",
+    "provider": "google",
+    "import": "M_PLUS_1p",
+    "variable": "--font-m-plus-1p",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "japanese",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

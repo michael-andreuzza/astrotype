@@ -1,0 +1,24 @@
+{
+  "name": "chillax",
+  "type": "astrotypes:font",
+  "title": "Chillax",
+  "description": "Chillax on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Chillax",
+    "provider": "fontshare",
+    "slug": "chillax",
+    "variable": "--font-chillax",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

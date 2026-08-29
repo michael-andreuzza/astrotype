@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-dk-uloopet",
+  "type": "astrotypes:font",
+  "title": "Playwrite DK Uloopet",
+  "description": "Playwrite DK Uloopet is a handwriting typeface on Google Fonts with 4 weights from Thin to Regular. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DK Uloopet Variable",
+    "provider": "google",
+    "import": "Playwrite_DK_Uloopet",
+    "variable": "--font-playwrite-dk-uloopet",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

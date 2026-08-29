@@ -1,0 +1,21 @@
+{
+  "name": "amiri-quran",
+  "type": "astrotypes:font",
+  "title": "Amiri Quran",
+  "description": "A serif typeface on Google Fonts, Amiri Quran ships a single Regular weight and Arabic support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Amiri Quran Variable",
+    "provider": "google",
+    "import": "Amiri_Quran",
+    "variable": "--font-amiri-quran",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin"
+    ]
+  }
+}

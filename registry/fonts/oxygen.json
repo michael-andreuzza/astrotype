@@ -1,0 +1,23 @@
+{
+  "name": "oxygen",
+  "type": "astrotypes:font",
+  "title": "Oxygen",
+  "description": "A sans-serif typeface on Google Fonts, Oxygen ships 3 weights from Light to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Oxygen Variable",
+    "provider": "google",
+    "import": "Oxygen",
+    "variable": "--font-oxygen",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "scada",
+  "type": "astrotypes:font",
+  "title": "Scada",
+  "description": "A sans-serif typeface on Google Fonts, Scada ships 2 weights from Regular to Bold and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Scada Variable",
+    "provider": "google",
+    "import": "Scada",
+    "variable": "--font-scada",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

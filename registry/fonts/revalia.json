@@ -1,0 +1,21 @@
+{
+  "name": "revalia",
+  "type": "astrotypes:font",
+  "title": "Revalia",
+  "description": "Preview Revalia, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Revalia Variable",
+    "provider": "google",
+    "import": "Revalia",
+    "variable": "--font-revalia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

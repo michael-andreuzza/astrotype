@@ -1,0 +1,22 @@
+{
+  "name": "chilanka",
+  "type": "astrotypes:font",
+  "title": "Chilanka",
+  "description": "Chilanka brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Chilanka Variable",
+    "provider": "google",
+    "import": "Chilanka",
+    "variable": "--font-chilanka",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "malayalam"
+    ]
+  }
+}

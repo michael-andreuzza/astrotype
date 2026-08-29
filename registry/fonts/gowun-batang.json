@@ -1,0 +1,24 @@
+{
+  "name": "gowun-batang",
+  "type": "astrotypes:font",
+  "title": "Gowun Batang",
+  "description": "A serif typeface on Google Fonts, Gowun Batang ships 2 weights from Regular to Bold and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Gowun Batang Variable",
+    "provider": "google",
+    "import": "Gowun_Batang",
+    "variable": "--font-gowun-batang",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

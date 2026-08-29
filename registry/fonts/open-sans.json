@@ -1,0 +1,34 @@
+{
+  "name": "open-sans",
+  "type": "astrotypes:font",
+  "title": "Open Sans",
+  "description": "Preview Open Sans, a sans-serif font on Google Fonts with 6 weights from Light to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Open Sans Variable",
+    "provider": "google",
+    "import": "Open_Sans",
+    "variable": "--font-open-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ]
+  }
+}

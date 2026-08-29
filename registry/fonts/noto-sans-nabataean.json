@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-nabataean",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Nabataean",
+  "description": "Preview Noto Sans Nabataean, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Nabataean Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Nabataean",
+    "variable": "--font-noto-sans-nabataean",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nabataean"
+    ]
+  }
+}

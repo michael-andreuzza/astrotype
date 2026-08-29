@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-telugu",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Telugu",
+  "description": "Noto Serif Telugu brings 9 weights from Thin to Black of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Telugu Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Telugu",
+    "variable": "--font-noto-serif-telugu",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

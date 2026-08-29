@@ -1,0 +1,27 @@
+{
+  "name": "public-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Public Sans",
+  "description": "Public Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Public Sans",
+    "provider": "fontshare",
+    "slug": "public-sans",
+    "variable": "--font-public-sans-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

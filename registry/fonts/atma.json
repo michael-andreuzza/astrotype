@@ -1,0 +1,26 @@
+{
+  "name": "atma",
+  "type": "astrotypes:font",
+  "title": "Atma",
+  "description": "Atma is a display font from Google Fonts offering 5 weights from Light to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Atma Variable",
+    "provider": "google",
+    "import": "Atma",
+    "variable": "--font-atma",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "bengali",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

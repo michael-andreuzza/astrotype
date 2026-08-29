@@ -1,0 +1,22 @@
+{
+  "name": "danfo",
+  "type": "astrotypes:font",
+  "title": "Danfo",
+  "description": "A serif typeface on Google Fonts, Danfo ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Danfo Variable",
+    "provider": "google",
+    "import": "Danfo",
+    "variable": "--font-danfo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "huninn",
+  "type": "astrotypes:font",
+  "title": "Huninn",
+  "description": "Preview Huninn, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Huninn Variable",
+    "provider": "google",
+    "import": "Huninn",
+    "variable": "--font-huninn",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

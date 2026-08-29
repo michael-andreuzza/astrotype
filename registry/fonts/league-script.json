@@ -1,0 +1,20 @@
+{
+  "name": "league-script",
+  "type": "astrotypes:font",
+  "title": "League Script",
+  "description": "League Script brings a single Regular weight of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "League Script Variable",
+    "provider": "google",
+    "import": "League_Script",
+    "variable": "--font-league-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

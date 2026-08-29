@@ -1,0 +1,22 @@
+{
+  "name": "atkinson-hyperlegible",
+  "type": "astrotypes:font",
+  "title": "Atkinson Hyperlegible",
+  "description": "Preview Atkinson Hyperlegible, a sans-serif font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Atkinson Hyperlegible Variable",
+    "provider": "google",
+    "import": "Atkinson_Hyperlegible",
+    "variable": "--font-atkinson-hyperlegible",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

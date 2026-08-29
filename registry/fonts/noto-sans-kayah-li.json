@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-kayah-li",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Kayah Li",
+  "description": "Noto Sans Kayah Li is a sans-serif font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Kayah Li Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Kayah_Li",
+    "variable": "--font-noto-sans-kayah-li",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "kayah-li",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

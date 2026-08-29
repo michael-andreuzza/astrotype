@@ -1,0 +1,22 @@
+{
+  "name": "noto-serif-tangut",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Tangut",
+  "description": "Noto Serif Tangut is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Tangut Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Tangut",
+    "variable": "--font-noto-serif-tangut",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tangut"
+    ]
+  }
+}

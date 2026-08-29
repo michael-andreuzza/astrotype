@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-armenian",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Armenian",
+  "description": "A serif typeface on Google Fonts, Noto Serif Armenian ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Armenian Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Armenian",
+    "variable": "--font-noto-serif-armenian",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "armenian",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

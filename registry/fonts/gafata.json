@@ -1,0 +1,21 @@
+{
+  "name": "gafata",
+  "type": "astrotypes:font",
+  "title": "Gafata",
+  "description": "A sans-serif typeface on Google Fonts, Gafata ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gafata Variable",
+    "provider": "google",
+    "import": "Gafata",
+    "variable": "--font-gafata",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "bellefair",
+  "type": "astrotypes:font",
+  "title": "Bellefair",
+  "description": "Bellefair is a serif typeface on Google Fonts with a single Regular weight and Hebrew support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Bellefair Variable",
+    "provider": "google",
+    "import": "Bellefair",
+    "variable": "--font-bellefair",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

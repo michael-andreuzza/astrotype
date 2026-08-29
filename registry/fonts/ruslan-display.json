@@ -1,0 +1,24 @@
+{
+  "name": "ruslan-display",
+  "type": "astrotypes:font",
+  "title": "Ruslan Display",
+  "description": "A display typeface on Google Fonts, Ruslan Display ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Ruslan Display Variable",
+    "provider": "google",
+    "import": "Ruslan_Display",
+    "variable": "--font-ruslan-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

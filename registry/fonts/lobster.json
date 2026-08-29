@@ -1,0 +1,24 @@
+{
+  "name": "lobster",
+  "type": "astrotypes:font",
+  "title": "Lobster",
+  "description": "Lobster is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Lobster Variable",
+    "provider": "google",
+    "import": "Lobster",
+    "variable": "--font-lobster",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

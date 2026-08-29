@@ -1,0 +1,25 @@
+{
+  "name": "koh-santepheap",
+  "type": "astrotypes:font",
+  "title": "Koh Santepheap",
+  "description": "Preview Koh Santepheap, a serif font on Google Fonts with 5 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Koh Santepheap Variable",
+    "provider": "google",
+    "import": "Koh_Santepheap",
+    "variable": "--font-koh-santepheap",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

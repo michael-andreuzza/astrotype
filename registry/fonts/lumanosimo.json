@@ -1,0 +1,21 @@
+{
+  "name": "lumanosimo",
+  "type": "astrotypes:font",
+  "title": "Lumanosimo",
+  "description": "Preview Lumanosimo, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Lumanosimo Variable",
+    "provider": "google",
+    "import": "Lumanosimo",
+    "variable": "--font-lumanosimo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

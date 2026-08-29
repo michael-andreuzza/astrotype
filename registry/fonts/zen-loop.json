@@ -1,0 +1,21 @@
+{
+  "name": "zen-loop",
+  "type": "astrotypes:font",
+  "title": "Zen Loop",
+  "description": "Preview Zen Loop, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Zen Loop Variable",
+    "provider": "google",
+    "import": "Zen_Loop",
+    "variable": "--font-zen-loop",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

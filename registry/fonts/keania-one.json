@@ -1,0 +1,21 @@
+{
+  "name": "keania-one",
+  "type": "astrotypes:font",
+  "title": "Keania One",
+  "description": "A display typeface on Google Fonts, Keania One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Keania One Variable",
+    "provider": "google",
+    "import": "Keania_One",
+    "variable": "--font-keania-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

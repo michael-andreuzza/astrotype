@@ -1,0 +1,23 @@
+{
+  "name": "jacquard-12-charted",
+  "type": "astrotypes:font",
+  "title": "Jacquard 12 Charted",
+  "description": "Jacquard 12 Charted, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Jacquard 12 Charted Variable",
+    "provider": "google",
+    "import": "Jacquard_12_Charted",
+    "variable": "--font-jacquard-12-charted",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

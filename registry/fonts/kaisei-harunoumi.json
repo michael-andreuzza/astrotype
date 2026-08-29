@@ -1,0 +1,25 @@
+{
+  "name": "kaisei-harunoumi",
+  "type": "astrotypes:font",
+  "title": "Kaisei HarunoUmi",
+  "description": "Kaisei HarunoUmi brings 3 weights from Regular to Bold of serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Kaisei HarunoUmi Variable",
+    "provider": "google",
+    "import": "Kaisei_HarunoUmi",
+    "variable": "--font-kaisei-harunoumi",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "japanese",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "galdeano",
+  "type": "astrotypes:font",
+  "title": "Galdeano",
+  "description": "Galdeano, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Galdeano Variable",
+    "provider": "google",
+    "import": "Galdeano",
+    "variable": "--font-galdeano",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

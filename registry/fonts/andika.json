@@ -1,0 +1,25 @@
+{
+  "name": "andika",
+  "type": "astrotypes:font",
+  "title": "Andika",
+  "description": "Andika is a sans-serif typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Andika Variable",
+    "provider": "google",
+    "import": "Andika",
+    "variable": "--font-andika",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "red-hat-display",
+  "type": "astrotypes:font",
+  "title": "Red Hat Display",
+  "description": "Red Hat Display is a sans-serif typeface on Google Fonts with 7 weights from Light to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Red Hat Display Variable",
+    "provider": "google",
+    "import": "Red_Hat_Display",
+    "variable": "--font-red-hat-display",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

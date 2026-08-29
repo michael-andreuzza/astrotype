@@ -1,0 +1,21 @@
+{
+  "name": "ramaraja",
+  "type": "astrotypes:font",
+  "title": "Ramaraja",
+  "description": "Ramaraja is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Ramaraja Variable",
+    "provider": "google",
+    "import": "Ramaraja",
+    "variable": "--font-ramaraja",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

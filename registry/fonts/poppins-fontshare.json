@@ -1,0 +1,27 @@
+{
+  "name": "poppins-fontshare",
+  "type": "astrotypes:font",
+  "title": "Poppins",
+  "description": "Poppins on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Poppins",
+    "provider": "fontshare",
+    "slug": "poppins",
+    "variable": "--font-poppins-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

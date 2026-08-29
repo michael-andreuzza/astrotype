@@ -1,0 +1,22 @@
+{
+  "name": "expose",
+  "type": "astrotypes:font",
+  "title": "Expose",
+  "description": "Expose on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Expose",
+    "provider": "fontshare",
+    "slug": "expose",
+    "variable": "--font-expose",
+    "weight": [
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

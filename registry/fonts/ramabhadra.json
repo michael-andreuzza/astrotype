@@ -1,0 +1,21 @@
+{
+  "name": "ramabhadra",
+  "type": "astrotypes:font",
+  "title": "Ramabhadra",
+  "description": "Ramabhadra, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Ramabhadra Variable",
+    "provider": "google",
+    "import": "Ramabhadra",
+    "variable": "--font-ramabhadra",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

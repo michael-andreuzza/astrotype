@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-cl",
+  "type": "astrotypes:font",
+  "title": "Playwrite CL",
+  "description": "Playwrite CL is a handwriting font from Google Fonts offering 4 weights from Thin to Regular. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite CL Variable",
+    "provider": "google",
+    "import": "Playwrite_CL",
+    "variable": "--font-playwrite-cl",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

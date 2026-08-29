@@ -1,0 +1,20 @@
+{
+  "name": "federant",
+  "type": "astrotypes:font",
+  "title": "Federant",
+  "description": "Federant is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Federant Variable",
+    "provider": "google",
+    "import": "Federant",
+    "variable": "--font-federant",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "fredoka",
+  "type": "astrotypes:font",
+  "title": "Fredoka",
+  "description": "A sans-serif typeface on Google Fonts, Fredoka ships 5 weights from Light to Bold and Hebrew support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Fredoka Variable",
+    "provider": "google",
+    "import": "Fredoka",
+    "variable": "--font-fredoka",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

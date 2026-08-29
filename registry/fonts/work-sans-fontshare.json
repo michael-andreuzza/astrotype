@@ -1,0 +1,27 @@
+{
+  "name": "work-sans-fontshare",
+  "type": "astrotypes:font",
+  "title": "Work Sans",
+  "description": "Work Sans on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Work Sans",
+    "provider": "fontshare",
+    "slug": "work-sans",
+    "variable": "--font-work-sans-fontshare",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

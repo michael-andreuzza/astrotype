@@ -1,0 +1,25 @@
+{
+  "name": "panchang",
+  "type": "astrotypes:font",
+  "title": "Panchang",
+  "description": "Panchang on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Panchang",
+    "provider": "fontshare",
+    "slug": "panchang",
+    "variable": "--font-panchang",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "baskervville-sc",
+  "type": "astrotypes:font",
+  "title": "Baskervville SC",
+  "description": "Baskervville SC, a serif face from Google Fonts, ships 4 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Serif",
+  "font": {
+    "family": "Baskervville SC Variable",
+    "provider": "google",
+    "import": "Baskervville_SC",
+    "variable": "--font-baskervville-sc",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

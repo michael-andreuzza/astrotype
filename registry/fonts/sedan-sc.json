@@ -1,0 +1,21 @@
+{
+  "name": "sedan-sc",
+  "type": "astrotypes:font",
+  "title": "Sedan SC",
+  "description": "Sedan SC is a serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Serif",
+  "font": {
+    "family": "Sedan SC Variable",
+    "provider": "google",
+    "import": "Sedan_SC",
+    "variable": "--font-sedan-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

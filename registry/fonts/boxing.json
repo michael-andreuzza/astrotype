@@ -1,0 +1,19 @@
+{
+  "name": "boxing",
+  "type": "astrotypes:font",
+  "title": "Boxing",
+  "description": "Boxing on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Boxing",
+    "provider": "fontshare",
+    "slug": "boxing",
+    "variable": "--font-boxing",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

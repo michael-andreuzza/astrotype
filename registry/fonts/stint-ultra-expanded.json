@@ -1,0 +1,21 @@
+{
+  "name": "stint-ultra-expanded",
+  "type": "astrotypes:font",
+  "title": "Stint Ultra Expanded",
+  "description": "Stint Ultra Expanded brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Stint Ultra Expanded Variable",
+    "provider": "google",
+    "import": "Stint_Ultra_Expanded",
+    "variable": "--font-stint-ultra-expanded",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

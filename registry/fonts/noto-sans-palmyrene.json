@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-palmyrene",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Palmyrene",
+  "description": "Noto Sans Palmyrene is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Palmyrene Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Palmyrene",
+    "variable": "--font-noto-sans-palmyrene",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "palmyrene"
+    ]
+  }
+}

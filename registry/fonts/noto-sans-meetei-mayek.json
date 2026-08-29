@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-meetei-mayek",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Meetei Mayek",
+  "description": "A sans-serif typeface on Google Fonts, Noto Sans Meetei Mayek ships 9 weights from Thin to Black. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Meetei Mayek Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Meetei_Mayek",
+    "variable": "--font-noto-sans-meetei-mayek",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "meetei-mayek"
+    ]
+  }
+}

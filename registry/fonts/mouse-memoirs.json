@@ -1,0 +1,21 @@
+{
+  "name": "mouse-memoirs",
+  "type": "astrotypes:font",
+  "title": "Mouse Memoirs",
+  "description": "Preview Mouse Memoirs, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mouse Memoirs Variable",
+    "provider": "google",
+    "import": "Mouse_Memoirs",
+    "variable": "--font-mouse-memoirs",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

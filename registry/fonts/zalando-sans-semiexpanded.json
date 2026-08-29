@@ -1,0 +1,28 @@
+{
+  "name": "zalando-sans-semiexpanded",
+  "type": "astrotypes:font",
+  "title": "Zalando Sans SemiExpanded",
+  "description": "Zalando Sans SemiExpanded is a sans-serif font from Google Fonts offering 8 weights from ExtraLight to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Zalando Sans SemiExpanded Variable",
+    "provider": "google",
+    "import": "Zalando_Sans_SemiExpanded",
+    "variable": "--font-zalando-sans-semiexpanded",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

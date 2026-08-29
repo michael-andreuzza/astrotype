@@ -1,0 +1,22 @@
+{
+  "name": "cherry-swash",
+  "type": "astrotypes:font",
+  "title": "Cherry Swash",
+  "description": "Cherry Swash is a display typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Cherry Swash Variable",
+    "provider": "google",
+    "import": "Cherry_Swash",
+    "variable": "--font-cherry-swash",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

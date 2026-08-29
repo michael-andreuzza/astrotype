@@ -1,0 +1,19 @@
+{
+  "name": "gambarino",
+  "type": "astrotypes:font",
+  "title": "Gambarino",
+  "description": "Gambarino on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Gambarino",
+    "provider": "fontshare",
+    "slug": "gambarino",
+    "variable": "--font-gambarino",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

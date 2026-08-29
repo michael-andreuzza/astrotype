@@ -1,0 +1,22 @@
+{
+  "name": "quattrocento-sans",
+  "type": "astrotypes:font",
+  "title": "Quattrocento Sans",
+  "description": "Quattrocento Sans brings 2 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Quattrocento Sans Variable",
+    "provider": "google",
+    "import": "Quattrocento_Sans",
+    "variable": "--font-quattrocento-sans",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "farsan",
+  "type": "astrotypes:font",
+  "title": "Farsan",
+  "description": "Farsan is a display font from Google Fonts offering a single Regular weight and Vietnamese support. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Farsan Variable",
+    "provider": "google",
+    "import": "Farsan",
+    "variable": "--font-farsan",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gujarati",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

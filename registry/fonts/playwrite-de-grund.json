@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-de-grund",
+  "type": "astrotypes:font",
+  "title": "Playwrite DE Grund",
+  "description": "A handwriting typeface on Google Fonts, Playwrite DE Grund ships 4 weights from Thin to Regular. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite DE Grund Variable",
+    "provider": "google",
+    "import": "Playwrite_DE_Grund",
+    "variable": "--font-playwrite-de-grund",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

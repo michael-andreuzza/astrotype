@@ -1,0 +1,23 @@
+{
+  "name": "prata",
+  "type": "astrotypes:font",
+  "title": "Prata",
+  "description": "Preview Prata, a serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Prata Variable",
+    "provider": "google",
+    "import": "Prata",
+    "variable": "--font-prata",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "vietnamese"
+    ]
+  }
+}

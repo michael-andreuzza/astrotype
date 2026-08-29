@@ -1,0 +1,21 @@
+{
+  "name": "koulen",
+  "type": "astrotypes:font",
+  "title": "Koulen",
+  "description": "A display typeface on Google Fonts, Koulen ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Koulen Variable",
+    "provider": "google",
+    "import": "Koulen",
+    "variable": "--font-koulen",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

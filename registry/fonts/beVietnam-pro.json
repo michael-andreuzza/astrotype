@@ -1,0 +1,27 @@
+{
+  "name": "beVietnam-pro",
+  "type": "astrotypes:font",
+  "title": "Be Vietnam Pro",
+  "description": "Be Vietnam Pro on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Be Vietnam Pro",
+    "provider": "fontshare",
+    "slug": "beVietnam-pro",
+    "variable": "--font-beVietnam-pro",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-old-north-arabian",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Old North Arabian",
+  "description": "Noto Sans Old North Arabian is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Old North Arabian Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Old_North_Arabian",
+    "variable": "--font-noto-sans-old-north-arabian",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "old-north-arabian"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "sansita-swashed",
+  "type": "astrotypes:font",
+  "title": "Sansita Swashed",
+  "description": "Sansita Swashed, a display face from Google Fonts, ships 7 weights from Light to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Sansita Swashed Variable",
+    "provider": "google",
+    "import": "Sansita_Swashed",
+    "variable": "--font-sansita-swashed",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

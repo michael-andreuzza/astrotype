@@ -1,0 +1,21 @@
+{
+  "name": "sirivennela",
+  "type": "astrotypes:font",
+  "title": "Sirivennela",
+  "description": "Sirivennela is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sirivennela Variable",
+    "provider": "google",
+    "import": "Sirivennela",
+    "variable": "--font-sirivennela",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "telugu"
+    ]
+  }
+}

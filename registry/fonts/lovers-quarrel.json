@@ -1,0 +1,22 @@
+{
+  "name": "lovers-quarrel",
+  "type": "astrotypes:font",
+  "title": "Lovers Quarrel",
+  "description": "Preview Lovers Quarrel, a handwriting font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Lovers Quarrel Variable",
+    "provider": "google",
+    "import": "Lovers_Quarrel",
+    "variable": "--font-lovers-quarrel",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

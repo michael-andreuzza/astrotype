@@ -1,0 +1,24 @@
+{
+  "name": "instrument-sans",
+  "type": "astrotypes:font",
+  "title": "Instrument Sans",
+  "description": "Instrument Sans brings 4 weights from Regular to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Instrument Sans Variable",
+    "provider": "google",
+    "import": "Instrument_Sans",
+    "variable": "--font-instrument-sans",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

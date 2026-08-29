@@ -1,0 +1,26 @@
+{
+  "name": "turret-road",
+  "type": "astrotypes:font",
+  "title": "Turret Road",
+  "description": "Turret Road is a display font from Google Fonts offering 6 weights from ExtraLight to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Turret Road Variable",
+    "provider": "google",
+    "import": "Turret_Road",
+    "variable": "--font-turret-road",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

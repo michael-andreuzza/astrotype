@@ -1,0 +1,20 @@
+{
+  "name": "geostar",
+  "type": "astrotypes:font",
+  "title": "Geostar",
+  "description": "Geostar brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Geostar Variable",
+    "provider": "google",
+    "import": "Geostar",
+    "variable": "--font-geostar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

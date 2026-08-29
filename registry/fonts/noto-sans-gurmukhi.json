@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-gurmukhi",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Gurmukhi",
+  "description": "Noto Sans Gurmukhi is a sans-serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Gurmukhi Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Gurmukhi",
+    "variable": "--font-noto-sans-gurmukhi",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "gurmukhi",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

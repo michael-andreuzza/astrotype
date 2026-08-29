@@ -1,0 +1,26 @@
+{
+  "name": "ubuntu-mono",
+  "type": "astrotypes:font",
+  "title": "Ubuntu Mono",
+  "description": "Ubuntu Mono brings 2 weights from Regular to Bold of monospace character from Google Fonts, plus Cyrillic and Greek support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Monospace",
+  "font": {
+    "family": "Ubuntu Mono Variable",
+    "provider": "google",
+    "import": "Ubuntu_Mono",
+    "variable": "--font-ubuntu-mono",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

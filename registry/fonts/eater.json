@@ -1,0 +1,21 @@
+{
+  "name": "eater",
+  "type": "astrotypes:font",
+  "title": "Eater",
+  "description": "Eater, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Eater Variable",
+    "provider": "google",
+    "import": "Eater",
+    "variable": "--font-eater",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

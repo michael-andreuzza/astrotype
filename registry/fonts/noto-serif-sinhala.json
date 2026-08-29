@@ -1,0 +1,30 @@
+{
+  "name": "noto-serif-sinhala",
+  "type": "astrotypes:font",
+  "title": "Noto Serif Sinhala",
+  "description": "Noto Serif Sinhala is a serif font from Google Fonts offering 9 weights from Thin to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Serif Sinhala Variable",
+    "provider": "google",
+    "import": "Noto_Serif_Sinhala",
+    "variable": "--font-noto-serif-sinhala",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sinhala"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "uoqmunthenkhung",
+  "type": "astrotypes:font",
+  "title": "UoqMunThenKhung",
+  "description": "UoqMunThenKhung is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "UoqMunThenKhung Variable",
+    "provider": "google",
+    "import": "UoqMunThenKhung",
+    "variable": "--font-uoqmunthenkhung",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-traditional",
+      "cyrillic",
+      "latin",
+      "symbols2"
+    ]
+  }
+}

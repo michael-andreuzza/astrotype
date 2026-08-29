@@ -1,0 +1,25 @@
+{
+  "name": "kulim-park",
+  "type": "astrotypes:font",
+  "title": "Kulim Park",
+  "description": "Kulim Park, a sans-serif face from Google Fonts, ships 5 weights from ExtraLight to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Kulim Park Variable",
+    "provider": "google",
+    "import": "Kulim_Park",
+    "variable": "--font-kulim-park",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mako",
+  "type": "astrotypes:font",
+  "title": "Mako",
+  "description": "A sans-serif typeface on Google Fonts, Mako ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mako Variable",
+    "provider": "google",
+    "import": "Mako",
+    "variable": "--font-mako",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "anton-fontshare",
+  "type": "astrotypes:font",
+  "title": "Anton",
+  "description": "Anton on Fontshare.",
+  "category": "Sans, Display",
+  "font": {
+    "family": "Anton",
+    "provider": "fontshare",
+    "slug": "anton",
+    "variable": "--font-anton-fontshare",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

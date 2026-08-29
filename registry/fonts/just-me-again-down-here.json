@@ -1,0 +1,21 @@
+{
+  "name": "just-me-again-down-here",
+  "type": "astrotypes:font",
+  "title": "Just Me Again Down Here",
+  "description": "A handwriting typeface on Google Fonts, Just Me Again Down Here ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Just Me Again Down Here Variable",
+    "provider": "google",
+    "import": "Just_Me_Again_Down_Here",
+    "variable": "--font-just-me-again-down-here",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "astloch",
+  "type": "astrotypes:font",
+  "title": "Astloch",
+  "description": "Astloch is a display typeface on Google Fonts with 2 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Astloch Variable",
+    "provider": "google",
+    "import": "Astloch",
+    "variable": "--font-astloch",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

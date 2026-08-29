@@ -1,0 +1,23 @@
+{
+  "name": "pt-serif-caption",
+  "type": "astrotypes:font",
+  "title": "PT Serif Caption",
+  "description": "PT Serif Caption brings a single Regular weight of serif character from Google Fonts, plus Cyrillic support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "PT Serif Caption Variable",
+    "provider": "google",
+    "import": "PT_Serif_Caption",
+    "variable": "--font-pt-serif-caption",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

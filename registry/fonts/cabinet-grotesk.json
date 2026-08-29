@@ -1,0 +1,26 @@
+{
+  "name": "cabinet-grotesk",
+  "type": "astrotypes:font",
+  "title": "Cabinet Grotesk",
+  "description": "Cabinet Grotesk on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cabinet Grotesk",
+    "provider": "fontshare",
+    "slug": "cabinet-grotesk",
+    "variable": "--font-cabinet-grotesk",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

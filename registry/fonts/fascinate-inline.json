@@ -1,0 +1,21 @@
+{
+  "name": "fascinate-inline",
+  "type": "astrotypes:font",
+  "title": "Fascinate Inline",
+  "description": "A display typeface on Google Fonts, Fascinate Inline ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Fascinate Inline Variable",
+    "provider": "google",
+    "import": "Fascinate_Inline",
+    "variable": "--font-fascinate-inline",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

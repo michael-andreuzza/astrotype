@@ -1,0 +1,21 @@
+{
+  "name": "margarine",
+  "type": "astrotypes:font",
+  "title": "Margarine",
+  "description": "Preview Margarine, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Margarine Variable",
+    "provider": "google",
+    "import": "Margarine",
+    "variable": "--font-margarine",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

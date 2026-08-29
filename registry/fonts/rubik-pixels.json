@@ -1,0 +1,24 @@
+{
+  "name": "rubik-pixels",
+  "type": "astrotypes:font",
+  "title": "Rubik Pixels",
+  "description": "Rubik Pixels, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Rubik Pixels Variable",
+    "provider": "google",
+    "import": "Rubik_Pixels",
+    "variable": "--font-rubik-pixels",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

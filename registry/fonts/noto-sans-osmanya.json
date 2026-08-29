@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-osmanya",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Osmanya",
+  "description": "Noto Sans Osmanya is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Osmanya Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Osmanya",
+    "variable": "--font-noto-sans-osmanya",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "osmanya"
+    ]
+  }
+}

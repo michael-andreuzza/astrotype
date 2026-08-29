@@ -1,0 +1,24 @@
+{
+  "name": "pattaya",
+  "type": "astrotypes:font",
+  "title": "Pattaya",
+  "description": "Pattaya is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pattaya Variable",
+    "provider": "google",
+    "import": "Pattaya",
+    "variable": "--font-pattaya",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

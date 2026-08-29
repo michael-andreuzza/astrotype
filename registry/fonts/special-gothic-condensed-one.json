@@ -1,0 +1,21 @@
+{
+  "name": "special-gothic-condensed-one",
+  "type": "astrotypes:font",
+  "title": "Special Gothic Condensed One",
+  "description": "Special Gothic Condensed One, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Special Gothic Condensed One Variable",
+    "provider": "google",
+    "import": "Special_Gothic_Condensed_One",
+    "variable": "--font-special-gothic-condensed-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

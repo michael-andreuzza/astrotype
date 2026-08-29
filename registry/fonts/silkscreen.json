@@ -1,0 +1,22 @@
+{
+  "name": "silkscreen",
+  "type": "astrotypes:font",
+  "title": "Silkscreen",
+  "description": "Silkscreen is a display font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Silkscreen Variable",
+    "provider": "google",
+    "import": "Silkscreen",
+    "variable": "--font-silkscreen",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

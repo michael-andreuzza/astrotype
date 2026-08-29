@@ -1,0 +1,27 @@
+{
+  "name": "cuprum",
+  "type": "astrotypes:font",
+  "title": "Cuprum",
+  "description": "Preview Cuprum, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Cuprum Variable",
+    "provider": "google",
+    "import": "Cuprum",
+    "variable": "--font-cuprum",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

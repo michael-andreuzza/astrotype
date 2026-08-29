@@ -1,0 +1,27 @@
+{
+  "name": "noto-naskh-arabic",
+  "type": "astrotypes:font",
+  "title": "Noto Naskh Arabic",
+  "description": "Noto Naskh Arabic is a serif font from Google Fonts offering 4 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Noto Naskh Arabic Variable",
+    "provider": "google",
+    "import": "Noto_Naskh_Arabic",
+    "variable": "--font-noto-naskh-arabic",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "gemunu-libre",
+  "type": "astrotypes:font",
+  "title": "Gemunu Libre",
+  "description": "A sans-serif typeface on Google Fonts, Gemunu Libre ships 7 weights from ExtraLight to ExtraBold. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gemunu Libre Variable",
+    "provider": "google",
+    "import": "Gemunu_Libre",
+    "variable": "--font-gemunu-libre",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sinhala"
+    ]
+  }
+}

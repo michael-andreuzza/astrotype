@@ -1,0 +1,21 @@
+{
+  "name": "varela",
+  "type": "astrotypes:font",
+  "title": "Varela",
+  "description": "Varela is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Varela Variable",
+    "provider": "google",
+    "import": "Varela",
+    "variable": "--font-varela",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

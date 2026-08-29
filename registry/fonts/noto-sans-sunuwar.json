@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-sunuwar",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Sunuwar",
+  "description": "Noto Sans Sunuwar is a sans-serif typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Sunuwar Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Sunuwar",
+    "variable": "--font-noto-sans-sunuwar",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "sunuwar"
+    ]
+  }
+}

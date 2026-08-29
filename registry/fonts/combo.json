@@ -1,0 +1,21 @@
+{
+  "name": "combo",
+  "type": "astrotypes:font",
+  "title": "Combo",
+  "description": "Combo is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Combo Variable",
+    "provider": "google",
+    "import": "Combo",
+    "variable": "--font-combo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

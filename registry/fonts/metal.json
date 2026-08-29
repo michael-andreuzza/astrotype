@@ -1,0 +1,21 @@
+{
+  "name": "metal",
+  "type": "astrotypes:font",
+  "title": "Metal",
+  "description": "Metal brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Metal Variable",
+    "provider": "google",
+    "import": "Metal",
+    "variable": "--font-metal",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

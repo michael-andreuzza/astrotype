@@ -1,0 +1,21 @@
+{
+  "name": "aguafina-script",
+  "type": "astrotypes:font",
+  "title": "Aguafina Script",
+  "description": "A handwriting typeface on Google Fonts, Aguafina Script ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Aguafina Script Variable",
+    "provider": "google",
+    "import": "Aguafina_Script",
+    "variable": "--font-aguafina-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

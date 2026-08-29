@@ -1,0 +1,22 @@
+{
+  "name": "mogra",
+  "type": "astrotypes:font",
+  "title": "Mogra",
+  "description": "Mogra is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Mogra Variable",
+    "provider": "google",
+    "import": "Mogra",
+    "variable": "--font-mogra",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "gujarati",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

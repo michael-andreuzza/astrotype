@@ -1,0 +1,21 @@
+{
+  "name": "zcool-kuaile",
+  "type": "astrotypes:font",
+  "title": "ZCOOL KuaiLe",
+  "description": "ZCOOL KuaiLe is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "ZCOOL KuaiLe Variable",
+    "provider": "google",
+    "import": "ZCOOL_KuaiLe",
+    "variable": "--font-zcool-kuaile",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "chinese-simplified",
+      "latin"
+    ]
+  }
+}

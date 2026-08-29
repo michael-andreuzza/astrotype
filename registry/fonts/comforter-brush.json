@@ -1,0 +1,23 @@
+{
+  "name": "comforter-brush",
+  "type": "astrotypes:font",
+  "title": "Comforter Brush",
+  "description": "Comforter Brush is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Comforter Brush Variable",
+    "provider": "google",
+    "import": "Comforter_Brush",
+    "variable": "--font-comforter-brush",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

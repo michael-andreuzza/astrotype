@@ -1,0 +1,22 @@
+{
+  "name": "kelly-slab",
+  "type": "astrotypes:font",
+  "title": "Kelly Slab",
+  "description": "A display typeface on Google Fonts, Kelly Slab ships a single Regular weight and Cyrillic support. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Kelly Slab Variable",
+    "provider": "google",
+    "import": "Kelly_Slab",
+    "variable": "--font-kelly-slab",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

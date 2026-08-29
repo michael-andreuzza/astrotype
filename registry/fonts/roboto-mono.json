@@ -1,0 +1,31 @@
+{
+  "name": "roboto-mono",
+  "type": "astrotypes:font",
+  "title": "Roboto Mono",
+  "description": "Roboto Mono, a monospace face from Google Fonts, ships 7 weights from Thin to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Monospace",
+  "font": {
+    "family": "Roboto Mono Variable",
+    "provider": "google",
+    "import": "Roboto_Mono",
+    "variable": "--font-roboto-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

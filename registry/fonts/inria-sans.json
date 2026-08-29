@@ -1,0 +1,23 @@
+{
+  "name": "inria-sans",
+  "type": "astrotypes:font",
+  "title": "Inria Sans",
+  "description": "Inria Sans brings 3 weights from Light to Bold of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Inria Sans Variable",
+    "provider": "google",
+    "import": "Inria_Sans",
+    "variable": "--font-inria-sans",
+    "weight": [
+      "300",
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

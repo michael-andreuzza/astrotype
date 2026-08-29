@@ -1,0 +1,21 @@
+{
+  "name": "shadows-into-light-two",
+  "type": "astrotypes:font",
+  "title": "Shadows Into Light Two",
+  "description": "A handwriting typeface on Google Fonts, Shadows Into Light Two ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Shadows Into Light Two Variable",
+    "provider": "google",
+    "import": "Shadows_Into_Light_Two",
+    "variable": "--font-shadows-into-light-two",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "water-brush",
+  "type": "astrotypes:font",
+  "title": "Water Brush",
+  "description": "A handwriting typeface on Google Fonts, Water Brush ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Water Brush Variable",
+    "provider": "google",
+    "import": "Water_Brush",
+    "variable": "--font-water-brush",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

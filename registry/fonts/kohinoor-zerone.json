@@ -1,0 +1,20 @@
+{
+  "name": "kohinoor-zerone",
+  "type": "astrotypes:font",
+  "title": "Kohinoor Zerone",
+  "description": "Kohinoor Zerone on Fontshare (Indian Type Foundry).",
+  "category": "Display",
+  "font": {
+    "family": "Kohinoor Zerone",
+    "provider": "fontshare",
+    "slug": "kohinoor-zerone",
+    "variable": "--font-kohinoor-zerone",
+    "weight": [
+      "100",
+      "200"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

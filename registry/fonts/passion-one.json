@@ -1,0 +1,23 @@
+{
+  "name": "passion-one",
+  "type": "astrotypes:font",
+  "title": "Passion One",
+  "description": "Preview Passion One, a display font on Google Fonts with 3 weights from Regular to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Passion One Variable",
+    "provider": "google",
+    "import": "Passion_One",
+    "variable": "--font-passion-one",
+    "weight": [
+      "400",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

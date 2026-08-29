@@ -1,0 +1,20 @@
+{
+  "name": "miniver",
+  "type": "astrotypes:font",
+  "title": "Miniver",
+  "description": "A display typeface on Google Fonts, Miniver ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Miniver Variable",
+    "provider": "google",
+    "import": "Miniver",
+    "variable": "--font-miniver",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

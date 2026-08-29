@@ -1,0 +1,24 @@
+{
+  "name": "excon",
+  "type": "astrotypes:font",
+  "title": "Excon",
+  "description": "Excon on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Excon",
+    "provider": "fontshare",
+    "slug": "excon",
+    "variable": "--font-excon",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

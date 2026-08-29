@@ -1,0 +1,21 @@
+{
+  "name": "jersey-25",
+  "type": "astrotypes:font",
+  "title": "Jersey 25",
+  "description": "Preview Jersey 25, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Jersey 25 Variable",
+    "provider": "google",
+    "import": "Jersey_25",
+    "variable": "--font-jersey-25",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

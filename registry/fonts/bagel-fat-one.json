@@ -1,0 +1,22 @@
+{
+  "name": "bagel-fat-one",
+  "type": "astrotypes:font",
+  "title": "Bagel Fat One",
+  "description": "Bagel Fat One is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Bagel Fat One Variable",
+    "provider": "google",
+    "import": "Bagel_Fat_One",
+    "variable": "--font-bagel-fat-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "korean",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

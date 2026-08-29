@@ -1,0 +1,25 @@
+{
+  "name": "noto-sans-nag-mundari",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Nag Mundari",
+  "description": "Noto Sans Nag Mundari is a sans-serif typeface on Google Fonts with 4 weights from Regular to Bold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Nag Mundari Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Nag_Mundari",
+    "variable": "--font-noto-sans-nag-mundari",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "nag-mundari"
+    ]
+  }
+}

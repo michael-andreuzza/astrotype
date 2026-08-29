@@ -1,0 +1,22 @@
+{
+  "name": "gidugu",
+  "type": "astrotypes:font",
+  "title": "Gidugu",
+  "description": "Gidugu, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Gidugu Variable",
+    "provider": "google",
+    "import": "Gidugu",
+    "variable": "--font-gidugu",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "changa-one",
+  "type": "astrotypes:font",
+  "title": "Changa One",
+  "description": "Changa One brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Changa One Variable",
+    "provider": "google",
+    "import": "Changa_One",
+    "variable": "--font-changa-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "nova-flat",
+  "type": "astrotypes:font",
+  "title": "Nova Flat",
+  "description": "A display typeface on Google Fonts, Nova Flat ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Nova Flat Variable",
+    "provider": "google",
+    "import": "Nova_Flat",
+    "variable": "--font-nova-flat",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

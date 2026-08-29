@@ -1,0 +1,20 @@
+{
+  "name": "aldrich",
+  "type": "astrotypes:font",
+  "title": "Aldrich",
+  "description": "Aldrich is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Aldrich Variable",
+    "provider": "google",
+    "import": "Aldrich",
+    "variable": "--font-aldrich",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

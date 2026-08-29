@@ -1,0 +1,20 @@
+{
+  "name": "unifrakturmaguntia",
+  "type": "astrotypes:font",
+  "title": "UnifrakturMaguntia",
+  "description": "UnifrakturMaguntia brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "UnifrakturMaguntia Variable",
+    "provider": "google",
+    "import": "UnifrakturMaguntia",
+    "variable": "--font-unifrakturmaguntia",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

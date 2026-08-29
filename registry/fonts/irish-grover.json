@@ -1,0 +1,20 @@
+{
+  "name": "irish-grover",
+  "type": "astrotypes:font",
+  "title": "Irish Grover",
+  "description": "Irish Grover, a display face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Irish Grover Variable",
+    "provider": "google",
+    "import": "Irish_Grover",
+    "variable": "--font-irish-grover",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "puppies-play",
+  "type": "astrotypes:font",
+  "title": "Puppies Play",
+  "description": "Puppies Play is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Puppies Play Variable",
+    "provider": "google",
+    "import": "Puppies_Play",
+    "variable": "--font-puppies-play",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

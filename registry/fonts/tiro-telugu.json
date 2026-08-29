@@ -1,0 +1,22 @@
+{
+  "name": "tiro-telugu",
+  "type": "astrotypes:font",
+  "title": "Tiro Telugu",
+  "description": "Tiro Telugu is a serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Tiro Telugu Variable",
+    "provider": "google",
+    "import": "Tiro_Telugu",
+    "variable": "--font-tiro-telugu",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "telugu"
+    ]
+  }
+}

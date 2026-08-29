@@ -1,0 +1,22 @@
+{
+  "name": "fuggles",
+  "type": "astrotypes:font",
+  "title": "Fuggles",
+  "description": "Fuggles is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Fuggles Variable",
+    "provider": "google",
+    "import": "Fuggles",
+    "variable": "--font-fuggles",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

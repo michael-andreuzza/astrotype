@@ -1,0 +1,22 @@
+{
+  "name": "playwrite-nz-basic",
+  "type": "astrotypes:font",
+  "title": "Playwrite NZ Basic",
+  "description": "Playwrite NZ Basic brings 4 weights from Thin to Regular of handwriting character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Playwrite NZ Basic Variable",
+    "provider": "google",
+    "import": "Playwrite_NZ_Basic",
+    "variable": "--font-playwrite-nz-basic",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "subsets": [
+      "menu"
+    ]
+  }
+}

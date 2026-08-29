@@ -1,0 +1,29 @@
+{
+  "name": "asap-condensed",
+  "type": "astrotypes:font",
+  "title": "Asap Condensed",
+  "description": "Asap Condensed brings 8 weights from ExtraLight to Black of sans-serif character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Asap Condensed Variable",
+    "provider": "google",
+    "import": "Asap_Condensed",
+    "variable": "--font-asap-condensed",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

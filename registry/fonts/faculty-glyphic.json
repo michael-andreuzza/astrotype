@@ -1,0 +1,21 @@
+{
+  "name": "faculty-glyphic",
+  "type": "astrotypes:font",
+  "title": "Faculty Glyphic",
+  "description": "Faculty Glyphic brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Faculty Glyphic Variable",
+    "provider": "google",
+    "import": "Faculty_Glyphic",
+    "variable": "--font-faculty-glyphic",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

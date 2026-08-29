@@ -1,0 +1,23 @@
+{
+  "name": "climate-crisis",
+  "type": "astrotypes:font",
+  "title": "Climate Crisis",
+  "description": "Climate Crisis is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Climate Crisis Variable",
+    "provider": "google",
+    "import": "Climate_Crisis",
+    "variable": "--font-climate-crisis",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

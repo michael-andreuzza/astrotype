@@ -1,0 +1,20 @@
+{
+  "name": "chenla",
+  "type": "astrotypes:font",
+  "title": "Chenla",
+  "description": "Chenla brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Chenla Variable",
+    "provider": "google",
+    "import": "Chenla",
+    "variable": "--font-chenla",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "agbalumo",
+  "type": "astrotypes:font",
+  "title": "Agbalumo",
+  "description": "Preview Agbalumo, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Agbalumo Variable",
+    "provider": "google",
+    "import": "Agbalumo",
+    "variable": "--font-agbalumo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic-ext",
+      "ethiopic",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

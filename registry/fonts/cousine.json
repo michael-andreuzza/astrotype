@@ -1,0 +1,28 @@
+{
+  "name": "cousine",
+  "type": "astrotypes:font",
+  "title": "Cousine",
+  "description": "Preview Cousine, a monospace font on Google Fonts with 2 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Monospace",
+  "font": {
+    "family": "Cousine Variable",
+    "provider": "google",
+    "import": "Cousine",
+    "variable": "--font-cousine",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

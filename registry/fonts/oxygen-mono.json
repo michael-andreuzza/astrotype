@@ -1,0 +1,21 @@
+{
+  "name": "oxygen-mono",
+  "type": "astrotypes:font",
+  "title": "Oxygen Mono",
+  "description": "A monospace typeface on Google Fonts, Oxygen Mono ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Monospace",
+  "font": {
+    "family": "Oxygen Mono Variable",
+    "provider": "google",
+    "import": "Oxygen_Mono",
+    "variable": "--font-oxygen-mono",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

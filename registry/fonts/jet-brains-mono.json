@@ -1,0 +1,50 @@
+{
+  "name": "jet-brains-mono",
+  "type": "astrotypes:font",
+  "title": "JetBrains Mono",
+  "description": "JetBrains Mono variable font (Google Fonts; site previews use Bunny CDN).",
+  "category": "Monospace",
+  "font": {
+    "family": "JetBrains Mono Variable",
+    "provider": "google",
+    "import": "JetBrains_Mono",
+    "variable": "--font-jet-brains-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  },
+  "providerAlternates": {
+    "fontshare": {
+      "family": "JetBrains Mono",
+      "provider": "fontshare",
+      "slug": "jet-brains-mono",
+      "weight": [
+        "100",
+        "200",
+        "300",
+        "400",
+        "500",
+        "600",
+        "700",
+        "800"
+      ],
+      "subsets": ["latin"]
+    }
+  }
+}

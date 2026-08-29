@@ -1,0 +1,27 @@
+{
+  "name": "winky-rough",
+  "type": "astrotypes:font",
+  "title": "Winky Rough",
+  "description": "Winky Rough is a sans-serif typeface on Google Fonts with 7 weights from Light to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Winky Rough Variable",
+    "provider": "google",
+    "import": "Winky_Rough",
+    "variable": "--font-winky-rough",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

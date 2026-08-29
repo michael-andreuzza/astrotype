@@ -1,0 +1,25 @@
+{
+  "name": "palanquin-dark",
+  "type": "astrotypes:font",
+  "title": "Palanquin Dark",
+  "description": "Preview Palanquin Dark, a sans-serif font on Google Fonts with 4 weights from Regular to Bold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Palanquin Dark Variable",
+    "provider": "google",
+    "import": "Palanquin_Dark",
+    "variable": "--font-palanquin-dark",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

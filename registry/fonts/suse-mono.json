@@ -1,0 +1,29 @@
+{
+  "name": "suse-mono",
+  "type": "astrotypes:font",
+  "title": "SUSE Mono",
+  "description": "SUSE Mono is a sans-serif typeface on Google Fonts with 8 weights from Thin to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "SUSE Mono Variable",
+    "provider": "google",
+    "import": "SUSE_Mono",
+    "variable": "--font-suse-mono",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

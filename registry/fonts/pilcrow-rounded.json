@@ -1,0 +1,23 @@
+{
+  "name": "pilcrow-rounded",
+  "type": "astrotypes:font",
+  "title": "Pilcrow Rounded",
+  "description": "Pilcrow Rounded on Fontshare (Indian Type Foundry).",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Pilcrow Rounded",
+    "provider": "fontshare",
+    "slug": "pilcrow-rounded",
+    "variable": "--font-pilcrow-rounded",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "almendra-sc",
+  "type": "astrotypes:font",
+  "title": "Almendra SC",
+  "description": "Almendra SC brings a single Regular weight of serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Serif",
+  "font": {
+    "family": "Almendra SC Variable",
+    "provider": "google",
+    "import": "Almendra_SC",
+    "variable": "--font-almendra-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

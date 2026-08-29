@@ -1,0 +1,28 @@
+{
+  "name": "mukta",
+  "type": "astrotypes:font",
+  "title": "Mukta",
+  "description": "Mukta is a sans-serif typeface on Google Fonts with 7 weights from ExtraLight to ExtraBold. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Mukta Variable",
+    "provider": "google",
+    "import": "Mukta",
+    "variable": "--font-mukta",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

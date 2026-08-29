@@ -1,0 +1,22 @@
+{
+  "name": "pinyon-script",
+  "type": "astrotypes:font",
+  "title": "Pinyon Script",
+  "description": "Pinyon Script is a handwriting font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Pinyon Script Variable",
+    "provider": "google",
+    "import": "Pinyon_Script",
+    "variable": "--font-pinyon-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

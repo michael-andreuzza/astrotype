@@ -1,0 +1,22 @@
+{
+  "name": "tapestry",
+  "type": "astrotypes:font",
+  "title": "Tapestry",
+  "description": "A handwriting typeface on Google Fonts, Tapestry ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Tapestry Variable",
+    "provider": "google",
+    "import": "Tapestry",
+    "variable": "--font-tapestry",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

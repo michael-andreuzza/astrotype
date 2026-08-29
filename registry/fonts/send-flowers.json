@@ -1,0 +1,22 @@
+{
+  "name": "send-flowers",
+  "type": "astrotypes:font",
+  "title": "Send Flowers",
+  "description": "Send Flowers brings a single Regular weight of handwriting character from Google Fonts, plus Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Send Flowers Variable",
+    "provider": "google",
+    "import": "Send_Flowers",
+    "variable": "--font-send-flowers",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

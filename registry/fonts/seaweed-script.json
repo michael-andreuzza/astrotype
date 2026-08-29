@@ -1,0 +1,21 @@
+{
+  "name": "seaweed-script",
+  "type": "astrotypes:font",
+  "title": "Seaweed Script",
+  "description": "Preview Seaweed Script, a display font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Seaweed Script Variable",
+    "provider": "google",
+    "import": "Seaweed_Script",
+    "variable": "--font-seaweed-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "petemoss",
+  "type": "astrotypes:font",
+  "title": "Petemoss",
+  "description": "Petemoss is a handwriting typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Petemoss Variable",
+    "provider": "google",
+    "import": "Petemoss",
+    "variable": "--font-petemoss",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

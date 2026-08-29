@@ -1,0 +1,24 @@
+{
+  "name": "nobile",
+  "type": "astrotypes:font",
+  "title": "Nobile",
+  "description": "Nobile, a sans-serif face from Google Fonts, ships 3 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Nobile Variable",
+    "provider": "google",
+    "import": "Nobile",
+    "variable": "--font-nobile",
+    "weight": [
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

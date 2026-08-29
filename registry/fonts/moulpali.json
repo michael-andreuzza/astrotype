@@ -1,0 +1,21 @@
+{
+  "name": "moulpali",
+  "type": "astrotypes:font",
+  "title": "Moulpali",
+  "description": "Moulpali is a sans-serif font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Moulpali Variable",
+    "provider": "google",
+    "import": "Moulpali",
+    "variable": "--font-moulpali",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer",
+      "latin"
+    ]
+  }
+}

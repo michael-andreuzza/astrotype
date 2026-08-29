@@ -1,0 +1,26 @@
+{
+  "name": "teachers",
+  "type": "astrotypes:font",
+  "title": "Teachers",
+  "description": "Teachers is a sans-serif font from Google Fonts offering 5 weights from Regular to ExtraBold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Teachers Variable",
+    "provider": "google",
+    "import": "Teachers",
+    "variable": "--font-teachers",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

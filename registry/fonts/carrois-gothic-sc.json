@@ -1,0 +1,20 @@
+{
+  "name": "carrois-gothic-sc",
+  "type": "astrotypes:font",
+  "title": "Carrois Gothic SC",
+  "description": "Carrois Gothic SC, a sans-serif face from Google Fonts, ships a single Regular weight. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Carrois Gothic SC Variable",
+    "provider": "google",
+    "import": "Carrois_Gothic_SC",
+    "variable": "--font-carrois-gothic-sc",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

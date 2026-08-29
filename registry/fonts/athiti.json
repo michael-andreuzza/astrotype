@@ -1,0 +1,28 @@
+{
+  "name": "athiti",
+  "type": "astrotypes:font",
+  "title": "Athiti",
+  "description": "Athiti brings 6 weights from ExtraLight to Bold of sans-serif character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Athiti Variable",
+    "provider": "google",
+    "import": "Athiti",
+    "variable": "--font-athiti",
+    "weight": [
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

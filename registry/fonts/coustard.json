@@ -1,0 +1,21 @@
+{
+  "name": "coustard",
+  "type": "astrotypes:font",
+  "title": "Coustard",
+  "description": "Coustard is a serif font from Google Fonts offering 2 weights from Regular to Black. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Coustard Variable",
+    "provider": "google",
+    "import": "Coustard",
+    "variable": "--font-coustard",
+    "weight": [
+      "400",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "snowburst-one",
+  "type": "astrotypes:font",
+  "title": "Snowburst One",
+  "description": "A display typeface on Google Fonts, Snowburst One ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Snowburst One Variable",
+    "provider": "google",
+    "import": "Snowburst_One",
+    "variable": "--font-snowburst-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

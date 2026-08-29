@@ -1,0 +1,23 @@
+{
+  "name": "bonny",
+  "type": "astrotypes:font",
+  "title": "Bonny",
+  "description": "Bonny on Fontshare (Indian Type Foundry).",
+  "category": "Serif",
+  "font": {
+    "family": "Bonny",
+    "provider": "fontshare",
+    "slug": "bonny",
+    "variable": "--font-bonny",
+    "weight": [
+      "100",
+      "300",
+      "400",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

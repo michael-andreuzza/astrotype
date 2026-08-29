@@ -1,0 +1,31 @@
+{
+  "name": "tiktok-sans",
+  "type": "astrotypes:font",
+  "title": "TikTok Sans",
+  "description": "Preview TikTok Sans, a sans-serif font on Google Fonts with 7 weights from Light to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "TikTok Sans Variable",
+    "provider": "google",
+    "import": "TikTok_Sans",
+    "variable": "--font-tiktok-sans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

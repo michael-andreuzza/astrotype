@@ -1,0 +1,24 @@
+{
+  "name": "viaoda-libre",
+  "type": "astrotypes:font",
+  "title": "Viaoda Libre",
+  "description": "Viaoda Libre is a display font from Google Fonts offering a single Regular weight. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Display",
+  "font": {
+    "family": "Viaoda Libre Variable",
+    "provider": "google",
+    "import": "Viaoda_Libre",
+    "variable": "--font-viaoda-libre",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

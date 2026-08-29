@@ -1,0 +1,27 @@
+{
+  "name": "chakra-petch",
+  "type": "astrotypes:font",
+  "title": "Chakra Petch",
+  "description": "Chakra Petch brings 5 weights from Light to Bold of sans-serif character from Google Fonts, plus Thai and Vietnamese support. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Chakra Petch Variable",
+    "provider": "google",
+    "import": "Chakra_Petch",
+    "variable": "--font-chakra-petch",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ]
+  }
+}

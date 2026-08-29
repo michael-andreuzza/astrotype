@@ -1,0 +1,22 @@
+{
+  "name": "katibeh",
+  "type": "astrotypes:font",
+  "title": "Katibeh",
+  "description": "Katibeh is a display typeface on Google Fonts with a single Regular weight and Arabic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Katibeh Variable",
+    "provider": "google",
+    "import": "Katibeh",
+    "variable": "--font-katibeh",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "arabic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

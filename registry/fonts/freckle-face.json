@@ -1,0 +1,21 @@
+{
+  "name": "freckle-face",
+  "type": "astrotypes:font",
+  "title": "Freckle Face",
+  "description": "Freckle Face is a display typeface on Google Fonts with a single Regular weight. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Freckle Face Variable",
+    "provider": "google",
+    "import": "Freckle_Face",
+    "variable": "--font-freckle-face",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

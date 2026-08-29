@@ -1,0 +1,21 @@
+{
+  "name": "wendy-one",
+  "type": "astrotypes:font",
+  "title": "Wendy One",
+  "description": "Preview Wendy One, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Wendy One Variable",
+    "provider": "google",
+    "import": "Wendy_One",
+    "variable": "--font-wendy-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

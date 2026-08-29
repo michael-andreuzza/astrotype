@@ -1,0 +1,24 @@
+{
+  "name": "expletus-sans",
+  "type": "astrotypes:font",
+  "title": "Expletus Sans",
+  "description": "A display typeface on Google Fonts, Expletus Sans ships 4 weights from Regular to Bold. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Expletus Sans Variable",
+    "provider": "google",
+    "import": "Expletus_Sans",
+    "variable": "--font-expletus-sans",
+    "weight": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

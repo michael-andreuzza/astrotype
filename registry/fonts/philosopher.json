@@ -1,0 +1,25 @@
+{
+  "name": "philosopher",
+  "type": "astrotypes:font",
+  "title": "Philosopher",
+  "description": "Philosopher, a sans-serif face from Google Fonts, ships 2 weights from Regular to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Philosopher Variable",
+    "provider": "google",
+    "import": "Philosopher",
+    "variable": "--font-philosopher",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

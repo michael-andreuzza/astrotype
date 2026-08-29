@@ -1,0 +1,21 @@
+{
+  "name": "atomic-age",
+  "type": "astrotypes:font",
+  "title": "Atomic Age",
+  "description": "Atomic Age brings a single Regular weight of display character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Display",
+  "font": {
+    "family": "Atomic Age Variable",
+    "provider": "google",
+    "import": "Atomic_Age",
+    "variable": "--font-atomic-age",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

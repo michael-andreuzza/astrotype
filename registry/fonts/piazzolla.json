@@ -1,0 +1,34 @@
+{
+  "name": "piazzolla",
+  "type": "astrotypes:font",
+  "title": "Piazzolla",
+  "description": "Preview Piazzolla, a serif font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Serif",
+  "font": {
+    "family": "Piazzolla Variable",
+    "provider": "google",
+    "import": "Piazzolla",
+    "variable": "--font-piazzolla",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

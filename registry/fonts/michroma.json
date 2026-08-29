@@ -1,0 +1,21 @@
+{
+  "name": "michroma",
+  "type": "astrotypes:font",
+  "title": "Michroma",
+  "description": "Preview Michroma, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Michroma Variable",
+    "provider": "google",
+    "import": "Michroma",
+    "variable": "--font-michroma",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "libre-barcode-39-text",
+  "type": "astrotypes:font",
+  "title": "Libre Barcode 39 Text",
+  "description": "A display typeface on Google Fonts, Libre Barcode 39 Text ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Display",
+  "font": {
+    "family": "Libre Barcode 39 Text Variable",
+    "provider": "google",
+    "import": "Libre_Barcode_39_Text",
+    "variable": "--font-libre-barcode-39-text",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin"
+    ]
+  }
+}

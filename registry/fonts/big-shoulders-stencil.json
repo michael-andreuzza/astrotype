@@ -1,0 +1,30 @@
+{
+  "name": "big-shoulders-stencil",
+  "type": "astrotypes:font",
+  "title": "Big Shoulders Stencil",
+  "description": "Big Shoulders Stencil, a display face from Google Fonts, ships 9 weights from Thin to Black. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Display",
+  "font": {
+    "family": "Big Shoulders Stencil Variable",
+    "provider": "google",
+    "import": "Big_Shoulders_Stencil",
+    "variable": "--font-big-shoulders-stencil",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

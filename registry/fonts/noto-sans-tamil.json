@@ -1,0 +1,30 @@
+{
+  "name": "noto-sans-tamil",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Tamil",
+  "description": "Noto Sans Tamil is a sans-serif typeface on Google Fonts with 9 weights from Thin to Black. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Tamil Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Tamil",
+    "variable": "--font-noto-sans-tamil",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "tamil"
+    ]
+  }
+}

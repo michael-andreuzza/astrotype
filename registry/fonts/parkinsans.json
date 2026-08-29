@@ -1,0 +1,26 @@
+{
+  "name": "parkinsans",
+  "type": "astrotypes:font",
+  "title": "Parkinsans",
+  "description": "Preview Parkinsans, a sans-serif font on Google Fonts with 6 weights from Light to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Parkinsans Variable",
+    "provider": "google",
+    "import": "Parkinsans",
+    "variable": "--font-parkinsans",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

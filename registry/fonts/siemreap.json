@@ -1,0 +1,20 @@
+{
+  "name": "siemreap",
+  "type": "astrotypes:font",
+  "title": "Siemreap",
+  "description": "Preview Siemreap, a sans-serif font on Google Fonts with a single Regular weight. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Siemreap Variable",
+    "provider": "google",
+    "import": "Siemreap",
+    "variable": "--font-siemreap",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "khmer"
+    ]
+  }
+}

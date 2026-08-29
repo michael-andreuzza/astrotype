@@ -1,0 +1,23 @@
+{
+  "name": "judson",
+  "type": "astrotypes:font",
+  "title": "Judson",
+  "description": "Judson is a serif font from Google Fonts offering 2 weights from Regular to Bold. See a live preview and copy the Astro install command on Astrotypes.",
+  "category": "Serif",
+  "font": {
+    "family": "Judson Variable",
+    "provider": "google",
+    "import": "Judson",
+    "variable": "--font-judson",
+    "weight": [
+      "400",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

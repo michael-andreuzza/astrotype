@@ -1,0 +1,22 @@
+{
+  "name": "poiret-one",
+  "type": "astrotypes:font",
+  "title": "Poiret One",
+  "description": "Poiret One is a display typeface on Google Fonts with a single Regular weight and Cyrillic support. Preview it live and install it in Astro with one astrotype command.",
+  "category": "Display",
+  "font": {
+    "family": "Poiret One Variable",
+    "provider": "google",
+    "import": "Poiret_One",
+    "variable": "--font-poiret-one",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

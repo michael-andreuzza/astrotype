@@ -1,0 +1,22 @@
+{
+  "name": "noto-sans-hanunoo",
+  "type": "astrotypes:font",
+  "title": "Noto Sans Hanunoo",
+  "description": "Noto Sans Hanunoo brings a single Regular weight of sans-serif character from Google Fonts. Test it live, then install it in Astro with npx astrotype.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Noto Sans Hanunoo Variable",
+    "provider": "google",
+    "import": "Noto_Sans_Hanunoo",
+    "variable": "--font-noto-sans-hanunoo",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "hanunoo",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

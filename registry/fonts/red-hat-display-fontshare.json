@@ -1,0 +1,25 @@
+{
+  "name": "red-hat-display-fontshare",
+  "type": "astrotypes:font",
+  "title": "Red Hat Display",
+  "description": "Red Hat Display on Fontshare.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Red Hat Display",
+    "provider": "fontshare",
+    "slug": "red-hat-display",
+    "variable": "--font-red-hat-display-fontshare",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  }
+}

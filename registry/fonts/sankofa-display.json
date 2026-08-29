@@ -1,0 +1,22 @@
+{
+  "name": "sankofa-display",
+  "type": "astrotypes:font",
+  "title": "Sankofa Display",
+  "description": "A sans-serif typeface on Google Fonts, Sankofa Display ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Sankofa Display Variable",
+    "provider": "google",
+    "import": "Sankofa_Display",
+    "variable": "--font-sankofa-display",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

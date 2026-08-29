@@ -1,0 +1,31 @@
+{
+  "name": "afacad-flux",
+  "type": "astrotypes:font",
+  "title": "Afacad Flux",
+  "description": "A sans-serif typeface on Google Fonts, Afacad Flux ships 10 weights from Thin to 1000 and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Afacad Flux Variable",
+    "provider": "google",
+    "import": "Afacad_Flux",
+    "variable": "--font-afacad-flux",
+    "weight": [
+      "100",
+      "1000",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

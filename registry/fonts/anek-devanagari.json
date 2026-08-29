@@ -1,0 +1,29 @@
+{
+  "name": "anek-devanagari",
+  "type": "astrotypes:font",
+  "title": "Anek Devanagari",
+  "description": "Preview Anek Devanagari, a sans-serif font on Google Fonts with 8 weights from Thin to ExtraBold. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Anek Devanagari Variable",
+    "provider": "google",
+    "import": "Anek_Devanagari",
+    "variable": "--font-anek-devanagari",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "menu",
+      "devanagari",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

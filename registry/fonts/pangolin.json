@@ -1,0 +1,24 @@
+{
+  "name": "pangolin",
+  "type": "astrotypes:font",
+  "title": "Pangolin",
+  "description": "A handwriting typeface on Google Fonts, Pangolin ships a single Regular weight. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Pangolin Variable",
+    "provider": "google",
+    "import": "Pangolin",
+    "variable": "--font-pangolin",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

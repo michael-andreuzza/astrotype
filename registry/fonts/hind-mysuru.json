@@ -1,0 +1,26 @@
+{
+  "name": "hind-mysuru",
+  "type": "astrotypes:font",
+  "title": "Hind Mysuru",
+  "description": "Hind Mysuru, a sans-serif face from Google Fonts, ships 5 weights from Light to Bold. Try it in the type tester and add it to your Astro project in one command.",
+  "category": "Sans Serif",
+  "font": {
+    "family": "Hind Mysuru Variable",
+    "provider": "google",
+    "import": "Hind_Mysuru",
+    "variable": "--font-hind-mysuru",
+    "weight": [
+      "300",
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "menu",
+      "kannada",
+      "latin",
+      "latin-ext"
+    ]
+  }
+}

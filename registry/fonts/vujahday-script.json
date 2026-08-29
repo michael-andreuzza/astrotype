@@ -1,0 +1,22 @@
+{
+  "name": "vujahday-script",
+  "type": "astrotypes:font",
+  "title": "Vujahday Script",
+  "description": "A handwriting typeface on Google Fonts, Vujahday Script ships a single Regular weight and Vietnamese support. One astrotype command wires it into your Astro project.",
+  "category": "Handwriting",
+  "font": {
+    "family": "Vujahday Script Variable",
+    "provider": "google",
+    "import": "Vujahday_Script",
+    "variable": "--font-vujahday-script",
+    "weight": [
+      "400"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}

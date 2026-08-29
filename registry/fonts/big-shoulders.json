@@ -1,0 +1,30 @@
+{
+  "name": "big-shoulders",
+  "type": "astrotypes:font",
+  "title": "Big Shoulders",
+  "description": "Preview Big Shoulders, a display font on Google Fonts with 9 weights from Thin to Black. Install it via the Astro Fonts API or plain CSS with the astrotype CLI.",
+  "category": "Display",
+  "font": {
+    "family": "Big Shoulders Variable",
+    "provider": "google",
+    "import": "Big_Shoulders",
+    "variable": "--font-big-shoulders",
+    "weight": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "menu",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ]
+  }
+}
